@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SPACE WEATHER BY LD — Earth &amp; Solar System</title>
+<meta name="description" content="Live earthquakes on a rotating globe, NOAA solar flares, Kp, solar wind and IMF, plus calculated Sun, Moon and planet positions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2728%27 fill=%27%230b1d38%27 stroke=%27%232ee6d6%27 stroke-width=%274%27/%3E%3Ccircle cx=%2746%27 cy=%2718%27 r=%279%27 fill=%27%23f2c14e%27/%3E%3Ccircle cx=%2724%27 cy=%2738%27 r=%275%27 fill=%27%23ff6f61%27/%3E%3C/svg%3E">
+<!-- Social preview for sharing (absolute URLs on the hosted site) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://spaceweatherbyld.github.io/">
+<meta property="og:title" content="SPACE WEATHER BY LD — Earth &amp; Solar System">
+<meta property="og:description" content="Live earthquakes, solar flares, geomagnetic activity, solar wind, and the Sun, Moon and planets in one interactive view.">
+<meta property="og:image" content="https://spaceweatherbyld.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SPACE WEATHER BY LD — Earth and Solar System">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SPACE WEATHER BY LD — Earth &amp; Solar System">
+<meta name="twitter:description" content="Live earthquakes, solar flares, geomagnetic activity, solar wind, and the Sun, Moon and planets in one interactive view.">
+<meta name="twitter:image" content="https://spaceweatherbyld.github.io/og-image.png">
+<link rel="canonical" href="https://spaceweatherbyld.github.io/">
+<meta name="theme-color" content="#04060d">
+<style>
+:root{--bg:#04060d;--panel:rgba(13,19,36,.84);--line:rgba(255,255,255,.09);--gold:#f2c14e;--turq:#2ee6d6;--coral:#ff6f61;--text:#e8ecf6;--muted:#9aa6bf}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-2}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(1100px 600px at 85% -10%,rgba(242,193,78,.13),transparent 60%),radial-gradient(900px 600px at -10% 35%,rgba(46,230,214,.10),transparent 60%),radial-gradient(800px 500px at 60% 115%,rgba(255,111,97,.11),transparent 60%)}
+a{color:var(--turq)}
+header{max-width:1400px;margin:auto;padding:22px 16px 6px}
+h1{margin:0;font-size:clamp(24px,5vw,44px);letter-spacing:.06em;font-weight:800;line-height:1.1}
+h1 .g{color:var(--gold)} h1 .t{color:var(--turq)}
+h1 .sub{display:block;font-size:.46em;color:var(--text);letter-spacing:.14em;font-weight:500;margin-top:6px;opacity:.9}
+h1 .sub b{color:var(--coral);font-weight:600}
+.credit{color:var(--muted);font-size:13.5px;line-height:1.5;margin:10px 0 0}
+.timebar{z-index:20;background:rgba(4,6,13,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:12px}
+@media(min-width:760px){.timebar{position:sticky;top:0}}
+.tb-in{max-width:1400px;margin:auto;padding:10px 16px;display:grid;gap:6px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row.sp{justify-content:space-between}
+@media(max-width:600px){.tb-mid{display:none}.row .btn{padding:0 11px}#tlocal{width:100%}}
+@media(max-width:600px){.tb-mid{display:none}.row .btn{padding:0 11px}#tlocal{width:100%}}
+.lbl{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+#tout{font-variant-numeric:tabular-nums;font-weight:800;color:var(--gold);font-size:18px}
+input[type=range]{width:100%;accent-color:var(--gold);height:34px;margin:0}
+.btn{min-height:44px;min-width:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--text);font-weight:650;font-size:15px;cursor:pointer;font-family:inherit}
+.btn:hover{border-color:rgba(46,230,214,.5)}
+.btn:disabled{opacity:.55;cursor:progress}
+.btn.primary{background:var(--gold);color:#1d1500;border-color:transparent}
+.btn.ref{border-color:rgba(46,230,214,.45);color:var(--turq)}
+main{max-width:1400px;margin:auto;padding:6px 16px 40px}
+.sec-h{display:flex;align-items:center;gap:10px;margin:28px 0 10px;flex-wrap:wrap}
+.sec-h h2{margin:0;font-size:21px;letter-spacing:.03em}
+.tag{font-size:11.5px;padding:4px 9px;border-radius:999px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
+.tag.rep{background:rgba(255,111,97,.14);color:var(--coral);border:1px solid rgba(255,111,97,.45)}
+.tag.calc{background:rgba(46,230,214,.11);color:var(--turq);border:1px solid rgba(46,230,214,.45)}
+.grid{display:grid;gap:14px}
+.earth{grid-template-columns:1fr}
+@media(min-width:1000px){.earth{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}}
+.cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px;min-width:0;box-shadow:0 12px 34px rgba(0,0,0,.35)}
+.card.rep{border-top:3px solid var(--coral)}
+.card.calc{border-top:3px solid var(--turq)}
+.card.mix{border-top:3px solid var(--gold)}
+.card h3{margin:0 0 8px;font-size:16.5px;display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.src{font-size:12.5px;color:var(--muted);line-height:1.45}
+.status{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.5}
+.status.err{color:#ffb4ab}
+.flag{display:inline-block;font-size:11.5px;font-weight:800;padding:2px 7px;border-radius:6px;letter-spacing:.03em;vertical-align:middle}
+.flag.stale{background:rgba(255,111,97,.2);color:var(--coral)}
+.flag.ok{background:rgba(46,230,214,.14);color:var(--turq)}
+.flag.na{background:rgba(255,255,255,.12);color:#d5d9e4}
+.flag.past{background:rgba(242,193,78,.18);color:var(--gold)}
+.big{font-size:38px;font-weight:850;font-variant-numeric:tabular-nums;line-height:1}
+.unit{font-size:15px;color:var(--muted);font-weight:600;margin-left:4px}
+.kv{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:4px 0}
+.badge{display:inline-block;padding:4px 10px;border-radius:8px;font-weight:800;font-size:13px}
+.globe-wrap{position:relative;height:min(74vh,640px);min-height:360px;border-radius:14px;overflow:hidden;background:radial-gradient(circle at 50% 50%,rgba(46,230,214,.07),transparent 68%)}
+#globe{position:absolute;inset:0;touch-action:none}
+@media(max-width:600px){.globe-wrap{height:60vh;min-height:330px;margin:0 -6px}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted);margin-top:10px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.ln{display:inline-block;width:18px;height:0;border-top:2px solid var(--coral);margin-right:5px;vertical-align:3px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.chip{min-height:40px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text);font-size:14px;cursor:pointer;font-family:inherit}
+.chip.on{border-color:var(--turq);background:rgba(46,230,214,.16);color:#fff}
+.chip b{color:var(--gold);margin-left:3px}
+.flabel{font-size:13px;color:var(--muted);margin:12px 0 2px}
+.flabel b{color:var(--gold)}
+.qlist{max-height:440px;overflow:auto;margin-top:8px;border-top:1px solid var(--line);-webkit-overflow-scrolling:touch}
+.qrow{display:grid;grid-template-columns:52px 1fr;gap:10px;width:100%;text-align:left;padding:9px 6px;background:none;border:0;border-bottom:1px solid var(--line);color:var(--text);cursor:pointer;min-height:50px;font-family:inherit;align-items:center}
+.qrow:hover{background:rgba(255,255,255,.04)}
+.mag{font-weight:850;border-radius:9px;text-align:center;padding:7px 0;color:#121212;font-variant-numeric:tabular-nums}
+.qp{display:block;font-size:14px;font-weight:600}
+.qm{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+#qpop{position:fixed;z-index:60;right:18px;bottom:18px;width:min(390px,calc(100vw - 24px));background:rgba(10,15,30,.97);border:1px solid rgba(242,193,78,.45);border-radius:18px;padding:14px;box-shadow:0 20px 60px rgba(0,0,0,.6);display:none}
+@media(max-width:600px){#qpop{left:10px;right:10px;bottom:10px;width:auto}}
+#qpop .qh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#qpop .mag{padding:7px 12px;font-size:20px}
+#qpop dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:10px 0;font-size:14px}
+#qpop dt{color:var(--muted)} #qpop dd{margin:0;font-variant-numeric:tabular-nums}
+#qpop .place{font-weight:700;font-size:16px;margin-top:8px}
+.linkbtn{display:flex;align-items:center;justify-content:center;text-decoration:none;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 7px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{color:var(--muted);font-weight:600;font-size:12.5px}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:inherit}
+.note{font-size:13.5px;color:#cfd6e6;border-left:3px solid var(--gold);padding:8px 12px;background:rgba(242,193,78,.06);border-radius:8px;margin:0 0 12px;line-height:1.5}
+.moonbox{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.moonbox svg{width:110px;height:110px;flex:none}
+.sub-mk{pointer-events:none;transform:translate(-50%,-50%);font-weight:800;font-size:12px;white-space:nowrap;text-shadow:0 0 6px #000,0 0 3px #000}
+.sub-mk .ic{display:block;text-align:center;font-size:22px;line-height:1}
+.mini{font-size:12px;color:var(--muted)}
+footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);font-size:13px;line-height:1.6;border-top:1px solid var(--line)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);margin-top:8px}
+</style>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header>
+  <h1><span class="g">SPACE WEATHER</span> <span class="t">BY LD</span><span class="sub">Earth <b>&amp;</b> Solar System</span></h1>
+  <p class="credit">Live earthquakes, solar flares, geomagnetic activity and the solar wind, with calculated Sun, Moon and planet positions.
+  Data: <a href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">USGS Earthquake Hazards Program</a>, <a href="https://www.swpc.noaa.gov/" target="_blank" rel="noopener">NOAA SWPC</a>.
+  Calculations: <a href="https://github.com/cosinekitty/astronomy" target="_blank" rel="noopener">Astronomy Engine</a>.
+  An independent site by LD, not affiliated with or endorsed by USGS or NOAA.</p>
+</header>
+
+<div class="timebar"><div class="tb-in">
+  <div class="row"><span class="lbl">Selected time</span><span id="tout">—</span><span id="tmode" class="flag ok">LIVE</span><span id="tlocal" class="mini"></span></div>
+  <input id="tslider" type="range" aria-label="Time slider: move back up to 30 days">
+  <div class="row sp"><span class="mini">30 days ago</span><span class="mini tb-mid">Slider moves the earthquakes and the calculated positions</span><span class="mini">now</span></div>
+  <div class="row">
+    <button class="btn" data-step="-24">−1 day</button><button class="btn" data-step="-1">−1 h</button><button class="btn" data-step="1">+1 h</button><button class="btn" data-step="24">+1 day</button>
+    <button id="btnNow" class="btn primary">Now</button><button id="btnRefresh" class="btn ref">↻ Refresh data</button>
+    <span id="lastref" class="mini"></span>
+  </div>
+</div></div>
+
+<main>
+<div class="sec-h"><h2>Earth · rolling 48 hours</h2><span class="tag rep">Reported: USGS earthquakes</span><span class="tag calc">Calculated: Sun &amp; Moon overhead points</span></div>
+<div class="grid earth">
+  <section class="card mix" id="globecard">
+    <h3>Interactive globe <span class="src">Drag to rotate · pinch or scroll to zoom · tap a marker</span></h3>
+    <div class="globe-wrap"><div id="globe"></div></div>
+    <div class="legend">
+      <span><i class="dot" style="background:#2ee6d6"></i>M &lt; 2.5</span><span><i class="dot" style="background:#f2c14e"></i>M 2.5–4.4</span><span><i class="dot" style="background:#ff6f61"></i>M 4.5–5.9</span><span><i class="dot" style="background:#ff2f6d"></i>M 6+</span>
+      <span><i class="ln"></i>Tectonic plate boundaries (PB2002, Bird 2003)</span>
+      <span>☀ Sun overhead (calculated)</span><span>☾ Moon overhead (calculated)</span>
+    </div>
+    <div id="globestatus" class="status">Loading globe…</div>
+  </section>
+  <section class="card rep">
+    <h3>Earthquakes &amp; seismic events <span class="tag rep">Reported</span></h3>
+    <div class="src">48-hour window (UTC): <span id="qwin"></span></div>
+    <div class="flabel">Minimum magnitude: <b id="magv">All</b></div>
+    <div class="chips" id="magchips"><button class="chip on" data-mag="0">All</button><button class="chip" data-mag="1">1+</button><button class="chip" data-mag="2.5">2.5+</button><button class="chip" data-mag="4.5">4.5+</button><button class="chip" data-mag="6">6+</button></div>
+    <input id="magr" type="range" min="0" max="7" step="0.1" value="0" aria-label="Minimum magnitude">
+    <div class="flabel">Event type (tap to show or hide)</div>
+    <div id="typechips" class="chips"></div>
+    <div class="row" style="margin-top:8px"><span id="qcount" class="src"></span><span style="flex:1"></span><button class="chip on" data-sort="time">Newest</button><button class="chip" data-sort="mag">Largest</button></div>
+    <div id="qlist" class="qlist"></div>
+    <div id="qstatus" class="status">Loading USGS earthquakes…</div>
+    <div class="src" style="margin-top:6px">Source: <a href="https://earthquake.usgs.gov/earthquakes/feed/" target="_blank" rel="noopener">USGS Earthquake Hazards Program</a> (real-time GeoJSON feed; FDSN event service for past windows). USGS may revise magnitudes and locations.</div>
+  </section>
+</div>
+
+<div class="sec-h"><h2>Space weather</h2><span class="tag rep">Reported measurements · NOAA SWPC</span></div>
+<p class="note">These panels always show NOAA's latest readings, whatever time is selected above. Each reading shows its observation time in UTC and is flagged if it is out of date or unavailable. Data refreshes automatically every 5 minutes.</p>
+<div class="grid cards">
+  <section class="card rep">
+    <h3>Planetary Kp index <span class="tag rep">Reported</span></h3>
+    <div id="kpval" class="kv"><span class="src">Loading…</span></div>
+    <div id="kp1m" class="src"></div>
+    <div id="kpstatus" class="status"></div>
+    <div class="src">NOAA geomagnetic storm scale: G1 Kp 5 · G2 Kp 6 · G3 Kp 7 · G4 Kp 8 · G5 Kp 9.<br>Source: <a href="https://www.swpc.noaa.gov/products/planetary-k-index" target="_blank" rel="noopener">NOAA SWPC planetary K-index</a></div>
+  </section>
+  <section class="card rep">
+    <h3>Solar wind speed <span class="tag rep">Reported</span></h3>
+    <div id="swval" class="kv"><span class="src">Loading…</span></div>
+    <div id="swchart"></div>
+    <div id="swstatus" class="status"></div>
+    <div class="src">Source: <a href="https://www.swpc.noaa.gov/products/real-time-solar-wind" target="_blank" rel="noopener">NOAA SWPC real-time solar wind</a> (spacecraft at the L1 point)</div>
+  </section>
+  <section class="card rep">
+    <h3>Interplanetary magnetic field <span class="tag rep">Reported</span></h3>
+    <div id="imfval" class="kv"><span class="src">Loading…</span></div>
+    <div id="imfchart"></div>
+    <div class="lg"><span><i class="ln" style="border-color:#ff6f61"></i>Bz (GSM)</span><span><i class="ln" style="border-color:#f2c14e"></i>Bt (total)</span></div>
+    <div id="imfstatus" class="status"></div>
+    <div class="src">Southward (negative) Bz lets solar-wind energy couple into Earth's magnetic field more easily.<br>Source: <a href="https://www.swpc.noaa.gov/products/real-time-solar-wind" target="_blank" rel="noopener">NOAA SWPC real-time solar wind</a></div>
+  </section>
+  <section class="card rep">
+    <h3>Solar flares (GOES X-ray) <span class="tag rep">Reported</span></h3>
+    <div id="xrval" class="kv"><span class="src">Loading…</span></div>
+    <div id="xrchart"></div>
+    <div id="xrstatus" class="status"></div>
+    <div id="flsum" class="src" style="margin-top:8px"></div>
+    <div id="fltable" class="tscroll"></div>
+    <div id="flstatus" class="status"></div>
+    <div class="src">Source: <a href="https://www.swpc.noaa.gov/products/goes-x-ray-flux" target="_blank" rel="noopener">NOAA SWPC GOES X-ray flux and flare reports</a></div>
+  </section>
+</div>
+<section class="card rep" style="margin-top:14px">
+  <h3>Geomagnetic activity timeline <span class="tag rep">Reported</span></h3>
+  <div id="timeline"><span class="src">Loading…</span></div>
+  <div class="lg"><span><i class="dot" style="background:#2ee6d6;border-radius:2px"></i>Kp 0–3</span><span><i class="dot" style="background:#f2c14e;border-radius:2px"></i>Kp 4</span><span><i class="dot" style="background:#ff6f61;border-radius:2px"></i>Kp 5+ (storm)</span><span>▼ Flare peak (gold C, coral M, pink X)</span><span><i class="ln" style="border-color:#f2c14e;border-top-style:dashed"></i>Selected time</span></div>
+  <div id="tlstatus" class="status"></div>
+</section>
+
+<div class="sec-h"><h2>Sun, Moon &amp; planets</h2><span class="tag calc">Calculated positions · Astronomy Engine</span></div>
+<p class="note">Everything in this section is calculated for the selected time, not measured. Celestial positions are shown for interest only. They are not used to predict earthquakes, and this site makes no link between planet or Moon positions and seismic activity.</p>
+<div class="grid cards">
+  <section class="card calc">
+    <h3>Earth's Moon <span class="tag calc">Calculated</span></h3>
+    <div class="moonbox"><div id="moonsvg"></div><div id="moontxt" class="src">Calculating…</div></div>
+  </section>
+  <section class="card calc">
+    <h3>Solar system view <span class="tag calc">Calculated</span></h3>
+    <div id="orrery"></div>
+    <div class="src">Seen from above Earth's orbital plane (ecliptic north). Planet directions are calculated. <b style="color:var(--gold)">Distances compressed, sizes illustrative, not to scale.</b></div>
+  </section>
+</div>
+<section class="card calc" style="margin-top:14px">
+  <h3>Sun &amp; planets <span class="tag calc">Calculated</span></h3>
+  <div id="ptable" class="tscroll"></div>
+  <div class="src">Heliocentric longitude is measured in the ecliptic of date from the vernal equinox. Right ascension and declination are geocentric (J2000). Calculated with <a href="https://github.com/cosinekitty/astronomy" target="_blank" rel="noopener">Astronomy Engine</a>.</div>
+  <div id="calcstatus" class="status"></div>
+</section>
+</main>
+
+<footer>
+  <b style="color:var(--gold)">SPACE WEATHER BY LD</b> — Earth &amp; Solar System.<br>
+  Reported measurements: <a href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">USGS Earthquake Hazards Program</a> (earthquakes) and <a href="https://www.swpc.noaa.gov/" target="_blank" rel="noopener">NOAA Space Weather Prediction Center</a> (Kp, solar wind, IMF, GOES X-ray flares).
+  Calculated positions: <a href="https://github.com/cosinekitty/astronomy" target="_blank" rel="noopener">Astronomy Engine</a> (MIT). Map data: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> via world-atlas; plate boundaries: PB2002 (Bird, 2003) via <a href="https://github.com/fraxen/tectonicplates" target="_blank" rel="noopener">fraxen/tectonicplates</a>.<br>
+  This is an independent site. It is not an official USGS or NOAA product. For official alerts, visit those agencies directly. All times are UTC unless marked.
+</footer>
+<div id="qpop" role="dialog" aria-label="Earthquake details"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2/astronomy.browser.min.js"></script>
+<script>
+(function(){
+'use strict';
+var HOUR=36e5, DAY=24*HOUR, SWPC='https://services.swpc.noaa.gov', USGS='https://earthquake.usgs.gov', REFRESH_MS=5*60e3, MAX_BACK_DAYS=30;
+function $(s){return document.querySelector(s)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function fmtUTC(d,sec){var s=new Date(d).toISOString();return s.slice(0,10)+' '+s.slice(11,sec?19:16)+' UTC'}
+function hhmm(d){return new Date(d).toISOString().slice(11,16)}
+function ago(ms){if(ms<0)ms=0;var m=Math.round(ms/6e4);if(m<60)return m+' min ago';var h=ms/HOUR;if(h<48)return (h<10?h.toFixed(1):Math.round(h))+' h ago';return (h/24).toFixed(1)+' days ago'}
+function parseUTC(s){if(s==null)return NaN;s=String(s).trim().replace(' ','T');if(!/(Z|z|[+-]\d\d:\d\d)$/.test(s))s+='Z';return Date.parse(s)}
+function fresh(t,maxMin){if(!isFinite(t))return '<span class="flag na">UNAVAILABLE</span>';var a=Date.now()-t;return a>maxMin*6e4?'<span class="flag stale">STALE: last obs '+ago(a)+'</span>':'<span class="flag ok">CURRENT · '+ago(a)+'</span>'}
+function setStatus(sel,h,cls){var el=$(sel);if(!el)return;el.className='status'+(cls?' '+cls:'');el.innerHTML=h}
+function getJSON(url,opt){opt=opt||{};var c=new AbortController();var id=setTimeout(function(){c.abort()},opt.timeout||25000);
+  return fetch(url,{signal:c.signal,cache:opt.keep?'default':'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+  .catch(function(e){if(e&&e.name==='AbortError')throw new Error('request timed out');throw e}).finally(function(){clearTimeout(id)})}
+function fmtLat(v){return Math.abs(v).toFixed(1)+'° '+(v>=0?'N':'S')}
+function fmtLon(v){return Math.abs(v).toFixed(1)+'° '+(v>=0?'E':'W')}
+function norm180(x){x=((x%360)+540)%360-180;return x}
+
+var S={anchor:Date.now(),offsetH:0,quakes:[],shown:[],typeOff:new Set(),minMag:0,sort:'time',feed:null,feedAt:0,qReq:0,kp:null,flares:null,globe:null,ready:{},qSource:''};
+window.SW=S;
+
+/* stars (decorative) */
+function drawStars(){var c=$('#stars'),d=window.devicePixelRatio||1;c.width=innerWidth*d;c.height=innerHeight*d;var x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);var n=Math.round(innerWidth*innerHeight/2600);
+  for(var i=0;i<n;i++){var r=Math.random();x.fillStyle=r<.06?'rgba(242,193,78,.8)':r<.12?'rgba(46,230,214,.7)':'rgba(255,255,255,'+(0.25+Math.random()*.6)+')';x.beginPath();x.arc(Math.random()*c.width,Math.random()*c.height,(Math.random()*1.1+.2)*d,0,7);x.fill()}}
+drawStars();var rsT;addEventListener('resize',function(){clearTimeout(rsT);rsT=setTimeout(drawStars,200)});
+
+/* ---------- time ---------- */
+var slider=$('#tslider');slider.min=-MAX_BACK_DAYS*24;slider.max=0;slider.step=1;slider.value=0;
+function isLive(){return S.offsetH===0}
+function curTime(){return new Date(isLive()?Date.now():S.anchor+S.offsetH*HOUR)}
+function updateTimeUI(){var t=curTime();$('#tout').textContent=fmtUTC(t);
+  try{$('#tlocal').textContent='Your time: '+t.toLocaleString([],{dateStyle:'medium',timeStyle:'short'})}catch(e){}
+  var b=$('#tmode');if(isLive()){b.textContent='LIVE';b.className='flag ok'}else{var h=-S.offsetH;b.textContent='PAST VIEW · '+(h>=24?Math.floor(h/24)+' d ':'')+(h%24)+' h before '+hhmm(S.anchor)+' UTC';b.className='flag past'}
+  $('#qwin').textContent=fmtUTC(t.getTime()-2*DAY)+' → '+fmtUTC(t)}
+var qTimer=null;
+function onTimeChange(){if(isLive())S.anchor=Date.now();updateTimeUI();safeCalc();clearTimeout(qTimer);qTimer=setTimeout(function(){loadQuakes(false)},350);renderTimeline()}
+function setOffset(h){h=Math.max(+slider.min,Math.min(0,Math.round(h)));if(S.offsetH===0&&h!==0)S.anchor=Date.now();S.offsetH=h;slider.value=h;onTimeChange()}
+slider.addEventListener('input',function(){setOffset(+slider.value)});
+document.querySelectorAll('[data-step]').forEach(function(b){b.addEventListener('click',function(){setOffset(S.offsetH+(+b.dataset.step))})});
+$('#btnNow').addEventListener('click',function(){setOffset(0)});
+$('#btnRefresh').addEventListener('click',function(){refreshAll()});
+
+/* ---------- earthquakes ---------- */
+function magColor(m){if(m==null)return '#8a93a8';if(m<2.5)return '#2ee6d6';if(m<4.5)return '#f2c14e';if(m<6)return '#ff6f61';return '#ff2f6d'}
+S.pAlt=function(q){return 0.008+Math.max(0,q.mag||0)*0.011};
+function iso(ms){return new Date(ms).toISOString().slice(0,19)}
+function loadQuakes(force){
+  var req=++S.qReq,t=curTime(),end=t.getTime(),start=end-2*DAY;
+  setStatus('#qstatus','Loading USGS events for this window…');
+  var p;
+  if(Date.now()-end<4.5*DAY){
+    p=(force||!S.feed||Date.now()-S.feedAt>4*60e3)?getJSON(USGS+'/earthquakes/feed/v1.0/summary/all_week.geojson').then(function(d){S.feed=d;S.feedAt=Date.now();return d}):Promise.resolve(S.feed);
+    p=p.then(function(d){return {d:d,src:'USGS real-time feed (all events, past 7 days)',gen:d.metadata&&d.metadata.generated}});
+  }else{
+    p=getJSON(USGS+'/fdsnws/event/1/query?format=geojson&orderby=time&limit=20000&starttime='+iso(start)+'&endtime='+iso(end),{timeout:40000}).then(function(d){return {d:d,src:'USGS FDSN event service (archive query)',gen:d.metadata&&d.metadata.generated}});
+  }
+  return p.then(function(r){
+    if(req!==S.qReq)return;
+    S.quakes=(r.d.features||[]).filter(function(f){var tm=f.properties&&f.properties.time;return f.geometry&&tm>=start&&tm<=end}).map(function(f){var p=f.properties,c=f.geometry.coordinates;
+      return {id:f.id,mag:(p.mag==null?null:+p.mag),magType:p.magType||'',place:p.place||p.title||'Location not given',time:p.time,depth:(c[2]==null?null:+c[2]),lat:+c[1],lng:+c[0],type:p.type||'unknown',url:p.url||(USGS+'/earthquakes/eventpage/'+f.id),status:p.status||''}});
+    S.qSource=r.src;buildTypeChips();renderQuakes();
+    var gen=r.gen?(' · data generated '+fmtUTC(r.gen)+' '+(isLive()?fresh(r.gen,30):'')):'';
+    setStatus('#qstatus',S.quakes.length+' events reported in this 48-hour window. Source: '+esc(r.src)+gen+'.');
+    S.ready.quakes=true;
+  }).catch(function(e){if(req!==S.qReq)return;S.quakes=[];buildTypeChips();renderQuakes();S.ready.quakes='err';
+    setStatus('#qstatus','<span class="flag na">UNAVAILABLE</span> USGS earthquake data could not be loaded ('+esc(e.message)+'). It will retry at the next refresh.','err')});
+}
+function buildTypeChips(){var counts={};S.quakes.forEach(function(q){counts[q.type]=(counts[q.type]||0)+1});
+  var types=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]}),el=$('#typechips');
+  if(!types.length){el.innerHTML='<span class="src">No events in this window.</span>';return}
+  el.innerHTML=types.map(function(t){var on=!S.typeOff.has(t);return '<button class="chip'+(on?' on':'')+'" aria-pressed="'+on+'" data-type="'+esc(t)+'">'+esc(t)+'<b>'+counts[t]+'</b></button>'}).join('');
+  el.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var t=b.dataset.type;if(S.typeOff.has(t))S.typeOff.delete(t);else S.typeOff.add(t);buildTypeChips();renderQuakes()})})}
+function setMinMag(m){S.minMag=m;$('#magr').value=m;$('#magv').textContent=m>0?'M '+m.toFixed(1)+'+':'All';
+  document.querySelectorAll('[data-mag]').forEach(function(b){b.classList.toggle('on',+b.dataset.mag===m)});renderQuakes()}
+document.querySelectorAll('[data-mag]').forEach(function(b){b.addEventListener('click',function(){setMinMag(+b.dataset.mag)})});
+$('#magr').addEventListener('input',function(){setMinMag(+this.value)});
+document.querySelectorAll('[data-sort]').forEach(function(b){b.addEventListener('click',function(){S.sort=b.dataset.sort;document.querySelectorAll('[data-sort]').forEach(function(x){x.classList.toggle('on',x===b)});renderQuakes()})});
+function renderQuakes(){
+  var f=S.quakes.filter(function(q){return !S.typeOff.has(q.type)&&(S.minMag<=0||(q.mag!=null&&q.mag>=S.minMag))});S.shown=f;
+  if(S.globe)S.globe.pointsData(f);
+  var sorted=f.slice().sort(S.sort==='mag'?function(a,b){return (b.mag==null?-9:b.mag)-(a.mag==null?-9:a.mag)}:function(a,b){return b.time-a.time}),N=150;
+  $('#qcount').textContent=f.length+' of '+S.quakes.length+' events shown';
+  var list=$('#qlist');
+  list.innerHTML=sorted.slice(0,N).map(function(q){return '<button class="qrow" data-id="'+esc(q.id)+'"><span class="mag" style="background:'+magColor(q.mag)+'">'+(q.mag==null?'–':q.mag.toFixed(1))+'</span><span><span class="qp">'+esc(q.place)+'</span><span class="qm">'+fmtUTC(q.time)+' · '+(q.depth!=null?q.depth.toFixed(1)+' km deep':'depth not given')+(q.type!=='earthquake'?' · '+esc(q.type):'')+'</span></span></button>'}).join('')
+   +(sorted.length>N?'<div class="src" style="padding:8px">The list shows the first '+N+'. All '+sorted.length+' are on the globe.</div>':'')
+   +(sorted.length?'':'<div class="src" style="padding:12px">No events match these filters in this window.</div>');
+  list.querySelectorAll('.qrow').forEach(function(b){b.addEventListener('click',function(){var id=b.dataset.id,q=S.quakes.find(function(x){return x.id===id});if(q)openQuake(q,true)})});
+}
+function openQuake(q,fly){S.selected=q;var p=$('#qpop');
+  p.innerHTML='<div class="qh"><span class="mag" style="background:'+magColor(q.mag)+'">M '+(q.mag==null?'n/a':q.mag.toFixed(1))+'</span><span class="tag rep">Reported by USGS</span><button class="btn" id="qclose" aria-label="Close">✕</button></div>'
+   +'<div class="place">'+esc(q.place)+'</div><dl>'
+   +'<dt>Magnitude</dt><dd>'+(q.mag==null?'not given':q.mag.toFixed(1)+(q.magType?' ('+esc(q.magType)+')':''))+'</dd>'
+   +'<dt>Depth</dt><dd>'+(q.depth==null?'not given':q.depth.toFixed(1)+' km')+'</dd>'
+   +'<dt>Time (UTC)</dt><dd>'+fmtUTC(q.time,true)+'</dd>'
+   +'<dt>Location</dt><dd>'+fmtLat(q.lat)+', '+fmtLon(q.lng)+'</dd>'
+   +'<dt>Event type</dt><dd>'+esc(q.type)+'</dd>'
+   +(q.status?'<dt>Review status</dt><dd>'+esc(q.status)+'</dd>':'')+'</dl>'
+   +'<a class="btn primary linkbtn" href="'+esc(q.url)+'" target="_blank" rel="noopener">Open the USGS event page ↗</a>';
+  p.style.display='block';$('#qclose').addEventListener('click',closeQuake);
+  if(S.globe){S.globe.ringsData([q]);if(fly){S.globe.controls().autoRotate=false;S.globe.pointOfView({lat:q.lat,lng:q.lng,altitude:1.9},900)}}}
+function closeQuake(){$('#qpop').style.display='none';S.selected=null;if(S.globe)S.globe.ringsData([])}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeQuake()});
+
+/* ---------- globe ---------- */
+function initGlobe(){
+  var el=$('#globe');
+  if(typeof Globe!=='function'){setStatus('#globestatus','<span class="flag na">UNAVAILABLE</span> The 3D globe library could not load. The earthquake list still works.','err');return}
+  var g;try{g=new Globe(el,{animateIn:false})}catch(e){g=Globe({animateIn:false})(el)}
+  S.globe=g;
+  g.backgroundColor('rgba(0,0,0,0)').showAtmosphere(true).atmosphereColor('#2ee6d6').atmosphereAltitude(0.16).showGraticules(true);
+  var m=g.globeMaterial();if(m&&m.color){m.color.set('#0b1d38');if(m.emissive)m.emissive.set('#050d1f');if('shininess' in m)m.shininess=8}
+  g.width(el.clientWidth).height(el.clientHeight);
+  if(window.ResizeObserver)new ResizeObserver(function(){g.width(el.clientWidth).height(el.clientHeight)}).observe(el);
+  var ctr=g.controls();ctr.autoRotate=true;ctr.autoRotateSpeed=0.35;ctr.addEventListener('start',function(){ctr.autoRotate=false});
+  g.pointOfView({lat:15,lng:-40,altitude:2.4});
+  g.pointLat('lat').pointLng('lng').pointAltitude(S.pAlt).pointRadius(function(q){return 0.18+Math.max(0,q.mag||0)*0.13}).pointColor(function(q){return magColor(q.mag)}).pointResolution(8).pointsMerge(false).pointsTransitionDuration(0)
+   .pointLabel(function(q){return '<div style="background:rgba(8,12,24,.92);border:1px solid #f2c14e;border-radius:8px;padding:6px 8px;font:13px system-ui;color:#e8ecf6"><b>M '+(q.mag==null?'n/a':q.mag.toFixed(1))+'</b> '+esc(q.place)+'<br>'+fmtUTC(q.time)+'</div>'})
+   .onPointClick(function(q){openQuake(q,false)});
+  g.ringLat('lat').ringLng('lng').ringColor(function(){return function(t){return 'rgba(255,111,97,'+(1-t)+')'}}).ringMaxRadius(5).ringPropagationSpeed(3).ringRepeatPeriod(900);
+  g.htmlLat('lat').htmlLng('lng').htmlAltitude(0.02).htmlElement(function(d){var e=document.createElement('div');e.className='sub-mk';e.style.color=d.k==='sun'?'#f2c14e':'#dfe6ff';e.innerHTML='<span class="ic">'+(d.k==='sun'?'☀':'☾')+'</span>'+(d.k==='sun'?'Sun overhead':'Moon overhead');return e});
+  g.pointsData(S.shown);
+  var errs=[];
+  var land=getJSON('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json',{keep:true}).then(function(topo){
+    if(typeof topojson==='undefined')throw new Error('map library missing');
+    g.polygonsData(topojson.feature(topo,topo.objects.land).features).polygonCapColor(function(){return 'rgba(46,230,214,0.17)'}).polygonSideColor(function(){return 'rgba(0,0,0,0)'}).polygonStrokeColor(function(){return 'rgba(46,230,214,0.6)'}).polygonAltitude(0.005).polygonsTransitionDuration(0);
+  }).catch(function(e){errs.push('continents ('+e.message+')')});
+  var plates=getJSON('https://cdn.jsdelivr.net/gh/fraxen/tectonicplates@master/GeoJSON/PB2002_boundaries.json',{keep:true}).then(function(d){
+    g.pathsData(d.features).pathPoints(function(f){return f.geometry.coordinates}).pathPointLat(function(p){return p[1]}).pathPointLng(function(p){return p[0]}).pathPointAlt(0.007).pathColor(function(){return 'rgba(255,111,97,0.9)'}).pathTransitionDuration(0);
+  }).catch(function(e){errs.push('plate boundaries ('+e.message+')')});
+  Promise.all([land,plates]).then(function(){S.ready.globe=true;setStatus('#globestatus',errs.length?'<span class="flag na">PARTLY UNAVAILABLE</span> Could not load: '+esc(errs.join(', '))+'.':'Continents: Natural Earth 1:110m. Plate boundaries: PB2002 (Bird, 2003). Sun and Moon overhead points are calculated for the selected time.',errs.length?'err':'')});
+}
+
+/* ---------- calculated positions ---------- */
+var BODIES=['Mercury','Venus','Earth','Mars','Jupiter','Saturn','Uranus','Neptune'];
+var PCOL={Sun:'#f2c14e',Mercury:'#b9b2a6',Venus:'#f2d29b',Earth:'#2ee6d6',Mars:'#ff6f61',Jupiter:'#e8b86a',Saturn:'#e9d58f',Uranus:'#8fe3f0',Neptune:'#7d95ff'};
+var PSIZE={Mercury:3.5,Venus:5,Earth:5.5,Mars:4.5,Jupiter:10,Saturn:8.5,Uranus:6.5,Neptune:6.5};
+var SEMI={Mercury:.387,Venus:.723,Earth:1,Mars:1.524,Jupiter:5.203,Saturn:9.537,Uranus:19.19,Neptune:30.07};
+function subPoint(A,body,t){var v=A.GeoVector(body,t,true);var vd=A.RotateVector(A.Rotation_EQJ_EQD(t),v);var eq=A.EquatorFromVector(vd);return {lat:eq.dec,lng:norm180(eq.ra*15-A.SiderealTime(t)*15)}}
+function phaseName(a){if(a<11.25||a>=348.75)return 'New Moon';if(a<78.75)return 'Waxing Crescent';if(a<101.25)return 'First Quarter';if(a<168.75)return 'Waxing Gibbous';if(a<191.25)return 'Full Moon';if(a<258.75)return 'Waning Gibbous';if(a<281.25)return 'Last Quarter';return 'Waning Crescent'}
+function moonSVG(f,waxing){var r=46,rx=Math.abs(1-2*f)*r,s1=waxing?1:0,s2;
+  if(waxing)s2=f<0.5?0:1;else s2=f<0.5?1:0;
+  return '<svg viewBox="-55 -55 110 110" aria-label="Moon phase drawing"><defs><radialGradient id="mg" cx="40%" cy="35%"><stop offset="0" stop-color="#fff8e1"/><stop offset="1" stop-color="#d9cfae"/></radialGradient></defs><circle r="'+r+'" fill="#1b2236" stroke="rgba(255,255,255,.15)"/>'
+   +(f>0.003?'<path d="M0,-'+r+' A'+r+','+r+' 0 0 '+s1+' 0,'+r+' A'+rx.toFixed(2)+','+r+' 0 0 '+s2+' 0,-'+r+' Z" fill="url(#mg)"/>':'')+'</svg>'}
+function fmtRA(h){var m=Math.round(h*60);return Math.floor(m/60)%24+'h '+String(m%60).padStart(2,'0')+'m'}
+function fmtDec(d){return (d>=0?'+':'−')+Math.abs(d).toFixed(1)+'°'}
+function safeCalc(){try{updateCelestial()}catch(e){console.warn(e);setStatus('#calcstatus','<span class="flag na">UNAVAILABLE</span> Calculation error: '+esc(e.message),'err');$('#moontxt').textContent='Calculation unavailable.'}}
+function updateCelestial(){
+  if(typeof Astronomy==='undefined')throw new Error('the Astronomy Engine library did not load');
+  var A=Astronomy,t=curTime();
+  var ang=A.MoonPhase(t),ill=A.Illumination('Moon',t),f=ill.phase_fraction,dist=A.GeoMoon(t).Length()*A.KM_PER_AU;
+  var sl=subPoint(A,'Moon',t),ss=subPoint(A,'Sun',t),nq=A.SearchMoonQuarter(t);
+  var QN=['New Moon','First Quarter','Full Moon','Last Quarter'];
+  $('#moonsvg').innerHTML=moonSVG(f,ang<180);
+  $('#moontxt').innerHTML='<div style="font-size:20px;font-weight:800;color:#fff">'+phaseName(ang)+'</div>'
+   +'<div class="kv"><span><span class="big" style="font-size:30px;color:var(--gold)">'+(f*100).toFixed(1)+'%</span><span class="unit">illuminated</span></span></div>'
+   +'<div>Distance from Earth: <b style="color:#fff">'+Math.round(dist).toLocaleString('en-US')+' km</b></div>'
+   +'<div>Moon overhead at: <b style="color:#fff">'+fmtLat(sl.lat)+', '+fmtLon(sl.lng)+'</b></div>'
+   +'<div>Sun overhead at: <b style="color:#fff">'+fmtLat(ss.lat)+', '+fmtLon(ss.lng)+'</b></div>'
+   +'<div>Phase angle '+ang.toFixed(1)+'° · next: '+QN[nq.quarter]+' '+fmtUTC(nq.time.date)+'</div>'
+   +'<div class="mini">For '+fmtUTC(t)+'</div>';
+  if(S.globe)S.globe.htmlElementsData([{k:'sun',lat:ss.lat,lng:ss.lng},{k:'moon',lat:sl.lat,lng:sl.lng}]);
+  var rows=BODIES.map(function(b){var o={b:b,lon:A.EclipticLongitude(b,t),r:A.HelioDistance(b,t)};if(b!=='Earth'){var eq=A.EquatorFromVector(A.GeoVector(b,t,true));o.ra=eq.ra;o.dec=eq.dec;o.de=eq.dist;try{o.con=A.Constellation(eq.ra,eq.dec).name}catch(e){o.con=''}}return o});
+  var se=A.EquatorFromVector(A.GeoVector('Sun',t,true)),scon='';try{scon=A.Constellation(se.ra,se.dec).name}catch(e){}
+  S.calc={t:t.getTime(),moonPct:f*100,moonKm:dist,sublunar:sl,subsolar:ss,rows:rows};
+  var h='<table><thead><tr><th>Body</th><th>Heliocentric longitude</th><th>Distance from Sun</th><th>Distance from Earth</th><th>RA (geocentric)</th><th>Dec</th><th>Constellation</th></tr></thead><tbody>'
+   +'<tr><td><b style="color:'+PCOL.Sun+'">● Sun</b></td><td>—</td><td>—</td><td>'+se.dist.toFixed(4)+' AU</td><td>'+fmtRA(se.ra)+'</td><td>'+fmtDec(se.dec)+'</td><td>'+esc(scon)+'</td></tr>'
+   +rows.map(function(o){return '<tr><td><b style="color:'+PCOL[o.b]+'">● '+o.b+'</b></td><td>'+o.lon.toFixed(2)+'°</td><td>'+o.r.toFixed(3)+' AU</td><td>'+(o.b==='Earth'?'—':o.de.toFixed(3)+' AU')+'</td><td>'+(o.b==='Earth'?'—':fmtRA(o.ra))+'</td><td>'+(o.b==='Earth'?'—':fmtDec(o.dec))+'</td><td>'+(o.b==='Earth'?'—':esc(o.con))+'</td></tr>'}).join('')+'</tbody></table>';
+  $('#ptable').innerHTML=h;
+  $('#orrery').innerHTML=orrery(rows,t);
+  setStatus('#calcstatus','Calculated for '+fmtUTC(t)+' with Astronomy Engine.');S.ready.calc=true;
+}
+function orrery(rows,t){var R=196,sc=function(a){return Math.sqrt(a)/Math.sqrt(31)*R};
+  var s='<svg viewBox="-215 -215 430 430" role="img" aria-label="Top-down solar system view, not to scale"><defs><radialGradient id="sung"><stop offset="0" stop-color="#fff3c4"/><stop offset=".5" stop-color="#f2c14e"/><stop offset="1" stop-color="rgba(242,193,78,0)"/></radialGradient></defs>';
+  s+='<line x1="0" y1="0" x2="208" y2="0" stroke="rgba(242,193,78,.35)" stroke-dasharray="3 4"/><text x="206" y="-6" fill="#9aa6bf" font-size="10" text-anchor="end">0° (♈ vernal equinox direction)</text>';
+  BODIES.forEach(function(b){s+='<circle r="'+sc(SEMI[b]).toFixed(1)+'" fill="none" stroke="rgba(255,255,255,'+(b==='Earth'?.28:.12)+')"/>'});
+  s+='<circle r="22" fill="url(#sung)"/><circle r="8" fill="#f2c14e"/>';
+  rows.forEach(function(o){var rr=sc(o.r),a=o.lon*Math.PI/180,x=rr*Math.cos(a),y=-rr*Math.sin(a);
+    if(o.b==='Saturn')s+='<ellipse cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" rx="'+(PSIZE.Saturn*1.8)+'" ry="'+(PSIZE.Saturn*.55)+'" fill="none" stroke="#e9d58f" stroke-width="1.5"/>';
+    s+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+PSIZE[o.b]+'" fill="'+PCOL[o.b]+'"><title>'+o.b+': '+o.lon.toFixed(1)+'°, '+o.r.toFixed(2)+' AU</title></circle>';
+    s+='<text x="'+(x+PSIZE[o.b]+3).toFixed(1)+'" y="'+(y+3.5).toFixed(1)+'" fill="#e8ecf6" font-size="'+(SEMI[o.b]<2?9:11)+'">'+o.b+'</text>'});
+  s+='<text x="-208" y="206" fill="#9aa6bf" font-size="10">'+fmtUTC(t)+' · not to scale</text></svg>';return s}
+
+/* ---------- charts ---------- */
+function lineChart(series,o){o=o||{};var W=600,H=o.h||150,L=46,Rr=8,T=10,B=22;
+  var all=[];series.forEach(function(s){all=all.concat(s.pts)});if(!all.length)return '<div class="src">No readings to chart.</div>';
+  var t0=Infinity,t1=-Infinity,f=o.log?function(v){return Math.log10(v)}:function(v){return v},y0=Infinity,y1=-Infinity;
+  all.forEach(function(p){if(p.t<t0)t0=p.t;if(p.t>t1)t1=p.t;var v=f(p.v);if(v<y0)y0=v;if(v>y1)y1=v});
+  if(o.zero){y0=Math.min(y0,0);y1=Math.max(y1,0)}
+  if(o.log){y0=Math.floor(y0);y1=Math.ceil(y1);if(y1-y0<2)y1=y0+2}else{var pd=(y1-y0)*.08||1;y0-=pd;y1+=pd}
+  var X=function(t){return L+(t-t0)/((t1-t0)||1)*(W-L-Rr)},Y=function(v){return T+(1-(v-y0)/(y1-y0))*(H-T-B)};
+  var s='<svg viewBox="0 0 '+W+' '+H+'">';
+  if(o.log){for(var k=y0;k<=y1;k++){var lab=o.bands&&o.bands[k]?o.bands[k]:'1e'+k;s+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+Y(k)+'" y2="'+Y(k)+'" stroke="rgba(255,255,255,.08)"/><text x="'+(L-6)+'" y="'+(Y(k)+4)+'" fill="#9aa6bf" font-size="11" text-anchor="end">'+lab+'</text>'}}
+  else{for(var i=0;i<=3;i++){var v=y0+(y1-y0)*i/3;s+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="rgba(255,255,255,.07)"/><text x="'+(L-6)+'" y="'+(Y(v)+4)+'" fill="#9aa6bf" font-size="11" text-anchor="end">'+Math.round(v)+'</text>'}}
+  if(o.zero&&!o.log)s+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+Y(0)+'" y2="'+Y(0)+'" stroke="rgba(255,255,255,.35)" stroke-dasharray="4 4"/>';
+  series.forEach(function(se){var d='',prev=null;se.pts.forEach(function(p){var gap=prev&&p.t-prev.t>15*6e4;d+=(d===''||gap?'M':'L')+X(p.t).toFixed(1)+','+Y(f(p.v)).toFixed(1);prev=p});
+    s+='<path d="'+d+'" fill="none" stroke="'+se.color+'" stroke-width="1.7" stroke-linejoin="round"/>'});
+  [t0,(t0+t1)/2,t1].forEach(function(t,i){s+='<text x="'+X(t)+'" y="'+(H-5)+'" fill="#9aa6bf" font-size="11" text-anchor="'+(['start','middle','end'][i])+'">'+hhmm(t)+(i===2?' UTC':'')+'</text>'});
+  if(o.unit)s+='<text x="4" y="12" fill="#9aa6bf" font-size="11">'+o.unit+'</text>';
+  return s+'</svg>'}
+
+/* ---------- NOAA SWPC ---------- */
+function kpLabel(k){var b=Math.round(k),d=k-b;return b+(d<-0.1?'−':d>0.1?'+':'')}
+function kpColor(k){var r=Math.round(k);return r>=5?'#ff6f61':r>=4?'#f2c14e':'#2ee6d6'}
+function gScale(k){var r=Math.round(k);return r>=9?'G5':r>=8?'G4':r>=7?'G3':r>=6?'G2':r>=5?'G1':null}
+function loadKp(){
+  var a=getJSON(SWPC+'/products/noaa-planetary-k-index.json').then(function(d){var rows;
+    if(Array.isArray(d[0])){var h=d[0],it=h.indexOf('time_tag'),ik=h.indexOf('Kp');rows=d.slice(1).map(function(r){return {t:parseUTC(r[it]),kp:parseFloat(r[ik])}})}
+    else rows=d.map(function(r){return {t:parseUTC(r.time_tag),kp:parseFloat(r.Kp!=null?r.Kp:r.kp)}});
+    rows=rows.filter(function(r){return isFinite(r.t)&&isFinite(r.kp)}).sort(function(x,y){return x.t-y.t});
+    if(!rows.length)throw new Error('no readings in file');
+    S.kp=rows;var l=rows[rows.length-1],g=gScale(l.kp),r=Math.round(l.kp);
+    $('#kpval').innerHTML='<span class="big" style="color:'+kpColor(l.kp)+'">'+kpLabel(l.kp)+'</span><span class="badge" style="background:'+kpColor(l.kp)+';color:#141414">'+(g?g+' geomagnetic storm':r>=4?'Active':r>=3?'Unsettled':'Quiet')+'</span>';
+    setStatus('#kpstatus','Latest 3-hour Kp (observed): '+fmtUTC(l.t)+'–'+hhmm(l.t+3*HOUR)+' UTC '+fresh(l.t+3*HOUR,6*60));S.ready.kp=true;
+  }).catch(function(e){S.ready.kp='err';$('#kpval').innerHTML='<span class="flag na">UNAVAILABLE</span>';setStatus('#kpstatus','NOAA Kp data could not be loaded ('+esc(e.message)+').','err')});
+  var b=getJSON(SWPC+'/json/planetary_k_index_1m.json').then(function(d){var l=null;d.forEach(function(r){var t=parseUTC(r.time_tag);if(isFinite(t)&&(!l||t>l.t))l={t:t,k:+r.estimated_kp}});
+    if(!l||!isFinite(l.k))throw new Error('no readings');
+    $('#kp1m').innerHTML='Estimated Kp (1-minute, preliminary): <b style="color:'+kpColor(l.k)+'">'+l.k.toFixed(2)+'</b> at '+fmtUTC(l.t)+' '+fresh(l.t,20);
+  }).catch(function(e){$('#kp1m').innerHTML='Estimated 1-minute Kp: <span class="flag na">UNAVAILABLE</span>'});
+  return Promise.allSettled([a,b]);
+}
+function rtsw(url){return getJSON(url).then(function(d){var act=d.filter(function(r){return r.active});if(!act.length)act=d;
+  return act.map(function(r){r._t=parseUTC(r.time_tag);return r}).filter(function(r){return isFinite(r._t)}).sort(function(a,b){return a._t-b._t})})}
+function loadWind(){
+  return rtsw(SWPC+'/json/rtsw/rtsw_wind_1m.json').then(function(rows){
+    rows=rows.filter(function(r){return r.proton_speed!=null});if(!rows.length)throw new Error('no speed readings');
+    var l=rows[rows.length-1],v=l.proton_speed,c=v>=600?'#ff6f61':v>=450?'#f2c14e':'#2ee6d6';
+    $('#swval').innerHTML='<span><span class="big" style="color:'+c+'">'+Math.round(v)+'</span><span class="unit">km/s</span></span><span class="badge" style="background:'+c+';color:#141414">'+(v>=600?'High':v>=450?'Elevated':'Typical')+'</span>'+(l.proton_density!=null?'<span class="src">Density '+l.proton_density.toFixed(1)+' p/cm³</span>':'');
+    $('#swchart').innerHTML=lineChart([{pts:rows.map(function(r){return {t:r._t,v:r.proton_speed}}),color:'#2ee6d6'}],{unit:'km/s'});
+    setStatus('#swstatus','Observed '+fmtUTC(l._t)+' · spacecraft: '+esc(l.source||'n/a')+' '+fresh(l._t,20));S.ready.wind=true;
+  }).catch(function(e){
+    return getJSON(SWPC+'/products/summary/solar-wind-speed.json').then(function(d){var r=d[0]||d,t=parseUTC(r.time_tag),v=+r.proton_speed;if(!isFinite(v))throw e;
+      $('#swval').innerHTML='<span><span class="big">'+Math.round(v)+'</span><span class="unit">km/s</span></span>';$('#swchart').innerHTML='<div class="src">History chart unavailable.</div>';
+      setStatus('#swstatus','Observed '+fmtUTC(t)+' (summary product) '+fresh(t,20));S.ready.wind=true;
+    }).catch(function(){S.ready.wind='err';$('#swval').innerHTML='<span class="flag na">UNAVAILABLE</span>';$('#swchart').innerHTML='';setStatus('#swstatus','NOAA solar-wind data could not be loaded ('+esc(e.message)+').','err')})});
+}
+function loadMag(){
+  return rtsw(SWPC+'/json/rtsw/rtsw_mag_1m.json').then(function(rows){
+    rows=rows.filter(function(r){return r.bz_gsm!=null&&r.bt!=null});if(!rows.length)throw new Error('no field readings');
+    var l=rows[rows.length-1],bz=l.bz_gsm,c=bz<=-10?'#ff2f6d':bz<0?'#ff6f61':'#2ee6d6';
+    $('#imfval').innerHTML='<span><span class="mini">Bz</span> <span class="big" style="color:'+c+'">'+(bz>0?'+':'')+bz.toFixed(1)+'</span><span class="unit">nT</span></span><span><span class="mini">Bt</span> <span class="big" style="font-size:26px;color:var(--gold)">'+l.bt.toFixed(1)+'</span><span class="unit">nT</span></span><span class="badge" style="background:'+c+';color:#141414">'+(bz<0?'Southward':'Northward')+'</span>';
+    $('#imfchart').innerHTML=lineChart([{pts:rows.map(function(r){return {t:r._t,v:r.bt}}),color:'#f2c14e'},{pts:rows.map(function(r){return {t:r._t,v:r.bz_gsm}}),color:'#ff6f61'}],{unit:'nT',zero:true});
+    setStatus('#imfstatus','Observed '+fmtUTC(l._t)+' · spacecraft: '+esc(l.source||'n/a')+' '+fresh(l._t,20));S.ready.mag=true;
+  }).catch(function(e){S.ready.mag='err';$('#imfval').innerHTML='<span class="flag na">UNAVAILABLE</span>';$('#imfchart').innerHTML='';setStatus('#imfstatus','NOAA magnetic-field data could not be loaded ('+esc(e.message)+').','err')});
+}
+var FBASE={A:1e-8,B:1e-7,C:1e-6,M:1e-5,X:1e-4};
+function fluxClass(f){var L=f>=1e-4?'X':f>=1e-5?'M':f>=1e-6?'C':f>=1e-7?'B':'A';return L+(f/FBASE[L]).toFixed(1)}
+function clsFlux(c){c=String(c||'');return (FBASE[c[0]]||0)*(parseFloat(c.slice(1))||1)}
+function loadXray(){
+  return getJSON(SWPC+'/json/goes/primary/xrays-1-day.json').then(function(d){
+    var rows=d.filter(function(r){return r.energy==='0.1-0.8nm'&&r.flux>0}).map(function(r){return {t:parseUTC(r.time_tag),v:+r.flux,sat:r.satellite}}).filter(function(r){return isFinite(r.t)}).sort(function(a,b){return a.t-b.t});
+    if(!rows.length)throw new Error('no readings');var l=rows[rows.length-1],cl=fluxClass(l.v),c={X:'#ff2f6d',M:'#ff6f61',C:'#f2c14e'}[cl[0]]||'#2ee6d6';
+    $('#xrval').innerHTML='<span><span class="mini">Current X-ray level</span> <span class="big" style="color:'+c+'">'+cl+'</span></span>';
+    $('#xrchart').innerHTML=lineChart([{pts:rows,color:'#f2c14e'}],{log:true,bands:{'-8':'A','-7':'B','-6':'C','-5':'M','-4':'X','-3':'X10'},unit:'W/m²'});
+    setStatus('#xrstatus','GOES-'+esc(l.sat)+' 0.1–0.8 nm flux observed '+fmtUTC(l.t)+' '+fresh(l.t,20));S.ready.xray=true;
+  }).catch(function(e){S.ready.xray='err';$('#xrval').innerHTML='<span class="flag na">UNAVAILABLE</span>';$('#xrchart').innerHTML='';setStatus('#xrstatus','NOAA X-ray flux could not be loaded ('+esc(e.message)+').','err')});
+}
+function loadFlares(){
+  return getJSON(SWPC+'/json/goes/primary/xray-flares-7-day.json').then(function(d){
+    var seen={},fl=[];d.forEach(function(f){var cls=f.max_class||f.current_class;var key=f.begin_time;if(!cls||seen[key])return;seen[key]=1;fl.push({begin:parseUTC(f.begin_time),peak:parseUTC(f.max_time),end:parseUTC(f.end_time),cls:cls,sat:f.satellite})});
+    fl=fl.filter(function(f){return isFinite(f.peak)}).sort(function(a,b){return b.peak-a.peak});S.flares=fl;
+    var cnt={C:0,M:0,X:0};fl.forEach(function(f){if(cnt[f.cls[0]]!=null)cnt[f.cls[0]]++});
+    var big=fl.slice().sort(function(a,b){return clsFlux(b.cls)-clsFlux(a.cls)})[0];
+    $('#flsum').innerHTML='<b style="color:#fff">Flare reports, past 7 days:</b> '+fl.length+' total · '+cnt.C+' C-class · <span style="color:var(--coral)">'+cnt.M+' M-class</span> · <span style="color:#ff2f6d">'+cnt.X+' X-class</span>'+(big?' · largest '+esc(big.cls)+' peaking '+fmtUTC(big.peak):'');
+    $('#fltable').innerHTML=fl.length?'<table><thead><tr><th>Peak (UTC)</th><th>Class</th><th>Begin</th><th>End</th></tr></thead><tbody>'+fl.slice(0,8).map(function(f){var c={X:'#ff2f6d',M:'#ff6f61',C:'#f2c14e'}[f.cls[0]]||'#cfd6e6';return '<tr><td>'+fmtUTC(f.peak).replace(' UTC','')+'</td><td><b style="color:'+c+'">'+esc(f.cls)+'</b></td><td>'+hhmm(f.begin)+'</td><td>'+(isFinite(f.end)?hhmm(f.end):'ongoing')+'</td></tr>'}).join('')+'</tbody></table>':'<div class="src">No flares reported in the past 7 days.</div>';
+    var lt=fl.length?fl[0].peak:NaN;
+    setStatus('#flstatus','Most recent reported flare peak: '+(isFinite(lt)?fmtUTC(lt)+' ('+ago(Date.now()-lt)+')':'none in 7 days')+'. Retrieved '+fmtUTC(Date.now())+'.');S.ready.flares=true;
+  }).catch(function(e){S.ready.flares='err';S.flares=null;$('#flsum').innerHTML='';$('#fltable').innerHTML='<span class="flag na">UNAVAILABLE</span>';setStatus('#flstatus','NOAA flare reports could not be loaded ('+esc(e.message)+').','err')});
+}
+function renderTimeline(){var el=$('#timeline');var kp=S.kp||[],fl=S.flares||[];
+  if(!kp.length&&!fl.length){if(S.ready.kp==='err'&&S.ready.flares==='err'){el.innerHTML='<span class="flag na">UNAVAILABLE</span>';setStatus('#tlstatus','Timeline needs NOAA Kp or flare data, which could not be loaded.','err')}return}
+  var W=900,H=240,L=30,R=10,T=40,B=26,now=Date.now();
+  var t0=kp.length?kp[0].t:now-7*DAY,t1=Math.max(now,kp.length?kp[kp.length-1].t+3*HOUR:now);
+  var X=function(t){return L+(t-t0)/(t1-t0)*(W-L-R)},Y=function(k){return T+(1-k/9)*(H-T-B)};
+  var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Kp index and solar flares over recent days">';
+  [0,3,5,7,9].forEach(function(k){s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(k)+'" y2="'+Y(k)+'" stroke="rgba(255,255,255,'+(k===5?0:.07)+')"/><text x="'+(L-6)+'" y="'+(Y(k)+4)+'" fill="#9aa6bf" font-size="11" text-anchor="end">'+k+'</text>'});
+  s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(5)+'" y2="'+Y(5)+'" stroke="rgba(255,111,97,.6)" stroke-dasharray="5 4"/><text x="'+(W-R)+'" y="'+(Y(5)-4)+'" fill="#ff6f61" font-size="11" text-anchor="end">G1 storm level (Kp 5)</text>';
+  var d0=new Date(t0);d0.setUTCHours(0,0,0,0);for(var d=d0.getTime()+DAY;d<t1;d+=DAY){s+='<line x1="'+X(d)+'" x2="'+X(d)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="rgba(255,255,255,.08)"/><text x="'+(X(d)+3)+'" y="'+(H-8)+'" fill="#9aa6bf" font-size="11">'+new Date(d).toISOString().slice(5,10)+'</text>'}
+  kp.forEach(function(r){var x=X(r.t),w=Math.max(1,X(r.t+3*HOUR)-x-1.5);s+='<rect x="'+x.toFixed(1)+'" y="'+Y(r.kp).toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+(Y(0)-Y(r.kp)).toFixed(1)+'" rx="1.5" fill="'+kpColor(r.kp)+'" opacity=".9"><title>Kp '+kpLabel(r.kp)+' · '+fmtUTC(r.t)+'–'+hhmm(r.t+3*HOUR)+' UTC</title></rect>'});
+  fl.forEach(function(f){var L0=f.cls[0];if('CMX'.indexOf(L0)<0||f.peak<t0||f.peak>t1)return;var x=X(f.peak),sz=L0==='X'?8:L0==='M'?6:3.5,c=L0==='X'?'#ff2f6d':L0==='M'?'#ff6f61':'#f2c14e',y=T-12;
+    s+='<path d="M'+(x-sz).toFixed(1)+','+(y-sz).toFixed(1)+' L'+(x+sz).toFixed(1)+','+(y-sz).toFixed(1)+' L'+x.toFixed(1)+','+(y+sz*.6).toFixed(1)+' Z" fill="'+c+'"><title>'+esc(f.cls)+' flare peak '+fmtUTC(f.peak)+'</title></path>';
+    if(L0!=='C')s+='<text x="'+x.toFixed(1)+'" y="'+(y-sz-3)+'" fill="'+c+'" font-size="10.5" font-weight="700" text-anchor="middle">'+esc(f.cls)+'</text>'});
+  var st=curTime().getTime();if(st>=t0&&st<=t1)s+='<line x1="'+X(st)+'" x2="'+X(st)+'" y1="'+(T-4)+'" y2="'+(H-B)+'" stroke="#f2c14e" stroke-width="2" stroke-dasharray="5 4"/>';
+  s+='<text x="'+L+'" y="'+(H-B+14)+'" fill="#9aa6bf" font-size="11"> </text></svg>';
+  el.innerHTML='<div class="tscroll"><div style="min-width:620px">'+s+'</div></div>';
+  setStatus('#tlstatus','Kp: observed 3-hour values, '+fmtUTC(t0)+' to '+fmtUTC(t1)+(S.kp?'':' (Kp unavailable)')+'. Flares: GOES X-ray flare reports, peak times'+(S.flares?'':' (unavailable)')+'.'+(st<t0?' The selected time is earlier than this timeline.':''));
+}
+
+/* ---------- refresh ---------- */
+function refreshAll(){var b=$('#btnRefresh');b.disabled=true;b.textContent='Refreshing…';
+  if(isLive()){S.anchor=Date.now();updateTimeUI();safeCalc()}
+  return Promise.allSettled([loadQuakes(true),loadKp(),loadFlares(),loadXray(),loadWind(),loadMag()]).then(function(){renderTimeline();
+    $('#lastref').textContent='Last refreshed '+hhmm(Date.now())+' UTC · auto-refresh every 5 min';b.disabled=false;b.textContent='↻ Refresh data';S.ready.all=true})}
+setInterval(refreshAll,REFRESH_MS);
+setInterval(function(){if(isLive()){updateTimeUI();safeCalc();renderTimeline()}},60e3);
+
+updateTimeUI();
+try{initGlobe()}catch(e){console.warn(e);setStatus('#globestatus','<span class="flag na">UNAVAILABLE</span> The globe could not start ('+esc(e.message)+'). The earthquake list still works.','err')}
+safeCalc();
+refreshAll();
+})();
+</script>
+</body>
+</html>
