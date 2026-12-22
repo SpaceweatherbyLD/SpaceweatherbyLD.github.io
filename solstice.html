@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Earth, Two Seasons | Space Weather by LD</title>
+<meta name="description" content="Spin Earth and explore 24 hours of daylight on the December 2026 solstice.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="One Earth, Two Seasons">
+<meta property="og:description" content="Same Sun. Opposite seasons. Explore the December solstice with an interactive globe.">
+<meta property="og:image" content="https://spaceweatherbyld.github.io/solstice-preview.png">
+<meta property="og:url" content="https://spaceweatherbyld.github.io/solstice.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://spaceweatherbyld.github.io/solstice-preview.png">
+<style>
+html,body{height:100%;margin:0;background:#080f1e;color:#f6f8ff;font-family:system-ui,sans-serif}body{overflow:hidden}iframe{display:block;border:0;width:100%;height:100%;height:100dvh}#closed{box-sizing:border-box;max-width:42rem;margin:0 auto;padding:3rem 1.25rem;line-height:1.5}#closed h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1}a{color:#a8c4df}
+</style>
+</head><body><main id="closed"><h1>One Earth, Two Seasons</h1><p>The December solstice interactive event has ended.</p><p><a href="./">Explore Space Weather by LD</a></p></main>
+<script>
+const expiry = Date.parse("2026-12-22T21:13:10Z");
+const closed = document.getElementById("closed");
+let globe;
+function expire(){if(globe){globe.remove();globe=null;}closed.hidden=false;}
+if(Date.now()<expiry){globe=document.createElement("iframe");globe.title="One Earth, Two Seasons interactive globe";globe.src="https://one-earth-two-seasons.racinghero66.chatgpt.site/";closed.hidden=true;document.body.appendChild(globe);setTimeout(expire,Math.max(0,expiry-Date.now()));document.addEventListener("visibilitychange",()=>{if(Date.now()>=expiry)expire();});}
+</script></body></html>
