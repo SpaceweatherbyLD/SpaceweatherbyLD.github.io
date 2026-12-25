@@ -1,0 +1,65 @@
+{
+  "updated": "2026-12-25",
+  "entries": [
+    {
+      "id": "hubble-ds-tuc-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Exoplanets",
+      "status": "Peer-reviewed result reported by mission team",
+      "title": "A young star may be drawing away its planet's atmosphere",
+      "summary": "Hubble observations of DS Tucanae A b indicate that hydrogen escaping the planet is moving inward toward its host star. The research team interprets the pattern as magnetic siphoning.",
+      "evidence": "Ultraviolet spectra obtained across multiple transits indicate hydrogen approaching the star at roughly 100–400 km/s. Gas was detected on both sides of the planet. Researchers compared the observations with physical models.",
+      "inference": "The team favors a model in which the stellar magnetic field captures escaping material. This offers a mechanism for atmospheric evolution around active young stars.",
+      "unknown": "How widespread this process is and how the escape rate changes over the lifetime of the star are unresolved. The artist's illustration is not a photograph or direct image of the gas.",
+      "question": "What observation would distinguish gas moving toward a star from gas merely flowing away from a planet?",
+      "source": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "agency": "NASA Hubble mission team",
+      "paper": "https://www.nature.com/articles/s41550-026-03038-7",
+      "paperNote": "Journal link from the mission report; full paper not independently retrieved."
+    },
+    {
+      "id": "roman-coronagraph-2026-12-22",
+      "date": "2026-12-22",
+      "category": "Technology",
+      "status": "Mission technology milestone",
+      "title": "Roman demonstrates starlight suppression beyond 10 million to one",
+      "summary": "NASA reported that the Roman telescope's coronagraph exceeded its minimum performance target during commissioning, reducing starlight by a factor greater than ten million.",
+      "evidence": "The instrument team tested the system on Beta Carinae and 11 Ursae Minoris, using a mask, actively adjusted mirrors and image processing to suppress residual starlight.",
+      "inference": "Improved contrast can help future instruments detect faint planets close to bright stars. Roman is demonstrating the technology; it has not demonstrated detection of a true Earth analog.",
+      "unknown": "Planet detectability also depends on separation, wavelength, noise and instrument performance. NASA's future comparison is Earth–Sun reflected-light contrast of roughly 10 billion to one.",
+      "question": "If the planet is ten billion times fainter than its star, how much further must a ten-million-fold suppression improve in a simplified contrast budget?",
+      "source": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+      "agency": "NASA Roman mission team",
+      "model": "contrast"
+    },
+    {
+      "id": "voyager1-2026-12-22",
+      "date": "2026-12-22",
+      "category": "Missions",
+      "status": "Mission operations update",
+      "title": "Voyager 1 resumes returning scientific measurements",
+      "summary": "NASA says Voyager 1 began transmitting scientific information again after an interruption in November; the first resumed science data reached Earth on December 19.",
+      "evidence": "Engineering telemetry returned December 8. Commands to resume science transmissions were sent December 17. NASA reported the recovered science signal two days later.",
+      "inference": "Long light-travel time imposes a major constraint on remote operations. At approximately one light-day from Earth, a command-and-response exchange takes about two days before processing time.",
+      "unknown": "Engineers are reviewing onboard computer memory and expect further clock and antenna-pointing adjustments in early 2027. The recovery is an operational milestone, not a newly observed astronomical phenomenon.",
+      "question": "Why would a rapid test-and-retry process be impractical when each round trip takes two days?",
+      "source": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+      "agency": "NASA Voyager mission team",
+      "model": "delay"
+    },
+    {
+      "id": "imap-2026-12-08",
+      "date": "2026-12-08",
+      "category": "Heliophysics",
+      "status": "Early mission findings",
+      "title": "IMAP resolves new features at the heliosphere's boundary",
+      "summary": "The first six months of IMAP observations revealed structure at the outer boundary of the Sun's particle-and-field environment, including a narrow feature called the filament.",
+      "evidence": "The spacecraft measures energetic neutral atoms arriving from distant regions, giving researchers an indirect map of the heliosphere. Its new observations resolved details earlier instruments could not.",
+      "inference": "Researchers propose that interacting streams of solar wind form vortices and a scalloped outer boundary. The newly resolved filament is evidence consistent with that model.",
+      "unknown": "The origin and changes of the filament need further tracking. An inferred boundary map is not a direct photograph of the heliosphere, and early findings may be refined.",
+      "question": "What repeated observations would test whether the filament moves as the proposed solar-wind vortex model predicts?",
+      "source": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "agency": "NASA IMAP mission team"
+    }
+  ]
+}
