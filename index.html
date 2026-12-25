@@ -116,6 +116,49 @@ svg text{font-family:inherit}
 .mini{font-size:12px;color:var(--muted)}
 footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);font-size:13px;line-height:1.6;border-top:1px solid var(--line)}
 .lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);margin-top:8px}
+
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.jump a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(46,230,214,.4);background:rgba(46,230,214,.08);color:var(--turq);text-decoration:none;font-weight:700;font-size:14px}
+.jump a:hover,.jump a:focus-visible{border-color:var(--gold);color:var(--gold)}
+#dispatches,#alerts,#hub{scroll-margin-top:24px}
+@media(min-width:760px){#dispatches,#alerts,#hub{scroll-margin-top:210px}}
+.dispatch-grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:980px){.dispatch-grid{grid-template-columns:1fr 1fr}}
+.dispatch{display:flex;flex-direction:column;gap:10px;min-width:0}
+.dispatch video{width:100%;aspect-ratio:16/9;background:#02040a;border-radius:14px;border:1px solid var(--line)}
+.d-kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.d-slot{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1d1500;background:var(--gold);border-radius:999px;padding:3px 9px}
+.d-time{font-size:13px;color:var(--muted)}
+.dispatch h3{margin:0;font-size:20px;line-height:1.25;display:block}
+.dispatch p{margin:0;line-height:1.55;font-size:15px}
+.reads{display:flex;flex-wrap:wrap;gap:8px}
+.read{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:12px;padding:7px 10px;min-width:108px}
+.read b{display:block;font-size:15px;color:var(--gold);font-variant-numeric:tabular-nums}
+.read span{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+.tie{border-left:3px solid var(--turq);padding:8px 12px;background:rgba(46,230,214,.06);border-radius:8px;color:#d7fbf7;font-size:14.5px;line-height:1.5}
+.d-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.d-actions .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.alerts-wrap{display:grid;gap:14px}
+@media(min-width:900px){.alerts-wrap{grid-template-columns:1.15fr .85fr}}
+.price{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;margin:8px 0 4px}
+.price .big{color:var(--gold)}
+.alert-list{margin:8px 0 0;padding-left:18px;line-height:1.6}
+.soon{border:1px dashed rgba(242,193,78,.55);border-radius:16px;padding:16px;background:rgba(242,193,78,.06)}
+.soon h3{margin:0 0 8px}
+.hub-hero{display:grid;gap:14px;margin-bottom:14px}
+@media(min-width:900px){.hub-hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center}}
+.sdo-frame{margin:0;background:#02040a;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.sdo-frame img{display:block;width:100%;height:auto;background:#000}
+.sdo-frame figcaption{padding:8px 12px;font-size:12.5px;color:var(--muted)}
+.hub-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.hub-card{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:16px;padding:14px;min-height:150px}
+.hub-card:hover,.hub-card:focus-visible{border-color:rgba(242,193,78,.6)}
+.hub-card h3{margin:0;font-size:16px;display:block}
+.hub-card p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.45}
+.hub-card .go{margin-top:auto;color:var(--turq);font-weight:700;font-size:13.5px}
+.src-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.src-links a{font-size:13px}
+
 </style>
 </head>
 <body>
@@ -126,6 +169,12 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
   Data: <a href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">USGS Earthquake Hazards Program</a>, <a href="https://www.swpc.noaa.gov/" target="_blank" rel="noopener">NOAA SWPC</a>.
   Calculations: <a href="https://github.com/cosinekitty/astronomy" target="_blank" rel="noopener">Astronomy Engine</a>.
   An independent site by LD, not affiliated with or endorsed by USGS or NOAA.</p>
+
+  <nav class="jump" aria-label="Jump to site sections">
+    <a href="#dispatches">Daily Dispatches</a>
+    <a href="#alerts">Storm &amp; Aurora Alerts</a>
+    <a href="#hub">Global Space Weather Hub</a>
+  </nav>
 </header>
 
 <div class="timebar"><div class="tb-in">
@@ -229,6 +278,101 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
   <div class="src">Heliocentric longitude is measured in the ecliptic of date from the vernal equinox. Right ascension and declination are geocentric (J2000). Calculated with <a href="https://github.com/cosinekitty/astronomy" target="_blank" rel="noopener">Astronomy Engine</a>.</div>
   <div id="calcstatus" class="status"></div>
 </section>
+
+<section id="dispatches" aria-labelledby="dispatches-title">
+  <div class="sec-h"><h2 id="dispatches-title">Daily Dispatches</h2><span class="tag rep">Twice a day · verified NOAA &amp; USGS readings</span></div>
+  <p class="note">Morning and evening space-weather videos from Space Weather by LD, with the readings shown in each video and a plain-English tie to space and travel between worlds. Newest first.</p>
+  <div id="dispatchList" class="dispatch-grid"><p class="src">Loading dispatches…</p></div>
+  <div id="dispatchStatus" class="status"></div>
+</section>
+
+<section id="alerts" aria-labelledby="alerts-title">
+  <div class="sec-h"><h2 id="alerts-title">Storm &amp; Aurora Alerts</h2><span class="tag calc">Launching soon</span></div>
+  <div class="alerts-wrap">
+    <div class="card mix">
+      <h3>Know before the sky changes</h3>
+      <p class="src">The free live dashboard on this site stays open 24/7. A paid alerts tier is planned for people who want a heads-up when conditions shift.</p>
+      <div class="price"><span class="big">$5</span><span class="unit">/ month</span><span class="src">or $50 / year</span></div>
+      <ul class="alert-list">
+        <li>Real-time G2+ geomagnetic storm watches</li>
+        <li>Aurora visibility alerts</li>
+        <li>Major solar flares</li>
+        <li>Deep-quake dispatches</li>
+      </ul>
+    </div>
+    <div class="soon">
+      <h3>Get notified when alerts launch</h3>
+      <p class="src">Launching soon — free live dashboard stays open 24/7. This button opens your email app with a waitlist note. Nothing is submitted from this page.</p>
+      <p style="margin:12px 0 0"><a class="btn primary linkbtn" href="mailto:22v6hge2@mail.grokbot.com?subject=Space%20Weather%20by%20LD%20Alerts%20Waitlist">Get Notified When Alerts Launch</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="hub" aria-labelledby="hub-title">
+  <div class="sec-h"><h2 id="hub-title">Global Space Weather Hub</h2><span class="tag rep">Credible sources worldwide</span></div>
+  <p class="note">Official agencies that watch the Sun, the solar wind, geomagnetic storms, aurora, and earthquakes. Space Weather by LD is independent and is not affiliated with these agencies.</p>
+  <div class="hub-hero">
+    <figure class="sdo-frame">
+      <img id="sdoimg" src="https://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_0193.jpg" alt="Latest NASA Solar Dynamics Observatory image of the Sun in AIA 193 angstroms" width="1024" height="1024" loading="lazy" decoding="async">
+      <figcaption>Live official NASA SDO image, AIA 193 Å. <a href="https://sdo.gsfc.nasa.gov/" target="_blank" rel="noopener">Solar Dynamics Observatory</a></figcaption>
+    </figure>
+    <div class="card calc">
+      <h3>Start with the official picture</h3>
+      <p class="src">The Sun image is the latest frame published by NASA's Solar Dynamics Observatory. Use the cards below for NOAA scales, aurora forecasts, European and Australian space-weather services, the GFZ Kp index, and USGS earthquakes.</p>
+      <div class="src-links">
+        <a href="https://www.swpc.noaa.gov/products/planetary-k-index" target="_blank" rel="noopener">NOAA Kp</a>
+        <a href="https://www.swpc.noaa.gov/products/real-time-solar-wind" target="_blank" rel="noopener">NOAA solar wind</a>
+        <a href="https://www.spaceweather.gov/noaa-scales-explanation" target="_blank" rel="noopener">NOAA R/S/G scales</a>
+        <a href="https://www.swpc.noaa.gov/products/aurora-30-minute-forecast" target="_blank" rel="noopener">NOAA OVATION aurora</a>
+        <a href="https://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_0304.jpg" target="_blank" rel="noopener">SDO AIA 304 Å</a>
+        <a href="https://ccmc.gsfc.nasa.gov/tools/DONKI/" target="_blank" rel="noopener">NASA DONKI</a>
+      </div>
+    </div>
+  </div>
+  <div class="hub-grid">
+    <a class="hub-card" href="https://www.swpc.noaa.gov/" target="_blank" rel="noopener">
+      <h3>NOAA Space Weather Prediction Center</h3>
+      <p>Live Kp, solar wind, the R, S, and G scales, and the OVATION aurora forecast from the U.S. Space Weather Prediction Center.</p>
+      <span class="go">Open NOAA SWPC ↗</span>
+    </a>
+    <a class="hub-card" href="https://sdo.gsfc.nasa.gov/" target="_blank" rel="noopener">
+      <h3>NASA SDO</h3>
+      <p>Solar Dynamics Observatory images of the Sun, including AIA 193 Å and 304 Å.</p>
+      <span class="go">Open NASA SDO ↗</span>
+    </a>
+    <a class="hub-card" href="https://ccmc.gsfc.nasa.gov/tools/DONKI/" target="_blank" rel="noopener">
+      <h3>NASA DONKI</h3>
+      <p>Space Weather Database Of Notifications, Knowledge, Information: NASA alerts and event records.</p>
+      <span class="go">Open NASA DONKI ↗</span>
+    </a>
+    <a class="hub-card" href="https://swe.ssa.esa.int/" target="_blank" rel="noopener">
+      <h3>ESA Space Weather Service Network</h3>
+      <p>European Space Agency space-weather services, forecasts, and expert centers.</p>
+      <span class="go">Open ESA Space Weather ↗</span>
+    </a>
+    <a class="hub-card" href="https://www.metoffice.gov.uk/weather/specialist-forecasts/space-weather" target="_blank" rel="noopener">
+      <h3>UK Met Office Space Weather</h3>
+      <p>Space-weather forecasts from the United Kingdom's national weather service.</p>
+      <span class="go">Open UK Met Office ↗</span>
+    </a>
+    <a class="hub-card" href="https://www.sws.bom.gov.au/" target="_blank" rel="noopener">
+      <h3>Australian Bureau of Meteorology</h3>
+      <p>Space Weather Services from Australia's Bureau of Meteorology.</p>
+      <span class="go">Open Australian SWS ↗</span>
+    </a>
+    <a class="hub-card" href="https://kp.gfz.de/" target="_blank" rel="noopener">
+      <h3>GFZ Potsdam Kp Index</h3>
+      <p>The geomagnetic Kp index from GFZ Helmholtz Centre for Geosciences in Potsdam.</p>
+      <span class="go">Open GFZ Kp ↗</span>
+    </a>
+    <a class="hub-card" href="https://earthquake.usgs.gov/" target="_blank" rel="noopener">
+      <h3>USGS Earthquake Hazards Program</h3>
+      <p>Reported earthquakes worldwide, the same source behind the live globe on this site.</p>
+      <span class="go">Open USGS earthquakes ↗</span>
+    </a>
+  </div>
+</section>
+
 </main>
 
 <footer>
@@ -544,5 +688,69 @@ safeCalc();
 refreshAll();
 })();
 </script>
+
+<script>
+(function(){
+  var list = document.getElementById('dispatchList');
+  var status = document.getElementById('dispatchStatus');
+  if (!list) return;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function shareUrl(text){return 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text)}
+  function render(data){
+    var items = (data && data.dispatches) || [];
+    if (!items.length) { list.innerHTML = '<p class="src">No dispatches yet.</p>'; return; }
+    list.innerHTML = items.map(function(d){
+      var reads = (d.readings || []).map(function(r){
+        return '<div class="read"><b>' + esc(r.value) + '</b><span>' + esc(r.label) + (r.source ? ' · ' + esc(r.source) : '') + '</span></div>';
+      }).join('');
+      return '<article class="card mix dispatch" id="' + esc(d.id) + '">'
+        + '<div class="d-kicker"><span class="d-slot">' + esc(d.slot) + '</span><span class="d-time">' + esc(d.timeLabel) + '</span></div>'
+        + '<h3>' + esc(d.title) + '</h3>'
+        + '<video controls playsinline preload="metadata" poster="' + esc(d.poster) + '" aria-label="' + esc(d.title) + '"><source src="' + esc(d.video) + '" type="video/mp4">Your browser cannot play this video.</video>'
+        + '<p>' + esc(d.summary) + '</p>'
+        + (d.timeDetail ? '<p class="src">' + esc(d.timeDetail) + '</p>' : '')
+        + '<div class="reads">' + reads + '</div>'
+        + '<p class="tie">' + esc(d.tieIn) + '</p>'
+        + '<div class="d-actions">'
+        + '<button type="button" class="btn primary copy-x" data-post="' + esc(d.xPost) + '">Copy X Post</button>'
+        + '<a class="btn ref" href="' + esc(shareUrl(d.xPost)) + '" target="_blank" rel="noopener">Share on X</a>'
+        + '</div></article>';
+    }).join('');
+    status.textContent = items.length + ' dispatches · readings are the verified NOAA and USGS values shown in each video.';
+  }
+  function fallback(text, done){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.left='-9999px';
+    document.body.appendChild(ta); ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta); done(ok);
+  }
+  list.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-x');
+    if (!btn) return;
+    var text = btn.getAttribute('data-post') || '';
+    function done(ok){ btn.textContent = ok ? 'Copied' : 'Copy failed'; setTimeout(function(){ btn.textContent = 'Copy X Post'; }, 1600); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ fallback(text, done); });
+    } else fallback(text, done);
+  });
+  fetch('dispatches.json', { cache: 'no-cache' }).then(function(r){
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }).then(render).catch(function(err){
+    list.innerHTML = '<p class="src">Dispatches could not be loaded right now.</p>';
+    status.textContent = 'dispatches.json: ' + err.message;
+    status.className = 'status err';
+  });
+  var sdo = document.getElementById('sdoimg');
+  if (sdo) sdo.addEventListener('error', function(){
+    var cap = sdo.parentNode && sdo.parentNode.querySelector('figcaption');
+    sdo.remove();
+    if (cap) cap.textContent = 'The live NASA SDO image could not be loaded. Open the Solar Dynamics Observatory link instead.';
+  });
+})();
+</script>
+
 </body>
 </html>

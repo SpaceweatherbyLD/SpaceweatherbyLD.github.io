@@ -1,0 +1,151 @@
+{
+  "site": "SPACE WEATHER BY LD",
+  "note": "Twice-daily dispatches. Add a new object at the top of the dispatches array. Times are Central Time unless marked. Use only verified NOAA or USGS readings. No hashtags.",
+  "dispatches": [
+    {
+      "id": "2026-12-25-evening",
+      "date": "2026-12-25",
+      "slot": "Evening",
+      "title": "Something is outrunning the sleigh tonight",
+      "timeLabel": "Dec 25, 2026 · 4:32 PM CT",
+      "timeDetail": "NOAA solar wind observed 2026-12-25 22:32 UTC",
+      "video": "media/2026-12-25-evening-solar-wind-ride.mp4",
+      "poster": "media/2026-12-25-evening-poster.jpg",
+      "summary": "NOAA measured the solar wind at 552 km/s at 4:32 PM CT, sunward of Earth. The reading was marked Elevated, with a density of 1.0 p/cm³.",
+      "readings": [
+        {
+          "label": "Solar wind",
+          "value": "552 km/s",
+          "source": "NOAA SWPC"
+        },
+        {
+          "label": "Density",
+          "value": "1.0 p/cm³",
+          "source": "NOAA SWPC"
+        },
+        {
+          "label": "To the Moon",
+          "value": "about 11 min",
+          "source": "Straight-line time at 552 km/s"
+        },
+        {
+          "label": "To Mars",
+          "value": "about 3 days",
+          "source": "Straight-line time at 552 km/s"
+        }
+      ],
+      "tieIn": "Every crew bound for Mars will sail through this wind. At tonight's pace, the Moon is about 11 minutes away and Mars is about 3 days away.",
+      "xPost": "Something is outrunning Santa's sleigh tonight: solar wind at 552 km/s. At that pace, the Moon is 11 minutes away and Mars is 3 days. Every crew bound for Mars will sail through it. Where would you go? https://spaceweatherbyld.github.io/"
+    },
+    {
+      "id": "2026-12-25-morning",
+      "date": "2026-12-25",
+      "slot": "Morning",
+      "title": "A G2 storm shook Earth's magnetic field",
+      "timeLabel": "Dec 25, 2026 · 8:04 AM CT",
+      "timeDetail": "NOAA SWPC panel at 9:04 AM EST",
+      "video": "media/2026-12-25-morning-magnetic-shield.mp4",
+      "poster": "media/2026-12-25-morning-poster.jpg",
+      "summary": "On Dec 24, NOAA's highest 3-hour Kp of the day reached 5.67, a G2 geomagnetic storm. Christmas morning was quiet, with an estimated Kp of 2.33, while the solar wind was still blowing at 597 km/s.",
+      "readings": [
+        {
+          "label": "G2 peak",
+          "value": "Kp 5.67",
+          "source": "NOAA SWPC planetary Kp, Dec 24"
+        },
+        {
+          "label": "Christmas morning",
+          "value": "Kp 2.33",
+          "source": "NOAA SWPC estimated Kp"
+        },
+        {
+          "label": "Solar wind",
+          "value": "597 km/s",
+          "source": "NOAA SWPC, 8:04 AM CT"
+        }
+      ],
+      "tieIn": "Earth has a global magnetic shield. Mars does not. The first Christmas on Mars will need a shield we build.",
+      "xPost": "Christmas morning is quiet here, estimated Kp 2.33, but the solar wind is still blowing at 597 km/s. On Dec 24 a G2 storm pushed the 3-hour Kp to 5.67. Earth has a global magnetic shield. Mars does not, so the first Christmas on Mars will need a shield we build. https://spaceweatherbyld.github.io/"
+    },
+    {
+      "id": "2026-12-24-evening",
+      "date": "2026-12-24",
+      "slot": "Evening",
+      "title": "A magnitude 5.0 quake south of Fiji began deep underground",
+      "timeLabel": "Dec 24, 2026 · evening dispatch",
+      "timeDetail": "USGS event began 6:47 AM CT (12:47 UTC)",
+      "video": "media/2026-12-24-evening-deep-quake.mp4",
+      "poster": "media/2026-12-24-evening-poster.jpg",
+      "summary": "USGS reviewed a magnitude 5.0 earthquake south of the Fiji Islands. It began at 6:47 AM CT, at a depth of 530.8 km, deeper than the Space Station's average altitude of about 420 km.",
+      "readings": [
+        {
+          "label": "Magnitude",
+          "value": "5.0",
+          "source": "USGS, reviewed"
+        },
+        {
+          "label": "Place",
+          "value": "South of the Fiji Islands",
+          "source": "USGS"
+        },
+        {
+          "label": "Depth",
+          "value": "530.8 km",
+          "source": "USGS"
+        },
+        {
+          "label": "Began",
+          "value": "6:47 AM CT",
+          "source": "USGS, 12:47 UTC"
+        }
+      ],
+      "tieIn": "On Mars, quakes helped reveal the core. Before we live on a world, we listen to it.",
+      "xPost": "A magnitude 5.0 quake south of Fiji began 530.8 km straight down, deeper than the Space Station is high. On Mars, quakes helped reveal the core. Before we live on a world, we listen to it. https://spaceweatherbyld.github.io/"
+    },
+    {
+      "id": "2026-12-24-morning",
+      "date": "2026-12-24",
+      "slot": "Morning",
+      "title": "A fast solar-wind stream is washing over Earth",
+      "timeLabel": "Dec 24, 2026 · 11:01 AM CT",
+      "timeDetail": "Live reading shown at 12:01 PM EST",
+      "video": "media/2026-12-24-morning-space-weather-carol-42s.mp4",
+      "poster": "media/2026-12-24-morning-poster.jpg",
+      "summary": "NOAA measured the solar wind at 614 km/s, marked High, with a density of 6.9 p/cm³ and Bz at −6.9 nT southward. A G1 geomagnetic storm was underway, after a G2 storm overnight. The GOES X-ray level was B4.1.",
+      "readings": [
+        {
+          "label": "Solar wind",
+          "value": "614 km/s",
+          "source": "NOAA SWPC, High"
+        },
+        {
+          "label": "Density",
+          "value": "6.9 p/cm³",
+          "source": "NOAA SWPC"
+        },
+        {
+          "label": "Bz",
+          "value": "−6.9 nT",
+          "source": "NOAA SWPC, southward"
+        },
+        {
+          "label": "Kp",
+          "value": "5−",
+          "source": "NOAA SWPC, G1 storm"
+        },
+        {
+          "label": "X-ray",
+          "value": "B4.1",
+          "source": "GOES, quiet Sun"
+        },
+        {
+          "label": "Full Moon",
+          "value": "99.3% illuminated",
+          "source": "Calculated on the site"
+        }
+      ],
+      "tieIn": "Earth has a global magnetic shield. Mars does not. That is why space weather matters for every world we hope to explore.",
+      "xPost": "Solar wind at 614 km/s, Bz −6.9 nT southward, and a G1 geomagnetic storm underway after a G2 storm overnight. Earth has a global magnetic shield. Mars does not. That is why space weather matters for every world we hope to explore. https://spaceweatherbyld.github.io/"
+    }
+  ]
+}
