@@ -60,6 +60,34 @@
       "question": "What repeated observations would test whether the filament moves as the proposed solar-wind vortex model predicts?",
       "source": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
       "agency": "NASA IMAP mission team"
+    },
+    {
+      "id": "roman-od1-4-2026-12-22",
+      "date": "2026-12-22",
+      "category": "Galaxies",
+      "status": "Research preprint; not independently peer-reviewed",
+      "title": "Roman spectra reveal a dense galaxy gathering at cosmic noon",
+      "summary": "A research team reports a previously unrecognized concentration of galaxies at redshift 1.41, using early commissioning spectra from the Roman telescope.",
+      "evidence": "The preprint reports 20 galaxies with emission lines in a projected two-comoving-megaparsec radius and 108 Roman members in a wider ten-comoving-megaparsec region. Seven active galactic nuclei were spectroscopically confirmed in the complex.",
+      "inference": "The authors compare this gathering with simulated structures that can evolve into large galaxy clusters. This is evidence for a candidate assembling protocluster, not a direct measurement of its future mass.",
+      "unknown": "The preprint has not been independently verified through peer review in this archive. Simulations depend on assumptions, and projected proximity does not establish all galaxies are gravitationally bound.",
+      "question": "How could spectra and redshift measurements help distinguish a genuine developing cluster from galaxies merely aligned on the sky?",
+      "source": "https://arxiv.org/abs/2612.37915",
+      "agency": "Zheng Ma et al., RomanXYZ research preprint"
+    },
+    {
+      "id": "titan-methanimine-2026-12-14",
+      "date": "2026-12-14",
+      "category": "Solar system",
+      "status": "Peer-reviewed spectroscopy; published December 14",
+      "title": "Astronomers identify methanimine in Titan's atmosphere",
+      "summary": "Thelen and colleagues report the first detection of the stable imine methanimine (CH2NH) on Saturn's moon Titan. The molecule can participate in chemical pathways toward more complex organic compounds.",
+      "evidence": "The researchers used ALMA millimeter and submillimeter spectra gathered during 2024–2026. Their modeled abundance in Titan's mesosphere is about 0.1–1 parts per billion. The journal paper compares observed spectral signatures with atmospheric chemistry models.",
+      "inference": "The measurements support some predicted chemical reactions in Titan's upper atmosphere. Methanimine is relevant to possible nonbiological pathways toward molecules such as glycine and adenine.",
+      "unknown": "This detection does not demonstrate life, amino acids, or nucleobases on Titan. The authors report that models with an extra lower-atmospheric production region fit the data poorly; its chemistry remains unsettled. Source: publisher-indexed abstract and text excerpt; full article not independently retrieved.",
+      "question": "Why must astronomers distinguish the spectral fingerprint of one organic molecule from evidence of biological activity?",
+      "source": "https://iopscience.iop.org/article/10.3847/2041-8213/aec21c",
+      "agency": "Thelen et al., The Astrophysical Journal Letters"
     }
   ]
 }
