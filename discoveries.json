@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "entries": [
     {
       "id": "hubble-ds-tuc-2026-12-24",
@@ -88,6 +88,68 @@
       "question": "Why must astronomers distinguish the spectral fingerprint of one organic molecule from evidence of biological activity?",
       "source": "https://iopscience.iop.org/article/10.3847/2041-8213/aec21c",
       "agency": "Thelen et al., The Astrophysical Journal Letters"
+    },
+    {
+      "id": "slim-lunar-mantle-2026-12-21",
+      "date": "2026-12-21",
+      "category": "Solar system",
+      "status": "Peer-reviewed studies; JAXA announcement",
+      "title": "Japan’s SLIM lander finds clues to the Moon’s deep interior",
+      "summary": "Studies of rocks near SLIM’s 2024 landing site suggest that material from the lunar mantle reached the surface after the young Moon differentiated into layers.",
+      "evidence": "The lander examined ten rocks with a near-infrared multispectral camera. One rock contains olivine fragments up to 4 cm across and an inferred Mg# of 92 ± 6 (100 × Mg/(Mg + Fe)); another contains troctolite, a rock incorporating olivine and feldspar.",
+      "inference": "The researchers link this diverse mixture to cooling of an early magma ocean followed by rearrangement of the mantle and partial melting. Later impacts may have excavated material from depth.",
+      "unknown": "These are remotely measured rock spectra at one landing site, not returned samples. The measurements cannot yet distinguish confidently between an iron-rich Moon and an Earth-like bulk composition.",
+      "question": "How would a returned rock sample allow a stronger test of the proposed mantle-overturn history?",
+      "source": "https://cosmos.isas.jaxa.jp/lunar-dogs-sniff-out-an-upside-down-moon/",
+      "agency": "ISAS/JAXA research team; December 22 English report",
+      "paper": "https://doi.org/10.1126/sciadv.aef2247",
+      "paperNote": "Peer-reviewed Science Advances paper, abstract verified; companion Science paper DOI 10.1126/science.ads9600. Japanese joint announcement December 21."
+    },
+    {
+      "id": "subaru-radio-agn-2026-12-22",
+      "date": "2026-12-22",
+      "category": "Galaxies",
+      "status": "Peer-reviewed candidate catalog",
+      "title": "Optical and radio surveys identify 352 early-universe active galaxy candidates",
+      "summary": "A team combining optical and radio observations has assembled a candidate population of radio-emitting active galactic nuclei from the first approximately 0.8–1.6 billion years of cosmic history.",
+      "evidence": "Over roughly 1,200 square degrees, the team matched Subaru optical images with VLA radio sources, then used the loss of short-wavelength light due to intervening hydrogen to select likely distant objects. After filtering, the catalog contains 352 candidates at estimated redshifts near 4–7.",
+      "inference": "The results suggest some early accreting supermassive black holes have escaped previous selection methods, and their population may have grown rapidly during early cosmic history.",
+      "unknown": "These are candidates, not 352 individually confirmed black holes. Faint objects can be missed and unrelated sources may pass the selection. Spectroscopic follow-up is planned to measure distances and establish their nature.",
+      "question": "Why can combining independent radio and optical observations improve a search without proving that every candidate is genuine?",
+      "source": "https://www.s.u-tokyo.ac.jp/en/press/11317/",
+      "agency": "University of Tokyo and Subaru collaborating researchers",
+      "paper": "https://iopscience.iop.org/article/10.3847/1538-4365/aeb6bb",
+      "paperNote": "Peer-reviewed ApJS paper published December 22; candidate counts and selection checked against publisher text."
+    },
+    {
+      "id": "jwst-crab-oh-2026-12-21",
+      "date": "2026-12-21",
+      "category": "Stellar remnants",
+      "status": "Research manuscript; authors report acceptance in A&A Letters",
+      "title": "Webb spectra reveal highly excited molecules in the Crab Nebula",
+      "summary": "Analysis of archival mid-infrared Webb data identifies molecular ion OH+ and neutral OH emission in a dense knot of gas exposed to radiation from a pulsar wind nebula.",
+      "evidence": "Neufeld and Jacob identify seven OH+ rotational spectral transitions and report the first mid-infrared detection of the ion. They also report the first detection of OH in the Crab Nebula. The emission velocities match molecular hydrogen in the knot.",
+      "inference": "The authors use the spectral intensities to estimate the population of excited molecular states and place a lower bound on ionization, assuming the ions originate locally and are excited only a few times.",
+      "unknown": "The estimated ionization rate depends on the formation and excitation assumptions. The public manuscript says it has been accepted for publication; a final journal version was not independently retrieved.",
+      "question": "How does identifying several spectral transitions of a molecule strengthen the evidence compared with a single unexplained emission line?",
+      "source": "https://arxiv.org/abs/2612.35596",
+      "agency": "David A. Neufeld and Arshia M. Jacob, research manuscript"
+    },
+    {
+      "id": "lvk-gwtc6-2026-12-16",
+      "date": "2026-12-16",
+      "category": "Gravitational waves",
+      "status": "Collaboration data release; papers submitted for review",
+      "title": "Gravitational-wave catalog adds 100 new merger candidates",
+      "summary": "The LIGO, Virgo and KAGRA collaboration released the final portion of its fourth observing-run catalog, raising the reported total to 490 gravitational-wave events.",
+      "evidence": "The public GWTC-6.0 dataset lists 100 non-vetoed candidates more likely to be astrophysical than terrestrial under at least one search method. Of those, 67 have estimated false-alarm rates below one per year and received full parameter estimates. Several signals are consistent with mergers producing black holes around 100 solar masses or heavier.",
+      "inference": "Black-hole masses and spin orientations offer clues about how binary systems formed, including the possibility that some paired up in dense star clusters rather than evolving together as isolated stars.",
+      "unknown": "The probability of a real astrophysical source is not certainty for each candidate. Individual masses and spins have credible intervals; the proposed formation environments are interpretations rather than direct images.",
+      "question": "Why should we compare estimated false-alarm rates and parameter uncertainties before treating each candidate as equally reliable?",
+      "source": "https://www.ligo.caltech.edu/news/ligo20261216",
+      "agency": "LIGO–Virgo–KAGRA Collaboration",
+      "paper": "https://gwosc.org/GWTC-6.0/",
+      "paperNote": "Official open-data catalog with event and parameter-estimation documentation; underlying papers submitted for review per collaboration."
     }
   ]
 }
