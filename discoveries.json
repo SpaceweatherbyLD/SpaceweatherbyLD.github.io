@@ -178,6 +178,22 @@
       "question": "How could repeated simultaneous X-ray and visible-light measurements distinguish an enduring physical oscillation from a chance pattern in noisy data?",
       "source": "https://arxiv.org/abs/2612.41431",
       "agency": "Şölen Balman, XMM-Newton archival research"
+    },
+    {
+      "id": "solar-sep-map-comparison-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Heliophysics",
+      "status": "Research study; journal acceptance verified, final text not retrieved",
+      "title": "Solar magnetic maps can change modeled radiation-storm arrival at Earth and Mars",
+      "summary": "Researchers compared two maps of the Sun’s surface magnetic field as inputs to the same space-weather simulation, studying a solar energetic particle event recorded at Earth and Mars in September 2017.",
+      "evidence": "The team used GONG and ADAPT-GONG magnetic maps with the SOFIE simulation suite. With ADAPT-GONG input, modeled shock arrival at both planets was within approximately four hours of observations; the GONG-driven simulation missed both shock arrivals. Both estimated energetic-particle flux near Earth within a factor of about three, while ADAPT-GONG matched Mars measurements more closely.",
+      "inference": "The solar wind structure and magnetic connections between an evolving shock and a spacecraft or planet can alter which model performs well. This suggests comparing more than one magnetic map could help reveal uncertainty in radiation environment models.",
+      "unknown": "This is a retrospective comparison for a particular event in 2017, not a warning about current solar activity, nor evidence that either model always performs better. The November 14 manuscript was verified directly, and an author’s publication list confirms journal acceptance; the December 24 journal listing and DOI were identified, but the final published text was not independently retrieved.",
+      "question": "Why should a model tested at Earth also be evaluated at Mars before relying on it to estimate radiation exposure elsewhere?",
+      "source": "https://arxiv.org/abs/2611.19628",
+      "agency": "Weihao Liu and collaborators, research manuscript",
+      "paper": "https://doi.org/10.3847/1538-4357/aec261",
+      "paperNote": "The Astrophysical Journal, reported December 24 publication. Verified manuscript and coauthor’s acceptance record; final text unavailable."
     }
   ]
 }
