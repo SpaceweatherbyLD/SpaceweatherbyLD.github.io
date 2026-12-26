@@ -208,6 +208,34 @@
       "question": "Why can a model estimate billions of stellar properties but still require independent measurements to test its accuracy?",
       "source": "https://nadc.china-vo.org/data/specclip/",
       "agency": "SpecCLIP team, National Astronomical Data Center / Chinese Virtual Observatory"
+    },
+    {
+      "id": "dampe-gamma-catalog-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Stellar remnants",
+      "status": "Research preprint; submitted to ApJS",
+      "title": "Ten years of DAMPE observations map 421 gamma-ray sources",
+      "summary": "The DAMPE collaboration assembled a catalog of high-energy gamma-ray emitters from observations spanning January 2016 to January 2026. The new analysis combines a search for signals in its own data with a search using positions from a Fermi telescope catalog.",
+      "evidence": "Across 2–814 GeV, 2,803 effective observing days yield 421 sources above a likelihood test statistic of 25. The classifications include 312 active galactic nuclei and 70 pulsars. Of the 14 unidentified sources, three have no positional match within 0.2 degrees in either of the two Fermi catalogs examined.",
+      "inference": "The complementary searches recover different faint signals, illustrating how independent instruments and different analysis methods can improve an astronomical survey.",
+      "unknown": "Most sources were already cataloged by Fermi. The three unmatched signals need follow-up to establish their origin; background-emission modeling affects completeness and brightness estimates, especially near the Galactic plane. This is a research manuscript, not evidence of dark matter detection.",
+      "question": "Why might a search that starts with known source positions find faint objects that a blind search misses, but also miss genuinely unfamiliar objects?",
+      "source": "https://arxiv.org/abs/2612.40576",
+      "agency": "DAMPE Collaboration, original research manuscript"
+    },
+    {
+      "id": "iras04125-planet-density-2026-12-23",
+      "date": "2026-12-23",
+      "category": "Exoplanets",
+      "status": "Research manuscript; authors report A&A in press",
+      "title": "Young transiting planet may be an unusually inflated Neptune",
+      "summary": "Long-term observations of the young star IRAS 04125+2902 and a transit of its known planet provide tighter constraints on how rapidly young planets change and interact with their active stars.",
+      "evidence": "The team analyzed near-infrared SPIRou spectra collected at the Canada-France-Hawaii Telescope across 524 days. Models yield a dominant stellar dipole field of about 1.2 kilogauss. The transit gives a radius of 1.37 ± 0.11 Jupiter radii; the planet’s motion was not detected above stellar activity, allowing an upper mass limit of 0.11 Jupiter masses.",
+      "inference": "The authors calculate an upper density limit of 0.043 ± 0.010 grams per cubic centimeter. Its large radius and constrained mass favor a young, expanded Neptune-like planet over a hot Saturn.",
+      "unknown": "The exact planet mass is not measured. Extra helium absorption during transit cannot be attributed to the planet with confidence because the active star also varies. The authors report the manuscript is in press; the final journal version was not independently verified.",
+      "question": "If two planets have similar radii but one has a much smaller mass, what would their average densities tell us about their possible interiors?",
+      "source": "https://arxiv.org/abs/2612.39870",
+      "agency": "Donati et al. and the SPIRou science team"
     }
   ]
 }
