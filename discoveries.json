@@ -150,6 +150,34 @@
       "agency": "LIGO–Virgo–KAGRA Collaboration",
       "paper": "https://gwosc.org/GWTC-6.0/",
       "paperNote": "Official open-data catalog with event and parameter-estimation documentation; underlying papers submitted for review per collaboration."
+    },
+    {
+      "id": "gaia-bh27-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Stellar remnants",
+      "status": "Revised research preprint; separately recovered in another preprint",
+      "title": "Gaia BH27: two research teams find evidence for a nearby unseen black hole",
+      "summary": "A revised study of a white dwarf binary identifies an unseen massive companion around 129 parsecs (about 421 light-years) away, potentially the nearest black hole identified to date. A separate analysis of Gaia and archival observations recovers the same candidate.",
+      "evidence": "El-Badry and colleagues fit a 16.3-year orbit with 26 years of positional measurements. Tracking the white dwarf’s 21.7-minute brightness cycle for changes in light-travel time independently constrains its orbit size. Their inferred companion mass is 8.9 ± 0.3 solar masses. A separate Scaringi et al. preprint (arXiv:2612.39784, submitted December 23, made public in the December 25 listings) estimates 8.1 solar masses, with +1.1 and −0.9 uncertainty.",
+      "inference": "A compact object of this inferred mass and very low brightness is consistent with a black hole. The unusual white dwarf may have formed through an earlier stellar merger.",
+      "unknown": "Neither manuscript has been independently peer-reviewed in this archive. The two analyses share some observational data, and the second explicitly reports AI-assisted analysis subject to human checks. The first manuscript was originally posted December 3, temporarily withdrawn December 7, and restored December 24 with unchanged results and new coauthors. The record-distance claim remains provisional.",
+      "question": "How does measuring both a star’s positional wobble and the variation in the arrival time of its pulses reduce uncertainty about an unseen companion?",
+      "source": "https://arxiv.org/abs/2612.05617v3",
+      "agency": "El-Badry, Rix and Burdge; revised research manuscript"
+    },
+    {
+      "id": "xmm-zcha-oscillations-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Stellar remnants",
+      "status": "Research manuscript; authors report journal acceptance",
+      "title": "X-ray and optical measurements find recurring brightness variations in dwarf nova Z Cha",
+      "summary": "A new analysis of archived XMM-Newton observations identifies two nearly periodic X-ray brightness variations in the dwarf nova Z Chamaeleontis during a period of relative quiet.",
+      "evidence": "The reported X-ray frequencies are 4.55 ± 0.15 and 7.8 ± 0.4 millihertz, corresponding roughly to 220 and 128 seconds. Contemporaneous optical observations show an approximately 4.9 millihertz signal and a stronger harmonic near 10.3 millihertz. Reported detection significance exceeds three standard deviations.",
+      "inference": "The author proposes that material passing from the companion perturbs a hot inner accretion flow, inducing oscillations or precession. The frequencies may be related through a resonance.",
+      "unknown": "The proposed geometry and resonance remain interpretations, not direct images of flowing gas. Repeat observations could test their persistence. The manuscript states acceptance in The Astrophysical Journal; the final publisher version was not independently retrieved.",
+      "question": "How could repeated simultaneous X-ray and visible-light measurements distinguish an enduring physical oscillation from a chance pattern in noisy data?",
+      "source": "https://arxiv.org/abs/2612.41431",
+      "agency": "Şölen Balman, XMM-Newton archival research"
     }
   ]
 }
