@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "entries": [
     {
       "id": "hubble-ds-tuc-2026-12-24",
@@ -236,6 +236,22 @@
       "question": "If two planets have similar radii but one has a much smaller mass, what would their average densities tell us about their possible interiors?",
       "source": "https://arxiv.org/abs/2612.39870",
       "agency": "Donati et al. and the SPIRou science team"
+    },
+    {
+      "id": "icecube-261223a-2026-12-26",
+      "date": "2026-12-26",
+      "category": "Neutrinos",
+      "status": "Preliminary collaboration alert; source unidentified",
+      "title": "IceCube refines direction of an exceptionally energetic neutrino candidate",
+      "summary": "The IceCube Collaboration updated its analysis on December 26 of a particle event registered at the South Pole on December 23. The initial estimate put the incoming neutrino at 33 petaelectronvolts (3.3 × 10^16 electronvolts); that energy is preliminary, not a final measurement.",
+      "evidence": "The collaboration used additional reconstruction algorithms to improve the direction estimate for a track-like event in the ice. The best-fit right ascension is 225.31 degrees and declination −22.91 degrees, with 90% containment uncertainties of roughly 0.2 degrees on each coordinate. The estimated atmospheric-background false-alarm rate is about 0.15 per year. A separate search found no additional track events in the 1,000-second window and no significant excess over two days.",
+      "inference": "The Gold alert stream preferentially selects tracks likely to have cosmic origins. Such a high initial energy estimate motivates follow-up observations, because neutrinos can carry information from otherwise difficult-to-observe cosmic particle accelerators.",
+      "unknown": "Neither the final parent-neutrino energy nor the source is established. No cataloged Fermi LAT 16-year gamma-ray source lies within the reported 90% localization region. The non-detection of further tracks does not prove that the candidate originated outside the atmosphere. This is an early alert and follow-up analysis, not a peer-reviewed discovery or confirmed energy record.",
+      "question": "Why does improving a neutrino’s direction estimate help identify its possible source even if the event’s precise energy is still uncertain?",
+      "source": "https://gcn.nasa.gov/circulars/46605",
+      "agency": "IceCube Collaboration, GCN Circulars",
+      "paper": "https://gcn.nasa.gov/circulars/46606",
+      "paperNote": "Follow-up collaboration circular; additional neutrino search and nondetection, not a peer-reviewed paper."
     }
   ]
 }
