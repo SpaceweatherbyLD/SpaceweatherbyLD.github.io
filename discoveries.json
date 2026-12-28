@@ -266,6 +266,20 @@
       "question": "Why can an active radar sensor collect images at night, while an ordinary visible-light camera needs illumination? What else must be checked before comparing two radar images for ground movement?",
       "source": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
       "agency": "European Space Agency (ESA) and Italian Space Agency (ASI)"
+    },
+    {
+      "id": "gaganyaan-g1-environment-2026-12-28",
+      "date": "2026-12-28",
+      "category": "Technology",
+      "status": "Mission technology milestone — ground qualification, flight pending",
+      "title": "India’s Gaganyaan G1 spacecraft completes environmental tests",
+      "summary": "India’s space agency announced that the integrated spacecraft for its first uncrewed Gaganyaan experimental flight completed a major series of ground acceptance checks on December 27 in Bengaluru.",
+      "evidence": "ISRO reported measurements from more than 450 sensors during vibration testing, with the spacecraft’s measured response close to the agency’s predictions. Earlier checks included vacuum and temperature cycling from −30°C to +50°C, as well as deployment and mission simulations.",
+      "inference": "Ground measurements help engineers assess whether the combined spacecraft systems respond as predicted to conditions associated with spaceflight. The milestone is part of India’s program to demonstrate human spaceflight in low Earth orbit, beginning with flights without a crew.",
+      "unknown": "The spacecraft has not yet flown on G1. ISRO lists additional checks and integration work before flight; the first quarter of 2027 is a target rather than a guaranteed launch date. The announcement summarizes results but does not provide complete measurement records for independent assessment.",
+      "question": "Why is successful testing of a complete spacecraft more informative than checking individual parts alone? What can an actual flight teach that a ground test cannot?",
+      "source": "https://www.isro.gov.in/OrbitalModuleforG1.html",
+      "agency": "Indian Space Research Organisation (ISRO)"
     }
   ]
 }
