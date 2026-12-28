@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "entries": [
     {
       "id": "hubble-ds-tuc-2026-12-24",
@@ -252,6 +252,20 @@
       "agency": "IceCube Collaboration, GCN Circulars",
       "paper": "https://gcn.nasa.gov/circulars/46606",
       "paperNote": "Follow-up collaboration circular; additional neutrino search and nondetection, not a peer-reviewed paper."
+    },
+    {
+      "id": "iride-nimbus-sar-2026-12-28",
+      "date": "2026-12-28",
+      "category": "Technology",
+      "status": "Mission technology milestone — deployed, commissioning pending",
+      "title": "Italy adds its first six Nimbus radar satellites to IRIDE",
+      "summary": "The first Nimbus SAR spacecraft have reached orbit, adding radar imaging to Italy’s IRIDE Earth-observation network. They are designed to observe the surface even at night or through clouds.",
+      "evidence": "ESA and ASI reported that six spacecraft launched on December 28 at 09:44 UTC and were deployed at approximately 550 km altitude, bringing the number of IRIDE satellites in orbit to 45. ASI also reported acquisition of a first signal by Telespazio after release. Synthetic aperture radar uses transmitted radio waves and their returning echoes to produce images.",
+      "inference": "Radar measurements can complement optical imagery for monitoring changes in terrain, infrastructure and flooding when sunlight or cloud cover limits optical observations. Combining repeated radar observations can help estimate surface displacement.",
+      "unknown": "Successful deployment and first communication do not establish imaging performance or operational readiness. Calibration, validation and commissioning remain to be completed; these satellites cannot predict earthquakes simply by detecting ground movement.",
+      "question": "Why can an active radar sensor collect images at night, while an ordinary visible-light camera needs illumination? What else must be checked before comparing two radar images for ground movement?",
+      "source": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+      "agency": "European Space Agency (ESA) and Italian Space Agency (ASI)"
     }
   ]
 }
