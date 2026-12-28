@@ -3,6 +3,46 @@
   "note": "Twice-daily dispatches. Add a new object at the top of the dispatches array. Times are Central Time unless marked. Use only verified NOAA or USGS readings. No hashtags.",
   "dispatches": [
     {
+      "id": "2026-12-28-morning",
+      "date": "2026-12-28",
+      "slot": "Morning",
+      "title": "Greece kept shaking near Kasos",
+      "timeLabel": "Dec 28, 2026 · 5:26 AM CT",
+      "timeDetail": "USGS cluster near Kasos, Greece, from 3:06 PM CT Dec 27 to 5:26 AM CT Dec 28",
+      "video": "media/2026-12-28-morning-greece-quakes.mp4",
+      "poster": "media/2026-12-28-morning-poster.jpg",
+      "summary": "USGS lists six earthquakes near Kasos, Greece, from magnitude 4.3 to 5.3. The cluster began at 3:06 PM CT on Sunday, Dec 27. The largest was magnitude 5.3 at 4:04 PM CT that day, and the latest was magnitude 5.0 at 5:26 AM CT on Dec 28. Space weather was quiet this morning, with Kp at 1.33.",
+      "readings": [
+        {
+          "label": "Quakes",
+          "value": "6",
+          "source": "USGS, near Kasos, Greece"
+        },
+        {
+          "label": "Largest",
+          "value": "M5.3",
+          "source": "USGS, 4:04 PM CT Dec 27"
+        },
+        {
+          "label": "Latest",
+          "value": "M5.0",
+          "source": "USGS, 5:26 AM CT Dec 28"
+        },
+        {
+          "label": "Range",
+          "value": "M4.3 to M5.3",
+          "source": "USGS, 3:06 PM CT Dec 27 to 5:26 AM CT Dec 28"
+        },
+        {
+          "label": "Kp",
+          "value": "1.33",
+          "source": "NOAA SWPC, quiet"
+        }
+      ],
+      "tieIn": "These quakes trace Earth's moving plates. Mars is one solid shell, the new ground future crews will live on.",
+      "xPost": "Why does a patch of sea near Kasos, Greece, keep shaking? Six USGS quakes, up to M5.3, from 3:06 PM CT Sunday to 5:26 AM CT today. They trace Earth's moving plates. Mars is one solid shell, future crews' new ground. https://spaceweatherbyld.com/"
+    },
+    {
       "id": "2026-12-25-evening",
       "date": "2026-12-25",
       "slot": "Evening",
