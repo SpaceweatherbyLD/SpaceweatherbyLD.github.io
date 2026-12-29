@@ -382,6 +382,53 @@
       "question": "Why does a well-measured nondetection help scientists constrain an invisible phenomenon even when another instrument can detect it more sensitively?",
       "source": "https://arxiv.org/abs/2612.45278",
       "agency": "Pedro Bautista Navarro et al., original research manuscript"
+    },
+    {
+      "id": "ninjasat-thermospheric-drag-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Space weather",
+      "status": "Two peer-reviewed studies; new English research report",
+      "title": "Satellite navigation telemetry reveals two timescales of atmospheric drag",
+      "summary": "Science Tokyo’s December 29 report explains how data from NinjaSat, a small X-ray astronomy satellite, can track changes in the upper atmosphere without a dedicated density instrument.",
+      "evidence": "Eight months of 2024 navigation telemetry gave orbital-energy loss rates that correlated with independent Swarm and GRACE-FO density estimates (rank correlations 0.85–0.92). Solar ultraviolet changes preceded the drag response by roughly 30–70 hours. In two extreme 2024 storms, the additional drag response tracked the polar cap index within about three hours.",
+      "inference": "Solar ultraviolet heating drives slower changes, while energy deposited in the upper atmosphere at high latitudes during storms can accelerate orbital decay on much shorter timescales. Routine spacecraft navigation measurements could supplement atmospheric monitoring.",
+      "unknown": "The two storm cases do not establish a universal response time; wavelength-dependent delays remain unresolved. This is analysis of historical measurements, not a prediction of current satellite decay or a seismic forecast.",
+      "question": "Why does removing ordinary orbital variation and comparing with independent density data make the drag measurement more convincing?",
+      "source": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
+      "agency": "Institute of Science Tokyo; Tanaka et al.; ISAS/JAXA",
+      "paper": "https://www.isas.jaxa.jp/home/research-portal/en/gateway/2026/1204/",
+      "paperNote": "Lead researcher’s December 4 ISAS technical summary links both peer-reviewed October papers: doi:10.1186/s40623-026-02557-x and doi:10.1038/s41598-026-72547-2. December 29 is the English report date."
+    },
+    {
+      "id": "perseus-double-cluster-2026-12-28",
+      "date": "2026-12-28",
+      "category": "Stellar astronomy",
+      "status": "Peer-reviewed dynamical study; author report",
+      "title": "Perseus Double Cluster may share a birthplace without remaining gravitationally bound",
+      "summary": "A December 28 researcher-authored report describes a new analysis of the familiar NGC 869 and NGC 884 star clusters that challenges their interpretation as a gravitationally bound pair.",
+      "evidence": "Ground-based photometry, Gaia DR3 astrometry and LAMOST velocities indicate ages of 12 ± 1 million years and photometric distances near 2.29 kpc. Multiple simulations with differing cluster mass assumptions produce separation beyond 1 kpc within the next 100 million years.",
+      "inference": "The two clusters may have emerged in the same star-forming environment but now be moving apart instead of orbiting one another as a bound binary cluster.",
+      "unknown": "Future separation is a simulation result, not an observation. The precise birth history remains uncertain; orbital estimates depend on masses, stellar membership, radial velocities and the modeled Galactic gravitational field.",
+      "question": "If two star clusters have the same age and distance, what additional measurements establish whether their mutual gravity can hold them together?",
+      "source": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+      "agency": "Zahra Al and collaborators, İstanbul University",
+      "paper": "https://doi.org/10.1093/mnras/stag2280",
+      "paperNote": "MNRAS paper published November 26, corrected/typeset December 17; author’s explanatory report December 28."
+    },
+    {
+      "id": "roman-brokkr-diffuse-dwarf-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Galaxies",
+      "status": "Research preprint; candidate classification",
+      "title": "Roman first images reveal just how diffuse a catalogued dwarf galaxy is",
+      "summary": "Researchers used Roman commissioning observations of Fornax A to examine Brokkr (FDSLSB74), a previously catalogued dwarf galaxy that may belong to a population with exceptionally low stellar surface density.",
+      "evidence": "Roman images and ground-based photometry give a central r-band brightness of about 26 magnitudes per square arcsecond. Assuming a distance of 20 Mpc, its effective radius is 1.2 kpc and stellar mass about 15 million solar masses. Roman data also reveal two possible globular clusters.",
+      "inference": "Brokkr appears unusually extended for its estimated stellar mass; very diffuse dwarfs may form a continuum with so-called almost-dark galaxies. Roman’s resolution supports study of objects whose light is spread over a large area.",
+      "unknown": "The distance inferred from surface-brightness fluctuations spans roughly 19–32 Mpc depending on the assumed stellar population. Neither the almost-dark classification nor the two possible clusters are securely confirmed, and low stellar brightness does not measure the amount of dark matter.",
+      "question": "How does a different assumed distance change the physical size and inferred stellar mass of a galaxy with the same observed angular size and brightness?",
+      "source": "https://arxiv.org/abs/2612.43918",
+      "agency": "Thuruthipilly, Lisiecki, Carvajal and Buitrago; arXiv preprint",
+      "paperNote": "Submitted December 27 and listed December 29; not independently peer-reviewed."
     }
   ]
 }
