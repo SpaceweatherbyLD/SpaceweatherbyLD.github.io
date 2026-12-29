@@ -326,6 +326,62 @@
       "agency": "ALMA / National Astronomical Observatory of Japan research team",
       "paper": "https://iopscience.iop.org/article/10.3847/1538-4357/aeab80",
       "paperNote": "Cheng et al., The Astrophysical Journal 1013, 240; online December 18; paper abstract and observatory release verified. Added as an earlier substantive result, not a December 29 discovery."
+    },
+    {
+      "id": "solar-self-termination-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Heliophysics",
+      "status": "Research preprint — new interpretation of archival flare data",
+      "title": "Could rising solar plasma switch off particle acceleration in a flare?",
+      "summary": "A manuscript by Dennis and collaborators, submitted December 24 and listed December 29, proposes a feedback process that could suppress electron acceleration in some flares. It re-examines earlier observations, not current solar activity.",
+      "evidence": "The authors compare GOES soft X-rays, RHESSI hard X-rays, ultraviolet spectroscopy and radiation-hydrodynamic modeling. For an X1.6 event on October 22, 2014, their revised timing and loop length imply rising plasma near 453 km/s, close to an independently reported spectral estimate of 480 km/s. Hard X-rays associated with high-energy electrons declined while thermal emission continued.",
+      "inference": "The proposed process is that electrons heat lower atmospheric gas, which expands upward and increases density near the acceleration region, potentially reducing further electron acceleration. The relationship between heating and particle acceleration is not necessarily one-way.",
+      "unknown": "The simulation cools too quickly and does not account for all the observed heating. Other spectral interpretations and loop geometries remain possible. This is a hypothesis based on earlier events, not proof that all flares terminate this way or a tool for forecasting a flare.",
+      "question": "How could observations at several X-ray energies and ultraviolet wavelengths separate ongoing heating from continued acceleration of energetic electrons?",
+      "source": "https://arxiv.org/abs/2612.41576",
+      "agency": "Brian R. Dennis et al., original research manuscript"
+    },
+    {
+      "id": "roman-breaker-catalog-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Galaxies",
+      "status": "Research preprint — candidate catalog, not confirmed galaxies",
+      "title": "Roman commissioning images yield 1,466 refined galaxy candidates",
+      "summary": "The Roman Breaker Monitor collaboration describes a project to classify possible distant galaxies and imaging artifacts, using the telescope’s early public imaging. The manuscript was submitted December 25 and listed December 29.",
+      "evidence": "The team selected 2,931 sources across about 4.2 square degrees using changes in brightness between near-infrared filters. After combining researcher labels and a machine-learning classifier, the initial refined list contains 1,466 candidates. The authors report a classifier area under the ROC curve of 0.997 for separating artifacts from candidates.",
+      "inference": "Large surveys can combine measured colors with human review and statistical classification to prioritize interesting targets for more detailed observations.",
+      "unknown": "Candidate status does not establish a galaxy’s distance or nature. Classifier performance on the initial dataset may not transfer unchanged to later observations. The projected million-candidate survey is a future estimate, not a measured count.",
+      "question": "Why might a source disappearing in one wavelength band suggest a distant galaxy, yet still require follow-up spectroscopy?",
+      "source": "https://arxiv.org/abs/2612.42067",
+      "agency": "Rhythm Shimakawa et al., Roman Breaker Monitor research preprint"
+    },
+    {
+      "id": "kmtnet-2022-prime-planets-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Exoplanets",
+      "status": "Research manuscript — new microlensing planet events",
+      "title": "Archived gravitational microlensing observations reveal four new planetary events",
+      "summary": "A KMTNet research team reports four previously unclassified planetary events recovered from its 2022 prime-field survey. The manuscript was submitted December 28 and appeared in the December 29 public listing.",
+      "evidence": "The team analyzed KMT-2022-BLG-0010, 0997, 1106 and 1333, identifying short departures from the brightness changes expected from a single gravitational lens. Three events required extensive examination of competing interpretations. A fifth possible planetary event was not decisively characterized because observations near its peak were missing.",
+      "inference": "A foreground star and planet can bend light from a more distant star, producing a temporary brightness pattern. Consistently analyzing archived events can improve statistical samples of planet-to-host mass ratios.",
+      "unknown": "Lens geometry and gaps in observations can produce multiple plausible solutions. These results are from a submitted manuscript and do not determine an exact mass for every new planet. The proposed future sample completeness of 80–95% is an estimate, not a measured outcome.",
+      "question": "Why can a short change in a microlensing light curve reveal an otherwise invisible planet, and why are missing observations near the peak important?",
+      "source": "https://arxiv.org/abs/2612.44396",
+      "agency": "Yoon-Hyun Ryu et al., KMTNet AnomalyFinder research manuscript"
+    },
+    {
+      "id": "gaia-gwb-epoch-astrometry-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Gravitational waves",
+      "status": "Research preprint — new constraint, no detection",
+      "title": "Gaia quasar positions set new limits on a gravitational-wave background",
+      "summary": "A research team applied a gravitational-wave search to individual measurements in Gaia Data Release 4, rather than just using fitted quasar motions. The manuscript was submitted December 28 and listed December 29.",
+      "evidence": "The analysis spans around 120 million positional measurements of 1.67 million quasars. After accounting for shared instrumental errors, the team found no compelling background signal in the 6–150 nanohertz range. Under an assumed spectral slope of −2/3, it reports an amplitude smaller than 8.2 × 10^−12 at 95% credibility.",
+      "inference": "Time-resolved measurements offer a way to test whether gravitational waves cause correlated apparent shifts in distant quasars. This complements searches measuring changes in the arrival times of pulsar signals.",
+      "unknown": "The limits depend on the spectrum and other assumptions. The study does not exclude all backgrounds and is not as sensitive as pulsar timing in the relevant range. The findings remain a preprint.",
+      "question": "Why does a well-measured nondetection help scientists constrain an invisible phenomenon even when another instrument can detect it more sensitively?",
+      "source": "https://arxiv.org/abs/2612.45278",
+      "agency": "Pedro Bautista Navarro et al., original research manuscript"
     }
   ]
 }
