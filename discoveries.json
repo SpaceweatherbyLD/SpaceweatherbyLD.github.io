@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "entries": [
     {
       "id": "hubble-ds-tuc-2026-12-24",
@@ -280,6 +280,22 @@
       "question": "Why is successful testing of a complete spacecraft more informative than checking individual parts alone? What can an actual flight teach that a ground test cannot?",
       "source": "https://www.isro.gov.in/OrbitalModuleforG1.html",
       "agency": "Indian Space Research Organisation (ISRO)"
+    },
+    {
+      "id": "jwst-ngc7027-cyano-pahs-2026-12-28",
+      "date": "2026-12-28",
+      "category": "Astrochemistry",
+      "status": "Peer-reviewed research — plausible molecular identification",
+      "title": "Webb finds a possible molecular signature in a dying star’s nebula",
+      "summary": "A December 28 Chapman University research announcement highlights evidence for cyano-substituted polycyclic aromatic hydrocarbons (cyano-PAHs) in the Jewel Bug Nebula, NGC 7027. The underlying Astronomy & Astrophysics paper was published online December 17.",
+      "evidence": "A distinct emission feature near 4.5 micrometers in JWST NIRSpec observations matches the carbon–nitrogen triple-bond vibration expected for cyano-PAHs. The researchers compared the signal with reference spectra for 27 molecules, including three laboratory measurements and 24 computational predictions. Their interpretation yields a cyano-PAH fraction of roughly 8–11%.",
+      "inference": "If confirmed, the identification extends evidence for these molecules beyond cold molecular clouds into a planetary nebula, gas shed by an aging star. It offers a way to study how carbon-bearing molecules change across different stellar environments.",
+      "unknown": "The proposed assignment is plausible, not a unique identification of individual molecules. The abundance depends on the spectral assignment and models. More laboratory spectra and independent observations would strengthen it; carbon-bearing chemistry is not evidence of life.",
+      "question": "Why is matching a telescope spectrum to laboratory molecular spectra stronger evidence than recognizing a single wavelength alone? What other measurement could test the interpretation?",
+      "source": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+      "agency": "Chapman University / NASA Ames research team",
+      "paper": "https://doi.org/10.1051/0004-6361/202663261",
+      "paperNote": "Boersma et al., Astronomy & Astrophysics, 716 L8, online December 17; publisher-supplied abstract verified through Crossref. The December 28 announcement was provided by Chapman University. Related analysis: https://arxiv.org/abs/2612.29666."
     }
   ]
 }
