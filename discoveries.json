@@ -489,6 +489,50 @@
       "agency": "NASA Jet Propulsion Laboratory / Arizona State University",
       "paper": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
       "paperNote": "NASA mission operations report, December 8; image release December 21. These are archival observations, not a new surface mission."
+    },
+    {
+      "id": "iss-cooling-loop-b-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Missions",
+      "status": "NASA-confirmed maintenance milestone",
+      "title": "Space station restores its second external cooling loop",
+      "summary": "NASA reported that astronauts Anil Menon and Joshua Kutryk completed a third spacewalk to replace a failed pump module. External thermal-control Loop B is operating normally again.",
+      "evidence": "On December 29 the astronauts connected four fluid lines and secured the failed module in storage. The spacewalk lasted 6 hours 27 minutes; ground controllers successfully started the replacement pump. Loop B had gone offline December 21.",
+      "inference": "Restoring the pump restores circulation needed to carry heat away from station equipment. Redundant cooling circuits help the laboratory manage failures while repairs are underway.",
+      "unknown": "NASA expects to restore power to affected nonessential systems and experiments over the following days. Normal pump operation does not mean every switched-off payload has already resumed.",
+      "question": "Why does a spacecraft need a circulating coolant and external radiators even though the surrounding environment is cold?",
+      "source": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+      "agency": "NASA International Space Station / Canadian Space Agency"
+    },
+    {
+      "id": "fermi-swift-lensed-grb-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Gamma-ray bursts",
+      "status": "Research preprint; lensing candidate, not confirmed",
+      "title": "Two gamma-ray bursts may be delayed images of one cosmic explosion",
+      "summary": "Researchers propose that GRB 251115A and GRB 251214B are two appearances of a single burst, with gravity from an intervening galaxy bending the light along paths of different lengths.",
+      "evidence": "The bursts were separated by 29.23 days, with the earlier one about 3.14 times brighter. Fermi and Swift light curves share a multi-pulse pattern; the authors estimate roughly five-sigma significance after accounting for their catalog search. The later afterglow lies about two arcminutes from the earlier localization center.",
+      "inference": "A gravitational lens model can reproduce the measured delay and brightness ratio for a galaxy with estimated photometric redshift about 0.70. If independently established, these time delays could help constrain cosmological distances.",
+      "unknown": "The proposal remains a preprint; spectroscopic redshifts and more precise positions for the burst and lens are needed. The possible host in Rubin imagery is not established, and no new Hubble constant measurement is claimed.",
+      "question": "How could comparing a burst’s sequence of pulses help tell two delayed images apart from two unrelated explosions?",
+      "source": "https://arxiv.org/abs/2612.45298",
+      "agency": "Péter Veres et al., Fermi and Swift research preprint",
+      "paperNote": "Submitted December 28; public December 29 listing. Statistical significance depends on the search and light-curve model."
+    },
+    {
+      "id": "red-giant-orbital-decay-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Stellar evolution",
+      "status": "Research preprint; orbital decay measured, tidal explanation modeled",
+      "title": "A century of eclipses reveals a shrinking red-giant binary orbit",
+      "summary": "A research team compiled old photographic records and modern photometry of a red giant with a hot companion, probably a white dwarf, finding that its orbital period has declined substantially over more than a century.",
+      "evidence": "The reported orbital period changed from 1,392 days in 1905 to 1,248 days in 2023, a reduction of about 10.3 percent. The authors estimate that the eccentric orbit brings the companion within roughly two giant-star radii at closest approach.",
+      "inference": "Among the mechanisms tested, tidal effects, including material lifted and falling back, best explain much of the inferred decay. The paper also finds evidence that the orbit is becoming less eccentric.",
+      "unknown": "The efficiency of tidal dissipation depends on the giant’s radius and model assumptions. The companion’s nature and the detailed mechanism need further checks. This system does not directly determine whether Earth will survive the Sun’s future giant phase.",
+      "question": "Why can repeated eclipse timing over many decades reveal an orbital change that would be hard to measure in one observing season?",
+      "source": "https://arxiv.org/abs/2612.45095",
+      "agency": "Karan Akbari, Sayantan Bhattacharya and Sudip Bhattacharyya",
+      "paperNote": "Submitted December 28; public December 29 listing. Research preprint, not independently verified through peer review."
     }
   ]
 }
