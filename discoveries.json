@@ -429,6 +429,66 @@
       "source": "https://arxiv.org/abs/2612.43918",
       "agency": "Thuruthipilly, Lisiecki, Carvajal and Buitrago; arXiv preprint",
       "paperNote": "Submitted December 27 and listed December 29; not independently peer-reviewed."
+    },
+    {
+      "id": "jwst-red-eyes-2026-12-21",
+      "date": "2026-12-21",
+      "category": "Galaxies",
+      "status": "Peer-reviewed result; renewed reporting December 28",
+      "title": "Webb resolves two faint compact red sources in one early galaxy",
+      "summary": "The VENUS research team identifies two unusually faint red objects, nicknamed Red Eyes, in a galaxy observed at redshift near 7. Gravitational magnification makes the pair distinguishable from its host galaxy.",
+      "evidence": "Webb images show two resolved components with distinct colors. The lensing model places them around 150 parsecs (490 light-years) apart in their original galaxy, with an estimated magnification of about 11. The model also accounts for another image of the galaxy.",
+      "inference": "The authors suggest that ordinary young galaxies could contain similarly faint red sources that are missed without a natural gravitational lens. One possibility is that some contain growing black holes.",
+      "unknown": "The objects are not confirmed intermediate-mass black holes, and their masses and energy sources are not established. The inferred separation depends on the lensing reconstruction; the team revised an earlier estimate before journal publication.",
+      "question": "How can the position of a gravitational lens’s critical curve and differing colors distinguish two genuine objects from duplicate images of one?",
+      "source": "https://arxiv.org/abs/2601.06015v2",
+      "agency": "Hiroto Yanagisawa et al., JWST VENUS collaboration",
+      "paper": "https://doi.org/10.3847/1538-4357/aec2bc",
+      "paperNote": "The Astrophysical Journal published December 21, 2026; revised research manuscript and publisher-indexed abstract agree. Renewed coverage December 28."
+    },
+    {
+      "id": "artemis-iii-pad-arrival-2026-12-28",
+      "date": "2026-12-28",
+      "category": "Missions",
+      "status": "Mission milestone; ground testing pending",
+      "title": "Artemis III hardware reaches the Kennedy launch pad",
+      "summary": "NASA confirmed that the Artemis III vehicle’s partial assembly reached Launch Complex 39B on December 28, ahead of a planned ground readiness test.",
+      "evidence": "NASA reported the arrival at about 4 p.m. Eastern after a ten-hour move from the Vehicle Assembly Building. The vehicle is in an incomplete configuration, without its crew spacecraft.",
+      "inference": "The arrival marks progress toward Artemis III, a planned crewed demonstration in Earth orbit intended to verify capabilities needed for future lunar missions.",
+      "unknown": "The planned ground test has not yet been reported as complete. This move does not establish flight readiness, a confirmed launch date or a lunar landing.",
+      "question": "Why is arrival at a launch pad a different kind of evidence from completion of a test or a successful crewed flight?",
+      "source": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+      "agency": "NASA Artemis mission team"
+    },
+    {
+      "id": "loxsat-launch-2026-12-23",
+      "date": "2026-12-23",
+      "category": "Technology",
+      "status": "Technology demonstration launched; results pending",
+      "title": "LOXSAT begins a space-based technology demonstration",
+      "summary": "NASA announced that the Eta Space LOXSAT experiment launched on December 23. Its planned mission aims to examine whether very cold liquids can be managed reliably during extended spaceflight.",
+      "evidence": "The agency confirmed liftoff from New Zealand on a commercial launch vehicle. A nine-month demonstration in low Earth orbit is planned, with commissioning and experimental work to follow.",
+      "inference": "Data from the flight may inform the feasibility of refueling spacecraft on long journeys rather than carrying all supplies from Earth in a single launch.",
+      "unknown": "NASA did not announce successful completion of the demonstration or results from the experiment. Flight data will be needed to evaluate its performance.",
+      "question": "Why should a successful launch and the success of the scientific experiment aboard it be treated as separate milestones?",
+      "source": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
+      "agency": "NASA Research and Technology Updates"
+    },
+    {
+      "id": "odyssey-final-images-2026-12-21",
+      "date": "2026-12-21",
+      "category": "Solar system",
+      "status": "Mission archive release; mission ended December 7",
+      "title": "Mars Odyssey’s final images preserve new views of familiar terrain",
+      "summary": "NASA released three of the last images returned by Mars Odyssey, which spent about 25 years studying the planet. They were acquired November 6 before the orbiter entered safe mode; operations ended December 7 when fuel was nearly exhausted.",
+      "evidence": "The images include Gale Crater and Mount Sharp, cratered terrain and a patch of sand dunes visible in thermal imagery. The mission’s THEMIS instrument recorded visible and infrared light, allowing contrasts in heat emission to be studied.",
+      "inference": "Different surface materials warm and cool at different rates. Such observations help researchers map variations in rock, sand and dust, and complement visible-light images for interpretation of Martian landscapes.",
+      "unknown": "The final images do not establish the presence of life or identify Curiosity’s location. Brightness in thermal imagery is not by itself proof of a specific material composition.",
+      "question": "Why can two materials that look similar in visible light appear different in thermal infrared images?",
+      "source": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+      "agency": "NASA Jet Propulsion Laboratory / Arizona State University",
+      "paper": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+      "paperNote": "NASA mission operations report, December 8; image release December 21. These are archival observations, not a new surface mission."
     }
   ]
 }
