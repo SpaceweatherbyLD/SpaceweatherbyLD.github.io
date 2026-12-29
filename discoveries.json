@@ -296,6 +296,36 @@
       "agency": "Chapman University / NASA Ames research team",
       "paper": "https://doi.org/10.1051/0004-6361/202663261",
       "paperNote": "Boersma et al., Astronomy & Astrophysics, 716 L8, online December 17; publisher-supplied abstract verified through Crossref. The December 28 announcement was provided by Chapman University. Related analysis: https://arxiv.org/abs/2612.29666."
+    },
+    {
+      "id": "solar-orbiter-venus-flyby-2026-12-28",
+      "date": "2026-12-28",
+      "category": "Heliophysics",
+      "status": "Mission milestone — successful flyby, science observations to follow",
+      "title": "Solar Orbiter’s Venus flyby opens a steeper view of the Sun",
+      "summary": "ESA confirmed on December 28 that the joint ESA/NASA Solar Orbiter mission completed its fifth close encounter with Venus on December 24. The new orbit will improve the spacecraft’s ability to observe the solar polar regions.",
+      "evidence": "The spacecraft passed about 950 km above Venus at 22:58 UTC. ESA reports the orbital inclination relative to the solar equator changed from about 17° to 24°, with a heliocentric velocity change exceeding 4 km/s. The spacecraft remained healthy and returned to normal star-tracker operation after the encounter.",
+      "inference": "A planet’s moving gravitational field can redirect an orbit without the spacecraft supplying all the energy through its engines. Viewing the Sun from outside the near-equatorial plane helps researchers measure polar magnetic structures and investigate their relationship to the solar cycle.",
+      "unknown": "This is a navigation milestone, not a new solar observation or a prediction of a storm. ESA plans a small course adjustment on January 1 and subsequent flybys targeting an inclination of about 33°; these are future operations.",
+      "question": "Why does changing a spacecraft’s viewing angle make it possible to study parts of the Sun that are difficult to observe from Earth?",
+      "source": "https://www.esa.int/articles/about-us/directorates/operations/solar-orbiter-gets-a-christmas-boost-from-venus",
+      "agency": "European Space Agency / NASA Solar Orbiter mission"
+    },
+    {
+      "id": "alma-magellanic-stellar-jet-2026-12-22",
+      "date": "2026-12-22",
+      "category": "Star formation",
+      "status": "Peer-reviewed astronomy — December 22 observatory release",
+      "title": "ALMA resolves a fast molecular jet from a young massive star beyond the Milky Way",
+      "summary": "Observations of three regions in the Magellanic Clouds reveal a focused two-sided outflow from the young stellar source Lh09c2 in the Large Magellanic Cloud. ALMA published the result on December 22; the journal paper appeared online on December 18.",
+      "evidence": "The team used long-baseline ALMA observations at 0.87 mm, obtaining about 0.03 arcsecond resolution, corresponding to about 1,500 astronomical units in the Large Magellanic Cloud. Opposing lobes traced by carbon monoxide have line-of-sight speeds near 70–80 km/s. The authors report the first spatially resolved CO jet of this kind in the Magellanic Clouds.",
+      "inference": "The observed narrow outflow is consistent with accretion through a disk around the forming star, as found in our own galaxy. This supports the possibility that similar stellar growth processes operate even in regions with lower abundances of elements heavier than helium.",
+      "unknown": "The observation samples only three regions; the jet’s full spatial velocity depends on the angle to our line of sight. The data support but do not prove a universal mechanism for massive star formation. Larger samples and higher resolution are needed.",
+      "question": "How can the redshifted and blueshifted carbon monoxide emission distinguish two opposite flows from a single expanding cloud?",
+      "source": "https://www.almaobservatory.org/en/press-releases/alma-captures-a-high-speed-molecular-jet-from-a-growing-massive-star-in-another-galaxy/",
+      "agency": "ALMA / National Astronomical Observatory of Japan research team",
+      "paper": "https://iopscience.iop.org/article/10.3847/1538-4357/aeab80",
+      "paperNote": "Cheng et al., The Astrophysical Journal 1013, 240; online December 18; paper abstract and observatory release verified. Added as an earlier substantive result, not a December 29 discovery."
     }
   ]
 }
