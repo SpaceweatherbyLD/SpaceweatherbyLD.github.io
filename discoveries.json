@@ -927,6 +927,36 @@
       "agency": "Max Planck Institute for Astronomy; Gemini South research collaborators",
       "paper": "https://doi.org/10.1038/s41586-026-11349-y",
       "paperNote": "Nature DOI reported by MPIA; journal link was not independently accessible."
+    },
+    {
+      "id": "webb-hebe-population-iii-2026-12-18",
+      "date": "2026-12-18",
+      "category": "Early universe",
+      "status": "Peer-reviewed studies reported by NASA and ESA; interpretation remains model-dependent",
+      "title": "Webb finds unusually strong evidence for primordial stars in Hebe",
+      "summary": "Observations of the young galaxy Hebe, seen when the universe was about 440 million years old, offer evidence for very massive, nearly metal-free stars resembling the theorized first stellar population.",
+      "evidence": "Webb NIRSpec integral-field spectra show prominent helium and hydrogen emission without detected neon or oxygen lines. Researchers compared the signal with stellar-population and accreting-black-hole models. Their analysis favors two clusters containing at least 50% Population III stars and suggests average masses may exceed 100 solar masses.",
+      "inference": "The results fit models in which early stars formed in groups from largely unenriched gas; supernovae could then disperse newly formed heavier elements. The inferred stellar population and masses depend on spectral modeling.",
+      "unknown": "Individual stars are not separately resolved. Non-detection of metal lines does not prove exactly zero metals. Hot evolved stars and black-hole emission were considered and fit less well; further spectra could strengthen or refine the interpretation.",
+      "question": "Why can a strong helium signal plus absent metal lines distinguish candidate primordial stars more effectively than brightness alone?",
+      "source": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+      "agency": "NASA / ESA / CSA Webb science team",
+      "paper": "https://www.aanda.org/10.1051/0004-6361/202659959",
+      "paperNote": "Three journal studies cited by NASA and ESA; the linked Astronomy & Astrophysics Letters paper was not independently retrieved."
+    },
+    {
+      "id": "bepicolombo-two-orbiters-mercury-2026-12-10",
+      "date": "2026-12-10",
+      "category": "Missions",
+      "status": "Confirmed mission operations milestone; science phase pending",
+      "title": "BepiColombo separates two spacecraft in orbit around Mercury",
+      "summary": "The ESA–JAXA mission successfully separated the Mercury Planetary Orbiter and Mio magnetospheric orbiter on December 9, creating the first simultaneous two-spacecraft mission at Mercury.",
+      "evidence": "Separation occurred about 8,847 km above Mercury. Tracking and subsequent spacecraft telemetry confirmed independent trajectories and healthy vital systems. ESA also released the first image from MPO’s SIMBIO-SYS science camera, obtained October 18.",
+      "inference": "Measurements by two orbiters at different locations can help researchers distinguish variations in Mercury’s magnetosphere over time from changes with position. MPO will investigate the surface and interior; Mio emphasizes the surrounding particle and magnetic environment.",
+      "unknown": "This is a mission milestone, not a new measurement of Mercury’s composition or magnetosphere. In the December 10 release, commissioning and orbital adjustments were still underway, and routine science was scheduled for April 2027.",
+      "question": "If two spacecraft observe a magnetic disturbance at different locations, what can simultaneous observations reveal that one spacecraft alone cannot?",
+      "source": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "agency": "ESA and JAXA BepiColombo mission team"
     }
   ]
 }
