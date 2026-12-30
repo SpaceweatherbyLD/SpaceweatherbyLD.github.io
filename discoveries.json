@@ -795,6 +795,62 @@
       "question": "How would comparing images of the same rocky surface under different lighting angles help distinguish texture from reflectivity?",
       "source": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
       "agency": "European Space Agency, Hera mission team"
+    },
+    {
+      "id": "toi4647-resonant-planets-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Exoplanets",
+      "status": "Research manuscript; authors report acceptance in Astrophysical Journal Letters",
+      "title": "Two low-density planets orbit close to a five-to-four rhythm",
+      "summary": "TESS observations identify two transiting planets around TOI-4647, a young Sun-like star. Their orbital periods are close to a ratio of five to four, making their mutual gravitational interactions especially informative.",
+      "evidence": "The inner planet completes an orbit in about 8.83 days, the outer in 11.07 days. Deviations from evenly spaced transits are anticorrelated. A two-planet dynamical fit estimates masses of 2.53 and 3.97 Earth masses, with uncertainties of roughly 0.5 and 0.9 Earth masses, respectively; estimated radii are 2.72 and 2.51 Earth radii.",
+      "inference": "Their low inferred densities favor planets containing light gases. The dynamical and atmospheric models are consistent with formation farther out in the system followed by inward migration, rather than proof of that particular history.",
+      "unknown": "The masses depend on transit-timing models, and an additional planet or other model degeneracies could affect them. No atmospheric composition was directly measured. Submitted December 29 and listed December 30; final journal version not independently retrieved.",
+      "question": "Why could two planets that gravitationally pull on one another transit alternately earlier and later than predicted from constant orbital periods?",
+      "source": "https://arxiv.org/abs/2612.46212",
+      "agency": "Jiaei Tian and collaborators, TESS dynamical analysis"
+    },
+    {
+      "id": "euclid-ultracool-dwarf-catalog-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Stellar astronomy",
+      "status": "Research preprint; photometric candidates, not individual confirmations",
+      "title": "Euclid survey identifies more than 28,000 ultracool dwarf candidates",
+      "summary": "Researchers used the telescope’s first major data release to select very cool stars and possible brown dwarfs from visible and infrared colors, producing a large population for follow-up.",
+      "evidence": "Over about 1,900 square degrees, the wide survey yields 26,577 candidate L-type objects and 1,487 candidate T-type objects. About 84% of the L and 73% of the T candidates lack a previously documented counterpart. A separate 53-square-degree deep-field sample contains 5,326 L and 1,423 T candidates.",
+      "inference": "The candidate sample reveals changes in the relative abundance of objects at different temperatures. One gap in the T-type sequence could indicate a relatively fast change during cooling after atmospheric clouds dissipate.",
+      "unknown": "Colors alone do not confirm spectral type or mass; some distant galaxies and quasars have similar infrared colors, especially at faint magnitudes. Samples are limited by selection and depth. Published as a preprint on the December 30 listing, intended for journal submission.",
+      "question": "Why would a follow-up spectrum or a measurement of motion across the sky help distinguish a nearby cool dwarf from a distant galaxy with similar colors?",
+      "source": "https://arxiv.org/abs/2612.47151",
+      "agency": "Maruša Žerjal and collaborators, Euclid DR1 study"
+    },
+    {
+      "id": "jwst-early-galaxy-stellar-mass-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Galaxies",
+      "status": "Research preprint; stellar mass estimates and model comparison",
+      "title": "Webb infrared observations test how the earliest galaxies built their stars",
+      "summary": "An analysis of 185 galaxies in the universe’s first roughly 700 million years examines whether the stellar mass inferred from their glow changes substantially over this period.",
+      "evidence": "The sample has spectroscopically measured redshifts of approximately 7.5–14.5. Researchers combine 1.1–4.4 micrometer NIRCam and 5.6–10 micrometer MIRI images from six survey fields, stacking galaxies by redshift and ultraviolet brightness. Adding measured hydrogen and oxygen emission-line strengths below redshift 9 reduced disagreements between modeled stellar masses by roughly 25–45%.",
+      "inference": "The fits suggest that ultraviolet luminosity per stellar mass may show little change across the observed epochs. Short bursts of star formation could dominate the visible signal, even where much older stars are present.",
+      "unknown": "Current data cannot distinguish completely between genuinely low stellar mass and older populations hidden by brighter young stars. Results at the highest redshifts have particularly broad uncertainties. This manuscript was submitted December 29 and listed December 30; it has not been independently peer-reviewed.",
+      "question": "Why might a galaxy with a brief burst of very bright young stars have its total stellar mass underestimated?",
+      "source": "https://arxiv.org/abs/2612.47134",
+      "agency": "Monu Sharma and collaborators, JWST/MIRI and NIRCam research"
+    },
+    {
+      "id": "tess-eclipsing-binary-catalog-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Stellar astronomy",
+      "status": "Research preprint; source-candidate catalog submitted to ApJS",
+      "title": "TESS images yield a catalog of more than 50,000 probable eclipsing systems",
+      "summary": "A survey of periodic brightness dips in the first 26 TESS observing sectors has assembled a large catalog of stellar eclipse candidates, with estimates of whether the eclipses arise from the identified star or another nearby source.",
+      "evidence": "The team screened full-frame light curves down to approximately TESS magnitude 15 and determined eclipse timing for periods up to 13 days. More than 50,000 sources have an estimated probability above 50% that the eclipse occurs on the cataloged target; roughly 12,400 were not previously known as eclipsing binaries. Pixel-level probabilities are below 1% or above 99% for nearly 90% of all evaluated objects.",
+      "inference": "Eclipsing binary systems provide a way to examine stellar sizes and masses when brightness measurements are paired with spectroscopy. This catalog expands the sample for statistical tests of how stars evolve.",
+      "unknown": "The pixel-level probability identifies the likely location of a dimming signal, not conclusive confirmation of the nature of every binary. Completeness varies with brightness, period and eclipse shape. The authors plan additional light-curve data products; the paper was publicly listed December 30 and peer review is pending.",
+      "question": "How could an eclipse in a neighboring star mistakenly look like a planet transit or stellar eclipse in the target star?",
+      "source": "https://arxiv.org/abs/2612.47172",
+      "agency": "Tilak Pawar et al., Villanova University and NASA Goddard collaborators"
     }
   ]
 }
