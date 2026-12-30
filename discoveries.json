@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "entries": [
     {
       "id": "hubble-ds-tuc-2026-12-24",
@@ -533,6 +533,66 @@
       "source": "https://arxiv.org/abs/2612.45095",
       "agency": "Karan Akbari, Sayantan Bhattacharya and Sudip Bhattacharyya",
       "paperNote": "Submitted December 28; public December 29 listing. Research preprint, not independently verified through peer review."
+    },
+    {
+      "id": "wind-magnetosonic-structures-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Space weather",
+      "status": "Research preprint; archival storm analysis, not a current alert",
+      "title": "Wind spacecraft data reveal concentrated magnetic pulses inside a storm sheath",
+      "summary": "Researchers applied a method for distinguishing localized wave-like plasma structures from turbulence to measurements made near the Sun–Earth L1 point during the January 19–20, 2026 geomagnetic storm.",
+      "evidence": "The method isolated seven strong compressive events in the plasma downstream of an interplanetary shock. Their combined wavelet-power signal exceeded all 200 phase-randomized comparison samples. Four pulses compressed the magnetic field largely along its mean direction. The historical storm reached a minimum Dst index of −236 nT.",
+      "inference": "The field and available plasma measurements are consistent with localized magnetosonic structures, suggesting a technique developed near Earth can also assist investigations of plasma disturbances upstream of it.",
+      "unknown": "This is a single event and single-spacecraft analysis. Plasma samples were separated by 92 seconds, too slowly to check density at the pulse timescale. More rapidly sampled measurements from multiple spacecraft would help distinguish competing wave interpretations.",
+      "question": "Why would a spacecraft that samples density too slowly miss important evidence about a brief magnetic compression?",
+      "source": "https://arxiv.org/abs/2612.42803",
+      "agency": "Murchana Khusroo, Barun Singh and Kalyan Shandilya",
+      "paperNote": "Submitted December 26, listed December 29. Research preprint; no forecast of a future storm."
+    },
+    {
+      "id": "jwst-methane-white-dwarf-companion-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Stellar remnants",
+      "status": "Research preprint; time-resolved spectroscopy",
+      "title": "Webb tracks methane moving with a cool companion to a white dwarf",
+      "summary": "Time-resolved infrared measurements of ZTF J0146+4914 allow researchers to distinguish absorption associated with its cooler companion from the light of the magnetic white dwarf and accreting gas.",
+      "evidence": "Methane absorption between 3.82 and 4.13 micrometers shifted over the roughly two-hour orbit. Its fitted velocity semi-amplitude was 367 ± 10 km/s; carbon monoxide gave 373 ± 10 km/s. The CO-based curve predicted the methane motion in measurements left out of the fit.",
+      "inference": "The similar Doppler motion supports a common origin on the orbiting companion. Comparisons with models of the companion’s atmosphere favor chemistry out of equilibrium for the irradiation conditions examined.",
+      "unknown": "This is not evidence of biology. Temperature, irradiation and chemical assumptions influence interpretation; the preprint tests a finite set of models and has not established a unique atmospheric model.",
+      "question": "How does measuring the change in a molecule’s Doppler shift over an orbit help distinguish absorption from two blended objects?",
+      "source": "https://arxiv.org/abs/2612.44780",
+      "agency": "Rui Li and collaborators, JWST research preprint",
+      "paperNote": "Submitted December 28; public listing December 29. The modeled chemistry is not directly measured."
+    },
+    {
+      "id": "gaia-exoplanet-mass-ratio-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Exoplanets",
+      "status": "Research preprint; population-model inference",
+      "title": "Gaia data suggest a sharp population boundary between giant planets and stellar companions",
+      "summary": "An analysis of Gaia DR4 positions and motions of about two million stars examines companions from giant planets to binary stars and the relative scarcity of intermediate-mass companions.",
+      "evidence": "The fitted companion-to-host mass ratio distribution has a minimum near 0.02 (2%). The model for the planetary population declines steeply around a characteristic ratio of 0.01 (1%). The study explores stars of 0.5–2 solar masses and orbital periods of 0.2–10 years.",
+      "inference": "The author interprets the sharp decline as support for a difference between the dominant mechanisms forming planets and stellar companions. A higher fitted cutoff in metal-rich hosts may reflect the effects of available solid material.",
+      "unknown": "These are statistical fits, not direct measurements of the birth mechanism of individual worlds. The result is limited by the population, selection and model assumptions, and does not establish a universally adopted definition of planet.",
+      "question": "Why might the ratio of companion mass to host mass be more informative than a fixed companion mass when comparing planet formation around different stars?",
+      "source": "https://arxiv.org/abs/2612.45131",
+      "agency": "Keming Zhang, Gaia DR4 research preprint",
+      "paperNote": "Submitted December 28; public listing December 29. Proposed formation-based criterion, not a confirmed universal boundary."
+    },
+    {
+      "id": "gaia-dreams-fast-variability-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Stellar astronomy",
+      "status": "Research preprint; candidate catalog and survey cross-checks",
+      "title": "A new survey catalog identifies 26 candidate brightness periods shorter than ten minutes",
+      "summary": "Researchers searched Gaia DR4 and DREAMS DR1 observations for very rapid changes in brightness that may be missed by standard variability searches.",
+      "evidence": "The catalog includes 143 sources or fields: 97 primary period candidates, seven reinterpretations or trial cases, and 39 follow-up targets. The 97 periods range from about 116 seconds to 109 minutes; 26 are shorter than ten minutes. For one pulsator candidate, Gaia and ZTF independently recovered a cycle lasting 494.59 seconds.",
+      "inference": "Signals shorter than the standard Gaia variability-search floor of 57.6 minutes and sampling-induced false periods make targeted analysis valuable for finding pulsating stars, fast rotators and compact binaries.",
+      "unknown": "The candidate period is not necessarily the rotation or orbital period of an object. Sparse observations and harmonic confusion require further confirmation, especially for the follow-up targets.",
+      "question": "How could observing a star more frequently help distinguish its genuine variability cycle from an apparent period created by the observation schedule?",
+      "source": "https://arxiv.org/abs/2612.44713",
+      "agency": "Xinghang Yu and collaborators, Gaia/DREAMS research preprint",
+      "paperNote": "Submitted December 28; public listing December 29; machine-readable candidate catalog is provided with the manuscript."
     }
   ]
 }
