@@ -3,6 +3,56 @@
   "note": "Twice-daily dispatches. Add a new object at the top of the dispatches array. Times are Central Time unless marked. Use only verified NOAA or USGS readings. No hashtags.",
   "dispatches": [
     {
+      "id": "2026-12-29-evening",
+      "date": "2026-12-29",
+      "slot": "Evening",
+      "title": "Storm watch for December 30",
+      "timeLabel": "Dec 29, 2026 · 4:11 PM CT",
+      "timeDetail": "NOAA SWPC geomagnetic storm watch issued 4:11 PM CT Dec 29; Kp estimated at 4:31 PM CT Dec 29",
+      "video": "media/2026-12-29-evening.mp4",
+      "poster": "media/2026-12-29-evening-poster.jpg",
+      "summary": "At 4:11 PM CT on Dec 29, NOAA's Space Weather Prediction Center issued a watch for a G1 (minor) geomagnetic storm on Dec 30. NOAA estimated the Kp index, a measure of disturbance in Earth's magnetic field, at 3.67 at 4:31 PM CT.",
+      "readings": [
+        {
+          "label": "Storm watch",
+          "value": "G1",
+          "source": "NOAA SWPC, minor, for Dec 30"
+        },
+        {
+          "label": "Estimated Kp",
+          "value": "3.67",
+          "source": "NOAA SWPC, 4:31 PM CT Dec 29"
+        }
+      ],
+      "tieIn": "Earth's magnetic field helps protect us. Future Mars crews will need their own shield.",
+      "xPost": "Could tomorrow's northern sky come alive? NOAA issued a minor G1 geomagnetic storm watch at 4:11 PM CT. Earth's magnetic field helps protect us. Future Mars crews will need their own shield. https://spaceweatherbyld.com/"
+    },
+    {
+      "id": "2026-12-29-morning",
+      "date": "2026-12-29",
+      "slot": "Morning",
+      "title": "Solar wind surged overnight",
+      "timeLabel": "Dec 29, 2026 · 7:30 AM CT",
+      "timeDetail": "NOAA real-time solar wind observed 9:00 PM CT Dec 28 and 7:30 AM CT Dec 29",
+      "video": "media/2026-12-29-morning.mp4",
+      "poster": "media/2026-12-29-morning-poster.jpg",
+      "summary": "NOAA measured the solar wind at 540 km/s at 7:30 AM CT on Dec 29, up from 370 km/s at 9:00 PM CT on Dec 28.",
+      "readings": [
+        {
+          "label": "Solar wind",
+          "value": "540 km/s",
+          "source": "NOAA SWPC, 7:30 AM CT Dec 29"
+        },
+        {
+          "label": "Previous evening",
+          "value": "370 km/s",
+          "source": "NOAA SWPC, 9:00 PM CT Dec 28"
+        }
+      ],
+      "tieIn": "Earth's magnetic shield deflects much of it. Lunar crews will need to build theirs.",
+      "xPost": "The solar wind woke up before we did! It was racing at 540 km/s at 7:30 AM CT, up from 370 last evening. Earth's magnetic shield deflects much of it. Lunar crews will need to build theirs. https://spaceweatherbyld.com/"
+    },
+    {
       "id": "2026-12-28-morning",
       "date": "2026-12-28",
       "slot": "Morning",
