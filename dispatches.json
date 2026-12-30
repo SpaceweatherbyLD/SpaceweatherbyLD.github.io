@@ -3,6 +3,61 @@
   "note": "Twice-daily dispatches. Add a new object at the top of the dispatches array. Times are Central Time unless marked. Use only verified NOAA or USGS readings. No hashtags.",
   "dispatches": [
     {
+      "id": "2026-12-30-morning",
+      "date": "2026-12-30",
+      "slot": "Morning",
+      "title": "Fast solar wind, but no geomagnetic storm yet",
+      "timeLabel": "Dec 30, 2026 \u00b7 7:40 AM CT",
+      "timeDetail": "NOAA solar wind and estimated Kp at 7:40 AM CT Dec 30; latest completed 3-hour Kp for 3\u20136 AM CT Dec 30; USGS earthquakes Dec 29\u201330",
+      "video": "media/2026-12-30-morning.mp4",
+      "poster": "media/2026-12-30-morning-poster.jpg",
+      "summary": "NOAA issued a watch at 4:11 PM CT on Dec 29 for a G1 (minor) geomagnetic storm on Dec 30, but the storm had not materialized as of 7:40 AM CT. The solar wind was still fast at 594 km/s at 7:40 AM CT, while the estimated Kp index was 2.67; the latest completed three-hour Kp, from 3 to 6 AM CT, was 4. On Earth, USGS recorded a magnitude 5.1 earthquake 13 km SSE of Aomori, Japan, at 8:14 PM CT on Dec 29 and another magnitude 5.1 earthquake 88 km S of Lata, Solomon Islands, at 10:22 PM CT. The largest earthquake of the past 24 hours was a magnitude 6.0, 50 km WNW of San Antonio de los Cobres, Argentina, at 7:08 AM CT on Dec 30.",
+      "readings": [
+        {
+          "label": "Solar wind",
+          "value": "594 km/s",
+          "source": "NOAA SWPC, 7:40 AM CT Dec 30"
+        },
+        {
+          "label": "Kp",
+          "value": "4",
+          "source": "NOAA SWPC, 3\u20136 AM CT Dec 30"
+        },
+        {
+          "label": "Estimated Kp",
+          "value": "2.67",
+          "source": "NOAA SWPC, 7:40 AM CT Dec 30"
+        },
+        {
+          "label": "Bz",
+          "value": "+1.4 nT",
+          "source": "NOAA SWPC, northward, 7:40 AM CT Dec 30"
+        },
+        {
+          "label": "Solar flare",
+          "value": "C3.8",
+          "source": "GOES, peak 7:10 AM CT Dec 30"
+        },
+        {
+          "label": "Largest earthquake",
+          "value": "M6.0",
+          "source": "USGS, 50 km WNW of San Antonio de los Cobres, Argentina, 7:08 AM CT Dec 30"
+        },
+        {
+          "label": "Japan earthquake",
+          "value": "M5.1",
+          "source": "USGS, 13 km SSE of Aomori, 8:14 PM CT Dec 29"
+        },
+        {
+          "label": "Solomon Islands earthquake",
+          "value": "M5.1",
+          "source": "USGS, 88 km S of Lata, 10:22 PM CT Dec 29"
+        }
+      ],
+      "tieIn": "Earth has a magnetic shield. Crews headed to the Moon, Mars, and beyond will need their own protection.",
+      "xPost": "Where's the solar storm? Solar wind was racing at 594 km/s at 7:40 AM CT. Our live globe shows quakes from Japan to Argentina. Moon and Mars crews will need their own shields. https://spaceweatherbyld.com/"
+    },
+    {
       "id": "2026-12-29-evening",
       "date": "2026-12-29",
       "slot": "Evening",
