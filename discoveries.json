@@ -697,6 +697,62 @@
       "source": "https://arxiv.org/abs/2612.46467",
       "agency": "Anupma Choudhary et al., HARPS-GTO research preprint",
       "paperNote": "Submitted December 29 and listed December 30; full manuscript reviewed."
+    },
+    {
+      "id": "gaia-broad-line-reverberation-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Galaxies",
+      "status": "Research preprint; submitted to Astronomy & Astrophysics",
+      "title": "Gaia spectra measure light echoes around active black holes",
+      "summary": "A new analysis uses repeated Gaia DR4 spectra to estimate the size of gas-emitting regions around nine active galactic nuclei, where light from the luminous central source takes time to reach surrounding gas.",
+      "evidence": "From 1,187 previously monitored nuclei, 412 were selected for analysis of Gaia spectra and photometry spanning 66 months. Cross-correlating the reconstructed brightness histories yielded seven hydrogen-alpha delays and four hydrogen-beta delays. For PG 1322+659, combining Gaia with earlier ground data gave a hydrogen-beta lag of 48 ± 10 days.",
+      "inference": "A rest-frame delay multiplied by the speed of light estimates a characteristic gas-region radius; combining radius and line velocities can help estimate black hole mass. Gaia is a complementary monitoring resource rather than a direct image of the gas.",
+      "unknown": "Reliable results came from bright, relatively nearby nuclei (redshift below 0.4 and Gaia magnitude below 17.5). Low spectral resolution, irregular sampling and mixed line/continuum light can bias lags; no reliable ultraviolet-line delays were recovered. This manuscript was submitted December 29, not yet independently peer-reviewed.",
+      "question": "Why would gas farther from a changing central light source tend to respond later, and what observational bias could imitate that delay?",
+      "source": "https://arxiv.org/abs/2612.47072",
+      "agency": "Juri Wladimir Seib and Francisco Pozo Nuñez, Heidelberg research preprint"
+    },
+    {
+      "id": "lsi61303-disk-spectra-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Stellar astronomy",
+      "status": "Research manuscript; authors report acceptance in The Astrophysical Journal",
+      "title": "Infrared spectra probe the gas disk of a gamma-ray binary",
+      "summary": "Two new optical and infrared spectra of LS I +61 303 provide constraints on how a disk of gas contributes to the light of this binary system, whose compact companion remains debated.",
+      "evidence": "TANSPEC on the 3.6-meter Devasthal Optical Telescope recorded wavelengths from 0.55 to 2.4 micrometers on February 12 and 27, 2026. Helium emission peaks were 1.2–1.3 times farther apart in velocity than hydrogen-alpha peaks. Model fits estimate that disk light contributes 33–44% in the visible V band and 65–75% in the infrared K band under the adopted stellar radius.",
+      "inference": "The different line-peak separations are consistent with helium emission occurring closer to the star or with differences in how opaque the gas is. The infrared excess supports an additional disk contribution beyond the photosphere.",
+      "unknown": "Only the second observation was flux calibrated; disk fractions depend on the assumed radius, distance, extinction and temperature. A weak extra red emission component appeared on one night but is not a confirmed recurrent feature. These data do not determine the companion type. Manuscript submitted December 29; journal publication not independently retrieved.",
+      "question": "What additional spectra across an orbital cycle would help determine whether the extra emission repeats?",
+      "source": "https://arxiv.org/abs/2612.46464",
+      "agency": "Bhattacharya et al., TIFR and ARIES collaboration"
+    },
+    {
+      "id": "g140-cosmic-ray-transport-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Star formation",
+      "status": "Research preprint; proposed transport model",
+      "title": "Gamma-ray measurements test cosmic-ray transport near massive stars",
+      "summary": "Researchers compared high-energy emission and gas maps in the G140 star-forming complex to investigate whether stellar outflows can carry energetic particles between regions.",
+      "evidence": "Using Fermi-LAT observations from August 2008 to August 2025 and CO and neutral-hydrogen data, the study identified two extended gamma-ray components. Estimated average gas densities differ markedly: about 24 and 190 particles per cubic centimeter. Gas velocities of roughly −15 to −10 km/s along the projected connection suggest a possible atomic-gas channel.",
+      "inference": "Assuming a shared cosmic-ray population, a diffusion-only model fitted the two spectra poorly; adding bulk transport improved the joint fit and favored a model advection speed of 20 km/s. Stellar feedback could supply comparable mechanical power under the authors’ assumptions.",
+      "unknown": "The channel’s three-dimensional geometry and shared cosmic-ray origin remain unconfirmed. The transport speed and energy fraction are fitted parameters, not direct measurements of moving cosmic rays; other transport or source configurations may be possible. Submitted December 29; peer review pending.",
+      "question": "How could comparing cosmic rays, gamma rays and gas motions distinguish diffusion from particles being carried by a moving plasma?",
+      "source": "https://arxiv.org/abs/2612.46832",
+      "agency": "Li et al., Tsinghua University and collaborating institutions"
+    },
+    {
+      "id": "solar-gaussian-separation-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Heliophysics",
+      "status": "Theoretical method and historical demonstration; authors report ApJ acceptance",
+      "title": "Solar magnetic-field reconstruction gets a revised physical interpretation",
+      "summary": "A study revisits Gaussian separation, a mathematical method used to infer how electric currents above and below the visible solar surface contribute to the measured magnetic field.",
+      "evidence": "The authors derive a revised interpretation with idealized and general current distributions: each physical field component above and below the photosphere includes half of the toroidal component associated with currents crossing it. They illustrate the comparison using SDO/HMI vector magnetic measurements of historical active region AR 11158 on February 15, 2011.",
+      "inference": "The revised decomposition attributes more of the field shear parallel to the polarity inversion line to physical currents above the surface in this example. Correct interpretation matters when assessing the magnetic energy available to the corona.",
+      "unknown": "This is a change in interpreting a reconstruction, not a direct measurement of all coronal currents or a validated forecast of flares. The example is historical and the manuscript was submitted December 29; broader testing is required.",
+      "question": "Why can two mathematical decompositions of the same measured surface field imply different physical current systems?",
+      "source": "https://arxiv.org/abs/2612.45771",
+      "agency": "Michael S. Wheatland and Abhinav G. Iyer, University of Sydney"
     }
   ]
 }
