@@ -637,6 +637,66 @@
       "question": "Why must the protective capsule be validated before the helicopters can perform their scientific work?",
       "source": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
       "agency": "NASA Mars Exploration Program"
+    },
+    {
+      "id": "solar-active-region-oscillations-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Heliophysics",
+      "status": "Research manuscript; acceptance indicated, journal version not independently retrieved",
+      "title": "Wave patterns changed before a solar active region appeared",
+      "summary": "Researchers studied the development of NOAA active region 13641 from April 12 to 15, 2024, using archived Solar Dynamics Observatory imagery and magnetic measurements.",
+      "evidence": "An 82-hour HMI magnetic-field series sampled every 45 seconds revealed enhanced oscillations with periods near 22 and 40 minutes on the day before magnetic flux rose above background. At sunspot formation, new components near 5 and 13 minutes appeared. Doppler and ultraviolet images also showed rings of increased oscillation power near strong magnetic structures.",
+      "inference": "The authors interpret the changes as consistent with magnetic field geometry evolving as the region forms, altering how waves propagate through the solar atmosphere.",
+      "unknown": "This is a retrospective single-region study. The intensity fluctuation power is not a direct measurement of wave energy transport. Predictive accuracy requires independent tests across many regions. These are vibrations in solar plasma, not terrestrial earthquakes or a current solar warning.",
+      "question": "What measurements of both emerging and non-emerging regions would test whether the early wave pattern is a reliable precursor?",
+      "source": "https://arxiv.org/abs/2612.46164",
+      "agency": "Robert Sych and Zhe Xu, solar research manuscript",
+      "paperNote": "Submitted December 29, listed December 30. Related DOI 10.1088/1674-4527/aecbcc; full manuscript verified, publisher version unavailable."
+    },
+    {
+      "id": "faint-nebulae-classification-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Stellar remnants",
+      "status": "Research preprint; proposed classifications pending spectroscopy",
+      "title": "Three faint nebulae reveal why appearance alone can mislead",
+      "summary": "A team investigated three previously reported diffuse emission clouds in Perseus, Cepheus and Draco to determine whether they contain material expelled by dying stars or existing interstellar gas lit by hot stars.",
+      "evidence": "The researchers combined hydrogen and ionized-oxygen images, including exposures accumulated for up to 100 hours per field, with Gaia distances and stellar photometry. The inferred diameters are 1.1 parsecs in Perseus, about 3 in Cepheus and about 24 in Draco if its central hot star lies at the adopted 3.8-kiloparsec distance.",
+      "inference": "The first two clouds are plausible old planetary nebulae; the third is likely surrounding interstellar gas ionized by the ultraviolet light of a hot evolved star rather than gas expelled by that star.",
+      "unknown": "The derived sizes depend on whether the stars and surrounding clouds are physically associated. Follow-up spectroscopy is needed to confirm the interpretations. A planetary nebula is an envelope of gas from an evolved star, not a planet.",
+      "question": "How does measuring a nebula’s distance help distinguish similar-looking clouds with very different physical sizes?",
+      "source": "https://arxiv.org/abs/2612.46426",
+      "agency": "Yann Sainty et al., Northern Sky Narrowband Survey follow-up research",
+      "paperNote": "Submitted December 29 and listed December 30. Full research manuscript reviewed."
+    },
+    {
+      "id": "sco-ob1-radio-survey-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Stellar astronomy",
+      "status": "Research manuscript; authors report acceptance in Astronomy & Astrophysics",
+      "title": "Low-frequency radio survey finds hundreds of sources toward Sco OB1",
+      "summary": "An international team examined radio emission in the direction of the Scorpius OB1 stellar association, testing which signals could originate in young stars, evolved massive stars or pulsars.",
+      "evidence": "Giant Metrewave Radio Telescope observations detected 274 sources at 323 MHz and 97 at 608 MHz above a five-sigma threshold; 62 appeared in both bands. Higher-frequency ASKAP imagery aided comparisons. The researchers report radio associations with three candidate young stellar objects, two with indications of emission beyond thermal radiation.",
+      "inference": "Comparing how radio brightness changes with frequency helps distinguish radiation from hot gas and processes involving energetic charged particles. Wide-area low-frequency surveys can find candidates missed in other bands.",
+      "unknown": "Radio position matches are not proof of a physical association. Many catalog entries have no known counterpart and may include unrelated background galaxies; most known stars were below the survey sensitivity. The emission mechanisms of the candidates remain uncertain.",
+      "question": "Why can measuring a source at two or more radio frequencies help identify how it produces radiation?",
+      "source": "https://arxiv.org/abs/2612.45427",
+      "agency": "Paula Benaglia et al., Giant Metrewave Radio Telescope and ASKAP research",
+      "paperNote": "Submitted December 28, listed December 30. Journal acceptance reported by authors; final published article not independently retrieved."
+    },
+    {
+      "id": "stellar-thorium-planet-hosts-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Exoplanets",
+      "status": "Research preprint; stellar chemistry, not planet interior measurements",
+      "title": "Spectroscopy compares thorium abundance among planet-hosting stars",
+      "summary": "Researchers analyzed a sample of nearby Sun-like planet hosts to investigate whether stellar thorium abundance varies with chemical history and planet population.",
+      "evidence": "The study retained 137 planet-hosting F, G and K dwarf stars from the HARPS-GTO survey, including 22 with Neptune-mass planets and 98 with Jupiter-like planets. The team modeled an ionized-thorium feature at 401.9129 nanometers in spectra with resolving power near 115,000. The estimated thorium-to-iron ratio decreased as stellar iron abundance increased.",
+      "inference": "The authors suggest thorium in these stars may primarily reflect the Milky Way’s enrichment history rather than directly controlling rapid giant-planet formation. Radioactive elements can contribute to long-term heating of rocky planets.",
+      "unknown": "The thorium feature overlaps other elements and its fitted abundance depends on atmospheric models. The sample contains unequal planet groups and no planet-free control sample; the reported trends do not establish a cause. No planetary thorium inventory, internal heat flow or habitability was measured.",
+      "question": "Why is measuring an element in a star not the same as determining how much of that element is inside its planet?",
+      "source": "https://arxiv.org/abs/2612.46467",
+      "agency": "Anupma Choudhary et al., HARPS-GTO research preprint",
+      "paperNote": "Submitted December 29 and listed December 30; full manuscript reviewed."
     }
   ]
 }
