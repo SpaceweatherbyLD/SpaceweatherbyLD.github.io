@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#04060d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Space Weather LD">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>SPACE WEATHER BY LD — Earth &amp; Solar System</title>
 <meta name="description" content="Live earthquakes on a rotating globe, NOAA solar flares, Kp, solar wind and IMF, plus calculated Sun, Moon and planet positions.">
@@ -159,6 +164,71 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
 .src-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .src-links a{font-size:13px}
 
+
+/* Ask Lisadenise */
+#ask .ask-wrap{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:1000px){#ask .ask-wrap{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
+.ask-card{position:relative;overflow:hidden}
+.ask-card::after{content:"";position:absolute;inset:auto -60px -80px auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(46,230,214,.16),transparent 70%);pointer-events:none}
+.ask-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
+.ask-avatar{flex:0 0 auto;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;letter-spacing:.04em;color:#1d1500;background:linear-gradient(135deg,var(--gold),#ffd98a);box-shadow:0 0 0 3px rgba(242,193,78,.25),0 0 22px rgba(46,230,214,.35)}
+.ask-name{margin:0 0 4px;font-size:18px;color:var(--gold)}
+.ask-label{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 6px}
+#askInput{width:100%;resize:vertical;min-height:84px;border-radius:14px;border:1px solid var(--line);background:rgba(4,6,13,.7);color:var(--text);font:inherit;font-size:16px;line-height:1.45;padding:12px}
+#askInput:focus{outline:2px solid var(--turq);outline-offset:2px;border-color:transparent}
+.ask-meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:6px}
+.ask-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.ask-chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid rgba(46,230,214,.35);background:rgba(46,230,214,.07);color:var(--turq);font:inherit;font-size:13.5px;cursor:pointer}
+.chip:hover{background:rgba(46,230,214,.16)}
+.chip:focus-visible,.ask-card .btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.ask-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.ask-out{margin-top:14px;display:grid;gap:10px}
+.bubble{border-radius:14px;padding:10px 12px;line-height:1.5;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.bubble .who{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;margin-bottom:4px}
+.bubble.q{background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.bubble.q .who{color:var(--muted)}
+.bubble.ai{background:rgba(46,230,214,.08);border:1px solid rgba(46,230,214,.35)}
+.bubble.ai .who{color:var(--turq)}
+.bubble.ld{background:rgba(242,193,78,.09);border:1px solid rgba(242,193,78,.4)}
+.bubble.ld .who{color:var(--gold)}
+.bubble.err{background:rgba(255,111,97,.08);border:1px solid rgba(255,111,97,.4)}
+.bubble.loading .dots::after{content:"";animation:askdots 1.2s steps(4,end) infinite}
+@keyframes askdots{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
+@media (prefers-reduced-motion:reduce){.bubble.loading .dots::after{animation:none;content:"..."}}
+.ld-list{display:grid;gap:12px;margin-top:10px}
+.ld-item{display:grid;gap:8px;padding-top:10px;border-top:1px solid var(--line)}
+.ld-item:first-child{border-top:0;padding-top:0}
+.ld-when{font-size:12px;color:var(--muted)}
+/* Ask Lisadenise: larger, easier-to-read text */
+#ask .src,#ask .ask-disclaimer{font-size:16px;line-height:1.55}
+#ask .ask-name{font-size:22px}
+#ask .ask-label{font-size:14px}
+#askInput{font-size:18px}
+#askInput::placeholder{font-size:18px}
+#ask .chip{font-size:16px;min-height:42px;padding:0 14px}
+#ask .btn{font-size:17px}
+#ask .bubble{font-size:18px;line-height:1.55;padding:12px 14px}
+#ask .bubble .who{font-size:13.5px}
+#ask .ld-when{font-size:14px}
+#ask .card h3{font-size:19px}
+#ask .tag{font-size:12.5px}
+#ask summary.src{font-size:15px}
+#ask-title{font-size:26px}
+
+/* Waitlist + app */
+.wait-form{margin-top:12px}
+.wait-row{display:flex;gap:8px;flex-wrap:wrap}
+#waitEmail{flex:1 1 220px;min-height:46px;border-radius:12px;border:1px solid var(--line);background:rgba(4,6,13,.7);color:var(--text);font:inherit;font-size:17px;padding:10px 12px}
+#waitEmail:focus{outline:2px solid var(--turq);outline-offset:2px}
+.wait-note{margin:8px 0 0}
+.wait-out{margin:10px 0 0;font-size:16px;line-height:1.5;padding:10px 12px;border-radius:12px;background:rgba(46,230,214,.08);border:1px solid rgba(46,230,214,.35)}
+.wait-out.err{background:rgba(255,111,97,.08);border-color:rgba(255,111,97,.4)}
+.app-card{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.app-icon{border-radius:18px;border:1px solid rgba(46,230,214,.4);flex:0 0 auto}
+.app-body{flex:1 1 260px;min-width:0}
+.app-actions{margin:10px 0 4px}
+.app-steps{margin:8px 0 0;padding-left:18px;line-height:1.6}
 </style>
 </head>
 <body>
@@ -286,13 +356,53 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
   <div id="dispatchStatus" class="status"></div>
 </section>
 
+<section id="ask" aria-labelledby="ask-title">
+  <div class="sec-h"><h2 id="ask-title">Ask Lisadenise</h2><span class="tag calc">AI helper</span></div>
+  <div class="ask-wrap">
+    <div class="card mix ask-card">
+      <div class="ask-head">
+        <div class="ask-avatar" aria-hidden="true">LD</div>
+        <div>
+          <h3 class="ask-name">Hi, I'm AI Lisadenise!</h3>
+          <p class="src">Ask me about space weather, the Sun, auroras, earthquakes, or traveling to the Moon and Mars. I answer right away, and Lisadenise may add her own answer below.</p>
+        </div>
+      </div>
+      <form id="askForm" novalidate>
+        <label for="askInput" class="ask-label">Your question</label>
+        <textarea id="askInput" name="question" rows="3" maxlength="300" placeholder="For example: What causes the northern lights?" aria-describedby="askHint askCount" required></textarea>
+        <div class="ask-meta">
+          <span id="askHint" class="src">Please don't share your name, email, or any personal information. Links are removed.</span>
+          <span id="askCount" class="src" aria-live="polite">0 / 300</span>
+        </div>
+        <div class="ask-hp" aria-hidden="true"><label for="askWebsite">Leave this empty</label><input id="askWebsite" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <div class="ask-actions">
+          <button type="submit" class="btn primary" id="askBtn">Ask AI Lisadenise</button>
+          <div class="ask-chips" aria-label="Example questions">
+            <button type="button" class="chip" data-q="What causes the northern lights?">Northern lights</button>
+            <button type="button" class="chip" data-q="What is the solar wind doing right now?">Solar wind now</button>
+            <button type="button" class="chip" data-q="Why do earthquakes happen?">Earthquakes</button>
+            <button type="button" class="chip" data-q="What will astronauts need to live on Mars?">Living on Mars</button>
+          </div>
+        </div>
+      </form>
+      <div id="askOut" class="ask-out" role="status" aria-live="polite" hidden></div>
+      <p class="ask-disclaimer src">AI Lisadenise is an AI assistant, not Lisadenise herself, and answers can sometimes be wrong. Questions are saved without names or contact details so Lisadenise can read them and add her own answers. For official alerts, check NOAA and USGS.</p>
+    </div>
+    <div class="card calc ask-card" id="ldAnswers">
+      <h3>Lisadenise answers <span class="tag rep" style="background:rgba(242,193,78,.14);color:var(--gold);border-color:rgba(242,193,78,.5)">From Lisadenise</span></h3>
+      <p class="src">Personal answers from Lisadenise to questions visitors asked.</p>
+      <div id="ldAnswerList" class="ld-list"><p class="src">Loading…</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="alerts" aria-labelledby="alerts-title">
   <div class="sec-h"><h2 id="alerts-title">Storm &amp; Aurora Alerts</h2><span class="tag calc">Launching soon</span></div>
   <div class="alerts-wrap">
     <div class="card mix">
       <h3>Know before the sky changes</h3>
       <p class="src">The free live dashboard on this site stays open 24/7. A paid alerts tier is planned for people who want a heads-up when conditions shift.</p>
-      <div class="price"><span class="big">$5</span><span class="unit">/ month</span><span class="src">or $50 / year</span></div>
+      <div class="price"><span class="big">$3</span><span class="unit">/ month</span><span class="src">or $30 / year</span></div>
       <ul class="alert-list">
         <li>Real-time G2+ geomagnetic storm watches</li>
         <li>Aurora visibility alerts</li>
@@ -302,8 +412,37 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
     </div>
     <div class="soon">
       <h3>Get notified when alerts launch</h3>
-      <p class="src">Launching soon — free live dashboard stays open 24/7. This button opens your email app with a waitlist note. Nothing is submitted from this page.</p>
-      <p style="margin:12px 0 0"><a class="btn primary linkbtn" href="mailto:22v6hge2@mail.grokbot.com?subject=Space%20Weather%20by%20LD%20Alerts%20Waitlist">Get Notified When Alerts Launch</a></p>
+      <p class="src">Launching soon — the free live dashboard stays open 24/7. Join the waitlist and we'll email you when alerts launch.</p>
+      <form id="waitForm" class="wait-form" novalidate>
+        <label for="waitEmail" class="ask-label">Your email</label>
+        <div class="wait-row">
+          <input id="waitEmail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="200" placeholder="you@example.com" required>
+          <button type="submit" class="btn primary" id="waitBtn">Join the Waitlist</button>
+        </div>
+        <div class="ask-hp" aria-hidden="true"><label for="waitWebsite">Leave this empty</label><input id="waitWebsite" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <p class="src wait-note">We only use your email to tell you when alerts launch. You can ask us to remove it anytime.</p>
+        <p id="waitOut" class="wait-out" role="status" aria-live="polite" hidden></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="app" aria-labelledby="app-title">
+  <div class="sec-h"><h2 id="app-title">Get the Space Weather by LD App</h2><span class="tag calc">Free to install</span></div>
+  <div class="card mix app-card">
+    <img src="/icons/icon-192.png" alt="" width="72" height="72" class="app-icon">
+    <div class="app-body">
+      <h3>Put Space Weather by LD on your home screen</h3>
+      <p class="src">Install it like an app and open the live globe, space weather, earthquakes, Daily Dispatches, and Ask Lisadenise with one tap.</p>
+      <div class="app-actions">
+        <button type="button" class="btn primary" id="installBtn" hidden>Install the App</button>
+      </div>
+      <ul class="app-steps src">
+        <li><b>iPhone or iPad:</b> open this site in Safari, tap the Share button, then tap <b>Add to Home Screen</b>.</li>
+        <li><b>Android:</b> open this site in Chrome, tap the menu (&#8942;), then tap <b>Install app</b> or <b>Add to Home screen</b>.</li>
+        <li><b>Computer:</b> in Chrome or Edge, click the install icon in the address bar.</li>
+      </ul>
+      <p id="installOut" class="src" role="status" aria-live="polite"></p>
     </div>
   </div>
 </section>
@@ -752,5 +891,94 @@ refreshAll();
 })();
 </script>
 
+
+<script>
+(function(){
+  var form=document.getElementById('askForm'), input=document.getElementById('askInput'), btn=document.getElementById('askBtn');
+  var out=document.getElementById('askOut'), count=document.getElementById('askCount'), hp=document.getElementById('askWebsite');
+  if(!form) return;
+  function el(tag, cls, text){var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e;}
+  function bubble(kind, who, text){var b=el('div','bubble '+kind); b.appendChild(el('span','who',who)); b.appendChild(el('div','',text)); return b;}
+  function updateCount(){count.textContent=input.value.length+' / 300';}
+  input.addEventListener('input', updateCount); updateCount();
+  input.addEventListener('keydown', function(e){ if(e.key==='Enter' && !e.shiftKey){ e.preventDefault(); form.requestSubmit ? form.requestSubmit() : btn.click(); }});
+  Array.prototype.forEach.call(document.querySelectorAll('#ask .chip'), function(c){ c.addEventListener('click', function(){ input.value=c.getAttribute('data-q'); updateCount(); input.focus(); }); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q=input.value.trim();
+    out.hidden=false; out.textContent='';
+    if(q.length<3){ out.appendChild(bubble('err','Hmm','Please type a question about space, the Sun, or earthquakes.')); input.focus(); return; }
+    var loading=bubble('ai loading','AI Lisadenise',''); loading.lastChild.appendChild(document.createTextNode('Let me look that up for you')); loading.lastChild.appendChild(el('span','dots',''));
+    out.appendChild(loading);
+    btn.disabled=true; btn.textContent='Thinking…';
+    fetch('/api/ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({question:q, website:hp.value})})
+      .then(function(r){ return r.json().catch(function(){return {ok:false,message:"I'm a little busy with questions right now. Please try again a little later!"}; }).then(function(d){ d._status=r.status; return d; }); })
+      .then(function(d){
+        out.textContent='';
+        if(d && d.ok && d.answer){
+          out.appendChild(bubble('q','Your question', d.question || q));
+          out.appendChild(bubble('ai','AI Lisadenise · AI assistant', d.answer));
+          var n=el('p','src','Lisadenise may add her own answer to your question in "Lisadenise answers".'); n.style.margin='0'; out.appendChild(n);
+          input.value=''; updateCount();
+        } else {
+          out.appendChild(bubble('err','AI Lisadenise', (d && d.message) || "I'm a little busy with questions right now. Please try again a little later!"));
+        }
+      })
+      .catch(function(){ out.textContent=''; out.appendChild(bubble('err','Connection','I could not reach the answer desk. Please check your connection and try again.')); })
+      .then(function(){ btn.disabled=false; btn.textContent='Ask AI Lisadenise'; });
+  });
+  function when(iso){ var d=new Date(iso); if(isNaN(d)) return ''; return d.toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}); }
+  var list=document.getElementById('ldAnswerList');
+  fetch('/api/answered',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
+    list.textContent='';
+    var items=(d && d.items) || [];
+    if(!items.length){ list.appendChild(el('p','src','No personal answers yet. Ask a question, and Lisadenise may answer it here!')); return; }
+    items.forEach(function(it){
+      var box=el('div','ld-item');
+      box.appendChild(bubble('q','Visitor asked', it.question));
+      box.appendChild(bubble('ld','Lisadenise · answered personally', it.lisadenise_answer));
+      if(it.ai_answer){
+        var det=document.createElement('details'); var s=document.createElement('summary'); s.textContent='See what AI Lisadenise said'; s.className='src'; s.style.cursor='pointer';
+        det.appendChild(s); var ai=bubble('ai','AI Lisadenise · AI assistant', it.ai_answer); ai.style.marginTop='6px'; det.appendChild(ai); box.appendChild(det);
+      }
+      var w=when(it.lisadenise_answered_at); if(w) box.appendChild(el('div','ld-when','Answered '+w));
+      list.appendChild(box);
+    });
+  }).catch(function(){ list.textContent=''; list.appendChild(el('p','src','Personal answers could not be loaded right now.')); });
+})();
+</script>
+
+<script>
+(function(){
+  var f=document.getElementById('waitForm');
+  if(f){
+    var em=document.getElementById('waitEmail'), btn=document.getElementById('waitBtn'), out=document.getElementById('waitOut'), hp=document.getElementById('waitWebsite');
+    f.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v=(em.value||'').trim();
+      out.hidden=false; out.className='wait-out';
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){ out.className='wait-out err'; out.textContent='Please enter a valid email address.'; em.focus(); return; }
+      btn.disabled=true; btn.textContent='Joining…';
+      fetch('/api/waitlist',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:v, website:hp.value})})
+        .then(function(r){return r.json().catch(function(){return {ok:false};});})
+        .then(function(d){
+          if(d && d.ok){ out.textContent=d.message || "You're on the list! We'll email you when alerts launch."; em.value=''; }
+          else { out.className='wait-out err'; out.textContent=(d && d.message) || 'Sorry, the waitlist is busy right now. Please try again later.'; }
+        })
+        .catch(function(){ out.className='wait-out err'; out.textContent='Could not reach the waitlist. Please check your connection and try again.'; })
+        .then(function(){ btn.disabled=false; btn.textContent='Join the Waitlist'; });
+    });
+  }
+  var deferred=null, ib=document.getElementById('installBtn'), io=document.getElementById('installOut');
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred=e; if(ib) ib.hidden=false; });
+  if(ib) ib.addEventListener('click', function(){
+    if(!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function(c){ if(io) io.textContent = c && c.outcome==='accepted' ? 'Installing Space Weather by LD…' : ''; deferred=null; ib.hidden=true; });
+  });
+  window.addEventListener('appinstalled', function(){ if(io) io.textContent='Installed! Look for Space Weather LD on your home screen.'; });
+  if('serviceWorker' in navigator){ window.addEventListener('load', function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); }); }
+})();
+</script>
 </body>
 </html>
