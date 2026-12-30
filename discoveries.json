@@ -593,6 +593,50 @@
       "source": "https://arxiv.org/abs/2612.44713",
       "agency": "Xinghang Yu and collaborators, Gaia/DREAMS research preprint",
       "paperNote": "Submitted December 28; public listing December 29; machine-readable candidate catalog is provided with the manuscript."
+    },
+    {
+      "id": "solar-filament-coronal-model-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Heliophysics",
+      "status": "Research manuscript; authors report acceptance in The Astrophysical Journal",
+      "title": "Solar eruption model highlights the confining magnetic field",
+      "summary": "A three-dimensional simulation of an April 29, 2023 quiet-Sun filament eruption explores how magnetic fields and solar wind shape its early ascent.",
+      "evidence": "SDO and STEREO images constrained the geometry; the speed measured in SDO 304-angstrom images was 203.2 ± 5.7 km/s. The simulated material front averaged 278 km/s. Three modeled magnetic-rope apex speeds over an early interval were 577, 512 and 918 km/s under different background assumptions.",
+      "inference": "The authors find that the surrounding magnetic environment has the stronger confining influence in this modeled event, while direct drag from the relatively slow solar wind plays a smaller role.",
+      "unknown": "The model uses a prescribed initial rope, simplifies thermodynamics and overestimates the observed material speed. Comparisons also change background properties besides wind flow. One retrospective case does not establish an operational prediction method or a current storm warning.",
+      "question": "Why is the speed of modeled magnetic field lines not necessarily the same as the observed speed of glowing plasma?",
+      "source": "https://arxiv.org/abs/2612.42060",
+      "agency": "Yihua Li et al., Nanjing University and collaborating institutions",
+      "paperNote": "Submitted December 25; listed December 29. Full manuscript reviewed; journal acceptance reported by authors."
+    },
+    {
+      "id": "gaia-quasar-reconstruction-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Technology",
+      "status": "Revised research preprint; submitted for review",
+      "title": "Gaia scans reconstruct fine structure around quasars",
+      "summary": "A researcher presents GaiaTube, a method that combines one-dimensional scans made at multiple angles to estimate two-dimensional light distributions around distant active galactic nuclei.",
+      "evidence": "The revised manuscript tests 240 quasars, including 200 with displaced radio and optical positions. It resolves extended structures in 55 of those 200 and gives image constraints for 192 objects without archival space imaging. Five modern Hubble astrometry benchmarks show a median offset of 3.6 milliarcseconds.",
+      "inference": "Separating the variable nucleus from surrounding emission may improve the measurement of quasar positions and brightness changes using existing Gaia data.",
+      "unknown": "These are reconstructed images or limits, not direct new telescope photographs. The method was tested on a selected sample, and the Hubble benchmark is small. A displaced position alone does not identify a second black hole.",
+      "question": "How can viewing the same object along many different scan directions reveal structure that is ambiguous in a single scan?",
+      "source": "https://arxiv.org/abs/2612.41471v2",
+      "agency": "Shunyuan Mao, National Radio Astronomy Observatory and CosmicAI",
+      "paperNote": "Revision dated December 29; original submitted December 24. Full revised manuscript reviewed."
+    },
+    {
+      "id": "skyfall-heatshield-development-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Technology",
+      "status": "Mission engineering development; flight pending",
+      "title": "NASA advances thermal protection for three Mars exploration helicopters",
+      "summary": "NASA Ames is developing the protective system for the planned SkyFall Mars mission, which aims to deliver three aerial science vehicles to Mars in 2030.",
+      "evidence": "A manufacturing prototype was inspected on December 18. NASA reported December 29 that Ames will integrate protection on a 2.65-meter-diameter capsule, the first integration of a planetary science aeroshell by a NASA center at this scale.",
+      "inference": "The mission illustrates how experience from Ingenuity can support future aerial scouting, mapping and investigations of potential subsurface ice.",
+      "unknown": "The capsule is under development, not qualified by an actual Mars entry. The intended 2030 mission date, successful helicopter deployment and future scientific results remain prospective.",
+      "question": "Why must the protective capsule be validated before the helicopters can perform their scientific work?",
+      "source": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+      "agency": "NASA Mars Exploration Program"
     }
   ]
 }
