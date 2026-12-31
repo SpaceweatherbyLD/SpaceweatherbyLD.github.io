@@ -1127,6 +1127,68 @@
       "question": "Why should a human astronomer check an anomaly flagged by an algorithm before calling it a discovery?",
       "source": "https://arxiv.org/abs/2612.47212",
       "agency": "Anning Gao, Zechang Sun and Yuan-Sen Ting; DESI DR1 research"
+    },
+    {
+      "id": "brown-dwarf-joule-heating-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Stellar astronomy",
+      "status": "Peer-reviewed accepted manuscript; model compared with observations",
+      "title": "Electric currents may explain warm layers high in brown-dwarf atmospheres",
+      "summary": "A new study proposes that currents linking the magnetic environment and ionized atmosphere of WISE1935 and SIMP0136 can supply heat to atmospheric layers that are warmer than expected.",
+      "evidence": "Nichols and Kubanek estimated heating fluxes of approximately 0.1–1 kilowatt per square metre. Their model places peak current at pressures consistent with retrieved temperature inversions near 1–10 millibar. Predicted SIMP0136 radio emission is also consistent with measurements.",
+      "inference": "Electric currents flowing through material with electrical resistance convert energy into heat. The model provides a testable connection between atmospheric temperatures and brown-dwarf magnetic environments.",
+      "unknown": "This is a physical interpretation of observations, not a direct measurement of electric currents on either object. Other heating mechanisms could contribute. The publisher provides the accepted manuscript abstract; final typeset article is pending.",
+      "question": "Why would agreement with both temperature and radio observations support a model more strongly than a match to temperature alone?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2485/9303123",
+      "agency": "J. D. Nichols and D. S. Kubanek; MNRAS"
+    },
+    {
+      "id": "abell-s1063-intracluster-light-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Galaxies",
+      "status": "Peer-reviewed accepted manuscript published December 30",
+      "title": "Diffuse stars in Abell S1063 trace a galaxy cluster’s gravitational environment",
+      "summary": "Researchers separated light from loose stars between galaxies from light produced by the cluster’s brightest galaxy, using differences in the stars’ motion.",
+      "evidence": "MUSE spectra indicate both populations are about 9 billion years old, but diffuse stars have lower heavy-element abundance. Their velocity dispersion is more than twice that of the central galaxy, with an average line-of-sight velocity difference of 86 ± 18 km/s and projected centroid offset of 5.2 ± 1.5 kiloparsecs.",
+      "inference": "The offsets and surface brightness are consistent with a relatively flat central gravitational potential and may help distinguish models of dark matter distribution when applied to more clusters.",
+      "unknown": "A single cluster does not determine the nature of dark matter or demonstrate a particular particle model. The mass distribution is inferred from starlight and comparison with gravitational lensing; it is not a direct dark-matter image.",
+      "question": "Why can comparing the velocities of diffuse stars and a central galaxy reveal information that ordinary photographs cannot?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2470/9303124",
+      "agency": "Callum Bellhouse et al., MNRAS",
+      "paper": "https://arxiv.org/abs/2610.28013v2",
+      "paperNote": "Accepted version revised December 18; journal advance publication December 30."
+    },
+    {
+      "id": "meerkat-mightee-polarization-dr1-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Astronomical methods",
+      "status": "Peer-reviewed accepted manuscript; survey data release",
+      "title": "MeerKAT polarization survey reveals changes in Galactic magnetic fields",
+      "summary": "The MIGHTEE survey’s first polarization release maps how radio waves are affected by magnetic fields and ionized matter along sightlines in two deep survey regions.",
+      "evidence": "Using MeerKAT measurements spanning 886–1510 MHz over 18.77 square degrees, the team found polarized signals from 1,805 of 117,669 radio components. Roughly 27% of detections showed complex Faraday rotation structure, and the maps revealed magnetic-field direction changes on scales smaller than one degree.",
+      "inference": "A changing orientation of radio polarization across wavelength can encode information about magnetic fields and charged particles in the Milky Way and beyond. Dense measurements make it possible to compare neighboring sightlines.",
+      "unknown": "Only a subset of radio sources has detectable polarization; measurement sensitivity and intervening material affect the results. Faraday measurements combine magnetic-field strength with free-electron density and path length, so they are not a unique reconstruction of 3D magnetic fields.",
+      "question": "How could comparing radio polarization at several wavelengths reveal magnetized material that is invisible in ordinary optical photographs?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2467/9295890",
+      "agency": "A. R. Taylor et al., MeerKAT MIGHTEE survey",
+      "paper": "https://arxiv.org/abs/2612.29169",
+      "paperNote": "Journal accepted manuscript and preprint abstracts verified."
+    },
+    {
+      "id": "pristine-dwarf-metallicities-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Galaxies",
+      "status": "Peer-reviewed accepted manuscript published December 29",
+      "title": "New photometry identifies metal-poor candidate stars in faint Milky Way satellites",
+      "summary": "The Pristine dwarf galaxy survey used color measurements sensitive to calcium absorption to infer the chemical composition of stars in 12 faint galaxies orbiting the Milky Way.",
+      "evidence": "Combining narrow and broad optical filters with existing membership information, the team selected 3,917 likely member stars at estimated membership probability of at least 80%. They found 170 candidates with iron-to-hydrogen abundance less than one-thousandth of the Sun’s, in 11 of the galaxies.",
+      "inference": "The distributions may help researchers understand how early stars enriched very small galaxies. Compared with previous spectroscopic samples, the photometric technique reaches substantially more faint stars.",
+      "unknown": "Candidate metal-poor stars still need spectroscopy to verify their individual abundances. Photometric estimates depend on model calibration and membership selection; the observed leveling in mean metallicity for faint systems may be influenced by sample limitations.",
+      "question": "Why is spectroscopy valuable for confirming the chemical composition inferred from a star’s color?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2490/9295892",
+      "agency": "S. Taibi et al., Pristine dwarf galaxy survey",
+      "paper": "https://arxiv.org/abs/2606.06610",
+      "paperNote": "Journal accepted manuscript abstract, December 29, checked against earlier preprint."
     }
   ]
 }
