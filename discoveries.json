@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "entries": [
     {
       "id": "hubble-ds-tuc-2026-12-24",
@@ -957,6 +957,20 @@
       "question": "If two spacecraft observe a magnetic disturbance at different locations, what can simultaneous observations reveal that one spacecraft alone cannot?",
       "source": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
       "agency": "ESA and JAXA BepiColombo mission team"
+    },
+    {
+      "id": "asteroid-2026-ye3-post-flyby-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Solar system",
+      "status": "New near-Earth object; preliminary catalog orbit",
+      "title": "Astronomers discover asteroid 2026 YE3 after a sub-lunar flyby",
+      "summary": "ESA lists December 30 as the discovery date of 2026 YE3, credited to the ATLAS observatory on Mauna Loa. The fitted orbit places its closest approach to Earth on December 29 at about 14:20 UTC, before discovery.",
+      "evidence": "ESA’s December 30 18:45 UTC solution used 11 optical position measurements over about 0.3 days. It places the flyby roughly 137,000 km from Earth’s center (0.356 average lunar distances), at about 6.7 km/s. The estimated 6–13 m diameter comes from absolute brightness and assumed reflectivity, not a direct size measurement.",
+      "inference": "The past flyby missed Earth. This is a useful example of how measurements taken after a small asteroid passes can reconstruct its earlier path. ESA lists an Apollo-type orbit and did not list the object on its impact-risk list in the checked record.",
+      "unknown": "The brief observing arc leaves greater uncertainty in distant future encounters than in this reconstructed passage. The size, composition and spin are not directly established. Additional astrometry could refine the orbit; proximity alone does not establish an impact hazard.",
+      "question": "If the Moon’s average distance is 384,399 km, what percentage of that distance is 137,000 km? Why is an asteroid discovered after a flyby different from a forecast of an impending impact?",
+      "source": "https://neo.ssa.esa.int/search-for-asteroids?des=2026YE3&sum=1",
+      "agency": "ESA Near-Earth Object Coordination Centre; ATLAS and Minor Planet Center astrometry"
     }
   ]
 }
