@@ -1249,6 +1249,64 @@
       "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2486/9285869",
       "agency": "Yu Wing Joshua Lee et al., MNRAS",
       "paperNote": "December 24 accepted-manuscript abstract verified."
+    },
+    {
+      "id": "hera-underlit-asteroid-imaging-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Solar system",
+      "status": "Mission imaging release; preliminary geological interpretation",
+      "title": "Hera uses low-angle sunlight to reveal asteroid surface relief",
+      "summary": "A newly released view of Didymos and Dimorphos complements the earlier directly illuminated images by making boulders and changes in elevation easier to distinguish.",
+      "evidence": "The Asteroid Framing Camera recorded the monochrome image on December 16 from 24.9 km away, at slightly more than 2 metres per pixel. Shadows highlight uneven terrain, including a protruding elongated feature near the center of the DART impact crater on Dimorphos.",
+      "inference": "The mission team interprets the rough terrain in the context of loosely assembled asteroid interiors. The lighting reveals topography that can be difficult to see when illumination comes from the camera direction.",
+      "unknown": "Shadows do not by themselves establish composition or internal structure. The origin of the elongated object remains unclear; finer surface mapping and subsurface measurements are planned, not completed.",
+      "question": "Why would two images of the same asteroid taken with different Sun angles be more useful than either alone?",
+      "source": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+      "agency": "ESA Hera mission team"
+    },
+    {
+      "id": "change6-magnetite-aqueous-2026-12-08",
+      "date": "2026-12-08",
+      "category": "Solar system",
+      "status": "Accepted journal research; indirect mineral evidence",
+      "title": "Chang’e-6 lunar grains preserve possible traces of ancient liquid water",
+      "summary": "A returned far-side lunar soil grain contains tiny mineral formations consistent with water-driven chemical reactions in the past. The study does not claim to find liquid water still present on the Moon.",
+      "evidence": "Electron-microscope analysis of one approximately 80 by 55 micrometre fragment identified magnetite along cracks, with vein widths below 200 nanometres and crystal sizes of about 5–15 nanometres. The researchers assessed competing explanations for the mineral growth.",
+      "inference": "The team favors reaction of iron with water, potentially when an impact briefly warmed ice below the lunar surface. The preserved minerals are an indirect record of that proposed process.",
+      "unknown": "The duration, age, location and scale of the water activity are uncertain. One fragment cannot establish vast underground liquid reservoirs or evidence of life.",
+      "question": "What additional mineral measurements or samples would test whether the proposed water-driven chemistry occurred elsewhere on the Moon?",
+      "source": "https://es.nju.edu.cn/fc/ad/c3947a851117/pagem.htm",
+      "agency": "Nanjing University and National Center for Nanoscience and Technology",
+      "paper": "https://doi.org/10.1016/j.gca.2026.12.010",
+      "paperNote": "Institutional report written by study authors December 8; Geochimica et Cosmochimica Acta article in press."
+    },
+    {
+      "id": "dragonfly-dragns-integration-2026-12-18",
+      "date": "2026-12-18",
+      "category": "Technology",
+      "status": "Mission instrument integration; science measurements pending",
+      "title": "Dragonfly installs a spectrometer to examine Titan’s surface chemistry",
+      "summary": "NASA reports a key instrument has joined the rotorcraft being built for Saturn’s moon Titan. It is designed to help researchers compare the composition of landing sites.",
+      "evidence": "The mission integrated its paired gamma-ray and neutron instrument in late November. Gamma-ray signatures and reflected neutrons will help assess elemental abundances and the layering of materials, including near-surface ice.",
+      "inference": "Combining the two measurement types can guide where to undertake more detailed chemical studies and help evaluate the conditions relevant to prebiotic chemistry.",
+      "unknown": "No Dragonfly measurements have been made on Titan. Launch is planned for July 2028 and arrival for late 2034; evidence of organic chemistry is not evidence of living organisms.",
+      "question": "Why could elemental measurements and molecular measurements together tell us more than either alone?",
+      "source": "https://science.nasa.gov/missions/dragonfly/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "agency": "NASA and Johns Hopkins Applied Physics Laboratory"
+    },
+    {
+      "id": "hera-benguella-extension-2026-12-22",
+      "date": "2026-12-22",
+      "category": "Missions",
+      "status": "Approved mission extension; future observations planned",
+      "title": "ESA extends Hera’s mission to investigate asteroid Benguella",
+      "summary": "ESA has approved an extension that uses the Hera spacecraft for another asteroid encounter before it returns to its current targets.",
+      "evidence": "The agency announced a proposed May 8, 2028 flyby of Benguella, approximately 12 km across, following an eleven-month cruise. ESA plans a return to Didymos and Dimorphos later in 2028.",
+      "inference": "The planned encounter will offer a comparison with a substantially larger asteroid; revisiting the binary may show whether its surface changes over shorter timescales.",
+      "unknown": "Benguella’s spectral classification, shape, rotation and origin are poorly constrained. The flyby and return observations have not yet occurred.",
+      "question": "How could observations of asteroids of different sizes help test theories about how their structures form?",
+      "source": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+      "agency": "ESA Hera mission team"
     }
   ]
 }
