@@ -971,6 +971,48 @@
       "question": "If the Moon’s average distance is 384,399 km, what percentage of that distance is 137,000 km? Why is an asteroid discovered after a flyby different from a forecast of an impending impact?",
       "source": "https://neo.ssa.esa.int/search-for-asteroids?des=2026YE3&sum=1",
       "agency": "ESA Near-Earth Object Coordination Centre; ATLAS and Minor Planet Center astrometry"
+    },
+    {
+      "id": "chili-earth-venus-magma-oceans-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Solar system",
+      "status": "Peer-reviewed planetary model intercomparison; published December 29",
+      "title": "Seven planet models test how Earth and Venus cooled from molten beginnings",
+      "summary": "The CHILI project compared seven coupled interior–atmosphere models of the early Earth and Venus to examine how magma oceans cool and how atmospheres evolve.",
+      "evidence": "In the nominal Earth simulations, global magma oceans solidified within about four million years of simulated cooling, consistent with geological age constraints. Certain Venus models conditionally sustained molten stages for around 50 million years, with substantial differences across the models. Hydrogen and carbon inventories, volatile partitioning and atmospheric heat loss influence the outcomes.",
+      "inference": "The models illustrate how similar rocky planets under different stellar heating and atmospheric conditions can follow very different evolutionary paths. They provide a framework for interpreting rocky exoplanets, not a direct observation of ancient molten surfaces.",
+      "unknown": "Venus lacks comparable geological samples, and the model outcomes depend on uncertain initial volatile budgets, melting curves, convection and atmospheric radiation. The four-million-year estimate is cooling time from a simulated molten state, not time since Earth formed.",
+      "question": "Why could two planets with similar mass and composition cool at different rates if one atmosphere retains much more heat?",
+      "source": "https://iopscience.iop.org/article/10.3847/PSJ/aec929",
+      "agency": "Nicholls et al., The Planetary Science Journal"
+    },
+    {
+      "id": "jwst-grb241105a-supernova-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Stellar remnants",
+      "status": "Research preprint; peer review not established",
+      "title": "Webb images reveal evidence of a luminous supernova after an unusual gamma-ray burst",
+      "summary": "A team reports a transient associated with GRB 241105A, a burst at redshift 2.681 whose brief initial flash and longer emission resemble some compact-object mergers.",
+      "evidence": "The team subtracted near-infrared Webb images taken roughly 318 days after the burst from images taken 47.4 days after it. The transient appeared in all six filters; its brightness exceeded a simple extrapolation of the early optical afterglow. Fits combining a shock-driven afterglow and a Type Ib/c supernova template imply a peak absolute visual magnitude near −21.2.",
+      "inference": "A very luminous supernova from the collapse of a massive star is a plausible explanation. The result suggests that some burst light curves associated with compact-object mergers can also be produced by stellar collapse.",
+      "unknown": "The evidence is photometric and model-dependent. It does not directly identify the progenitor from spectroscopy, nor establish that all bursts with similar light curves come from massive stars. The manuscript has not been independently verified through peer review in this archive.",
+      "question": "What additional measurement could distinguish a supernova from an unusually bright afterglow, and why would a burst’s duration alone be insufficient?",
+      "source": "https://arxiv.org/abs/2612.46647",
+      "agency": "Mao et al., research preprint"
+    },
+    {
+      "id": "erosita-wandering-black-hole-candidates-2026-12-27",
+      "date": "2026-12-27",
+      "category": "Stellar remnants",
+      "status": "Research preprint; two unconfirmed candidates",
+      "title": "A Milky Way black-hole search identifies two candidates but finds no statistical excess",
+      "summary": "A blind search looked for wandering black holes without detectable stars by matching X-ray sources with radio observations. Two objects survived the archival checks, but their identity remains unresolved.",
+      "evidence": "Of 101,801 eROSITA sources lacking reliable optical or infrared counterparts, 2,184 matched radio sources within 15 arcseconds. The southern selection retained 14 sources; control samples indicated roughly 11 background active-galaxy associations before individual vetting. Six were found among the relevant survivors, so the counts did not show an excess attributable to wandering black holes. Two compact radio/X-ray objects remained candidates.",
+      "inference": "The method provides a useful starting point for future surveys and quantifies false matches. Existing observations do not confirm a new population of wandering black holes; background active galaxies could explain the detections.",
+      "unknown": "The radio and X-ray emission does not distinguish either candidate from a distant active galaxy. One may be part of a nearby galaxy’s radio jet. Higher-resolution Chandra imaging and radio astrometry could help establish associations and measure motion.",
+      "question": "If unrelated astronomical sources can produce the same apparent signal, why compare the candidate count with a control sample before claiming a discovery?",
+      "source": "https://arxiv.org/abs/2612.43881",
+      "agency": "Deslauriers, Zajaček and Harabor, research preprint"
     }
   ]
 }
