@@ -3,6 +3,136 @@
   "note": "Twice-daily dispatches. Add a new object at the top of the dispatches array. Times are Central Time unless marked. Use only verified NOAA or USGS readings. No hashtags.",
   "dispatches": [
     {
+      "id": "2026-12-31-morning",
+      "date": "2026-12-31",
+      "slot": "Morning",
+      "title": "Solar wind surged overnight, but no geomagnetic storm yet",
+      "timeLabel": "Dec 31, 2026 \u00b7 6:31 AM CT",
+      "timeDetail": "NOAA solar wind and estimated Kp at 6:31 AM CT Dec 31; NOAA forecast issued 6:30 AM CT Dec 31; USGS earthquakes from 9 PM CT Dec 30 to about 6:40 AM CT Dec 31",
+      "video": "media/2026-12-31-morning.mp4",
+      "poster": "media/2026-12-31-morning-poster.jpg",
+      "summary": "The solar wind picked up speed overnight, peaking at 682.5 km/s at 6:26 AM CT. At 6:31 AM CT, it was 634 km/s and estimated Kp was 1.33. The highest completed three-hour Kp since 9 PM CT was 3.67, from 3 to 6 AM CT, below storm level. NOAA's forecast issued at 6:30 AM CT says G1 (minor) or greater geomagnetic storms are likely on Dec 31 and Jan 1 (UTC) because of a fast solar wind stream from a coronal hole. The strongest solar flare overnight was a C1.3, peaking at 4:48 AM CT. From 9 PM CT Dec 30 to about 6:40 AM CT Dec 31, the largest earthquake reported by USGS was a magnitude 5.1, 248 km east-southeast of Biak, Indonesia, at 5:37 AM CT. A magnitude 4.7 struck near Flor de Cacao, Mexico, at 12:44 AM CT, and a magnitude 4.6 struck near Meth\u00f3ni, Greece, at 10:49 PM CT Dec 30.",
+      "readings": [
+        {
+          "label": "Solar wind",
+          "value": "634 km/s",
+          "source": "NOAA SWPC, 6:31 AM CT Dec 31"
+        },
+        {
+          "label": "Peak solar wind overnight",
+          "value": "682.5 km/s",
+          "source": "NOAA SWPC, 6:26 AM CT Dec 31"
+        },
+        {
+          "label": "Estimated Kp",
+          "value": "1.33",
+          "source": "NOAA SWPC, 6:31 AM CT Dec 31"
+        },
+        {
+          "label": "Kp",
+          "value": "3.67",
+          "source": "NOAA SWPC, 3\u20136 AM CT Dec 31"
+        },
+        {
+          "label": "Bz",
+          "value": "\u22121.78 nT",
+          "source": "NOAA SWPC, 6:31 AM CT Dec 31"
+        },
+        {
+          "label": "Strongest flare overnight",
+          "value": "C1.3",
+          "source": "GOES, peak 4:48 AM CT Dec 31"
+        },
+        {
+          "label": "Storm forecast",
+          "value": "G1",
+          "source": "NOAA SWPC, forecast issued 6:30 AM CT Dec 31"
+        },
+        {
+          "label": "Largest earthquake",
+          "value": "M5.1",
+          "source": "USGS, 248 km ESE of Biak, Indonesia, 5:37 AM CT Dec 31"
+        },
+        {
+          "label": "Mexico earthquake",
+          "value": "M4.7",
+          "source": "USGS, 23 km ESE of Flor de Cacao, Mexico, 12:44 AM CT Dec 31"
+        },
+        {
+          "label": "Greece earthquake",
+          "value": "M4.6",
+          "source": "USGS, 15 km SSW of Meth\u00f3ni, Greece, 10:49 PM CT Dec 30"
+        }
+      ],
+      "tieIn": "Earth's magnetic field helps shield us. Travelers to the Moon and Mars need protection from solar wind and radiation.",
+      "xPost": "What sped up the solar wind overnight? 634 km/s at 6:31 AM CT. M5.1 quake off Indonesia, 5:37 AM CT. Live globe for future Mars trips. Doubling a solar particle's speed quadruples its kinetic energy. https://spaceweatherbyld.com/"
+    },
+    {
+      "id": "2026-12-30-night",
+      "date": "2026-12-30",
+      "slot": "Night",
+      "title": "Minor geomagnetic storms expected tonight and tomorrow",
+      "timeLabel": "Dec 30, 2026 \u00b7 8:35 PM CT",
+      "timeDetail": "NOAA solar wind and estimated Kp at 8:35 PM CT Dec 30; NOAA G1 watch issued 1:52 PM CT Dec 30; USGS earthquakes from 7 AM to about 8:45 PM CT Dec 30",
+      "video": "media/2026-12-30-night.mp4",
+      "poster": "media/2026-12-30-night-poster.jpg",
+      "summary": "At 1:52 PM CT, NOAA issued a watch for G1 (minor) geomagnetic storms for tonight and tomorrow. NOAA's forecast issued at 6:30 PM CT points to a fast solar wind stream from a coronal hole, followed by a possible glancing blow from a large, fast coronal mass ejection, which could bring another minor storm tomorrow night. At 8:35 PM CT, the solar wind was 503.5 km/s and estimated Kp was 3. The strongest solar flare since 7 AM CT was a C8.8, peaking at 3:03 PM CT. Watch high-latitude skies overnight and tomorrow for auroras, which NOAA says may be visible in northern Michigan and Maine. From 7 AM to about 8:45 PM CT, the largest earthquake reported by USGS was a magnitude 6.1, 145 km south of Boyolangu, Indonesia, at 8:17 PM CT. A magnitude 6.0 struck 50 km WNW of San Antonio de los Cobres, Argentina, at 7:08 AM CT.",
+      "readings": [
+        {
+          "label": "Storm watch",
+          "value": "G1",
+          "source": "NOAA SWPC, issued 1:52 PM CT Dec 30, for Dec 31 and Jan 1 UTC"
+        },
+        {
+          "label": "Solar wind",
+          "value": "503.5 km/s",
+          "source": "NOAA SWPC, 8:35 PM CT Dec 30"
+        },
+        {
+          "label": "Estimated Kp",
+          "value": "3",
+          "source": "NOAA SWPC, 8:35 PM CT Dec 30"
+        },
+        {
+          "label": "Kp",
+          "value": "2.67",
+          "source": "NOAA SWPC, 3\u20136 PM CT Dec 30"
+        },
+        {
+          "label": "Bz",
+          "value": "+0.3 nT",
+          "source": "NOAA SWPC, 8:35 PM CT Dec 30"
+        },
+        {
+          "label": "Strongest flare since morning",
+          "value": "C8.8",
+          "source": "GOES, peak 3:03 PM CT Dec 30"
+        },
+        {
+          "label": "Latest solar flare",
+          "value": "C4.1",
+          "source": "GOES, peak 7:08 PM CT Dec 30"
+        },
+        {
+          "label": "Largest earthquake",
+          "value": "M6.1",
+          "source": "USGS, 145 km S of Boyolangu, Indonesia, 8:17 PM CT Dec 30"
+        },
+        {
+          "label": "Argentina earthquake",
+          "value": "M6.0",
+          "source": "USGS, 50 km WNW of San Antonio de los Cobres, Argentina, 7:08 AM CT Dec 30"
+        },
+        {
+          "label": "Tonga earthquake",
+          "value": "M5.4",
+          "source": "USGS, 62 km NNE of Hihifo, Tonga, 2:25 PM CT Dec 30"
+        }
+      ],
+      "tieIn": "Earth's magnetic field helps shield us. Crews traveling to the Moon, Mars, and beyond will need protection from the Sun.",
+      "xPost": "Could a solar eruption bring New Year's auroras? NOAA's G1 watch covers tonight and tomorrow. M6.1 quake off Indonesia at 8:17 PM CT. Mars crews will need their own shields. https://spaceweatherbyld.com/"
+    },
+    {
       "id": "2026-12-30-morning",
       "date": "2026-12-30",
       "slot": "Morning",
