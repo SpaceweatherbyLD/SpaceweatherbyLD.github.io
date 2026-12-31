@@ -1071,6 +1071,62 @@
       "agency": "Prša et al., Gaia DR4 eclipsing-binary analysis; research preprint",
       "paper": "https://gaiaebs.villanova.edu/",
       "paperNote": "Author-provided model catalog linked from manuscript; submitted December 29."
+    },
+    {
+      "id": "tess-exocomet-systems-bell-2026-12-15",
+      "date": "2026-12-15",
+      "category": "Exoplanets",
+      "status": "Research preprint submitted to ApJ Letters; revisited in December 29 coverage",
+      "title": "TESS data reveal two additional stars with comet-like transits",
+      "summary": "Bell and colleagues report signals consistent with comets crossing the faces of WISE J045959.96-084136.7 and TYC 8830-410-1, doubling the previously reported number of such systems.",
+      "evidence": "The team analyzed archival TESS brightness records of stars with unusually dusty disks. They identified 76 comet-like crossings in the first system, dimming its light by 1–17%, and three in the second system plus 29 less clearly identified debris crossings.",
+      "inference": "Dust trails can create asymmetric dips in starlight. The different patterns could reflect differences in the evolution and disruption of small bodies around these stars.",
+      "unknown": "The study is a preprint, not yet independently peer-reviewed. A transit is an observed dimming event, not necessarily a separate individually imaged comet. The 29 other debris signals are not classified as comet transits.",
+      "question": "How might a long dust tail change the shape of a brightness dip compared with a solid planet?",
+      "source": "https://arxiv.org/abs/2612.25147",
+      "agency": "Aislyn Bell et al., TESS archival research"
+    },
+    {
+      "id": "stellar-mergers-supergiants-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Stellar evolution",
+      "status": "Research preprint; prepared for journal submission",
+      "title": "Stellar merger models may explain a missing gap in massive-star populations",
+      "summary": "Menon and colleagues find that stars formed by merging two binary companions could dominate the population of massive stars burning helium in their cores.",
+      "evidence": "They calculated detailed one-dimensional stellar models using two merger prescriptions at solar and Small Magellanic Cloud chemical abundances. Including merged stars helped reproduce the observed counts of blue and red supergiants from a spectroscopic survey.",
+      "inference": "The merged stars in the simulations often spend more time burning helium in their cores than single stars of the same mass. Some remain hot enough to overlap the region normally associated with hydrogen-burning stars, potentially explaining a missing gap on the temperature–luminosity diagram.",
+      "unknown": "The result depends on binary merger rates and stellar evolution models; it is not a direct count of stars known to have merged. The paper appeared in the December 31 listings after submission December 29; peer review is pending.",
+      "question": "How could measurements of chemical composition or rotation help distinguish a merger product from a star born alone?",
+      "source": "https://arxiv.org/abs/2612.47229",
+      "agency": "Athira Menon et al., stellar evolution modeling and SMC spectroscopy"
+    },
+    {
+      "id": "tess-tic65575657-recovery-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Exoplanets",
+      "status": "Research preprint; independent recovery of an unvalidated candidate",
+      "title": "An open-source TESS search independently recovers a possible sub-Neptune",
+      "summary": "An automated survey of 6,667 selected cool dwarf stars recovered a transit signal previously listed in October 2026, demonstrating how an independent search can help investigate possible planets.",
+      "evidence": "The pipeline processed 6,657 stars and identified six transits of TIC 65575657 across two TESS observing sectors. The estimated period is 5.18787 days and the inferred radius is around 3.67 Earth radii; the inferred false-positive probability is 2.8% ± 0.3%.",
+      "inference": "The data favor a signal on the target star rather than its neighbor, consistent with a possible sub-Neptune. Independent recovery strengthens the case for a genuine recurring signal but does not establish its source.",
+      "unknown": "Both false-positive metrics exceeded the validation criteria. Ground observations of the neighboring star and high-resolution imaging are needed. This is not a newly confirmed planet. Published in December 31 arXiv listings; submitted December 23.",
+      "question": "Why can an eclipsing binary near a target star mimic a transit, and what observation could distinguish them?",
+      "source": "https://arxiv.org/abs/2612.47433",
+      "agency": "Cemre Metin Karademir, TESS open-source transit search"
+    },
+    {
+      "id": "desi-respect-quasar-spectra-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Astronomical methods",
+      "status": "Research preprint; machine-learning method and catalog estimates",
+      "title": "A machine-learning tool searches millions of quasar spectra for anomalies",
+      "summary": "Gao, Sun and Ting developed an encoder called RESPECT to compare spectral patterns, identify rare quasars and flag possible mistakes in catalog redshifts.",
+      "evidence": "The team trained the model on 1,443,974 DESI Data Release 1 quasar spectra. In blind inspection, 71% of large redshift-offset flags for quasars at z ≥ 1.5 were confirmed; the model was less attentive to narrow spectral features than broad ones.",
+      "inference": "Learning similarities among spectra without manually labeling every spectrum may help researchers prioritize unusual objects and review catalog quality.",
+      "unknown": "A flagged spectrum still requires investigation. The performance figures are from the team’s selected datasets, not a guarantee for every survey or class of object. The preprint was submitted December 29 and listed December 31.",
+      "question": "Why should a human astronomer check an anomaly flagged by an algorithm before calling it a discovery?",
+      "source": "https://arxiv.org/abs/2612.47212",
+      "agency": "Anning Gao, Zechang Sun and Yuan-Sen Ting; DESI DR1 research"
     }
   ]
 }
