@@ -1013,6 +1013,64 @@
       "question": "If unrelated astronomical sources can produce the same apparent signal, why compare the candidate count with a control sample before claiming a discovery?",
       "source": "https://arxiv.org/abs/2612.43881",
       "agency": "Deslauriers, Zajaček and Harabor, research preprint"
+    },
+    {
+      "id": "gaia-dr4-habitable-zone-giant-candidates-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Exoplanets",
+      "status": "Research preprint; candidate catalog, not confirmed planets",
+      "title": "Gaia orbital measurements identify about 440 candidate giants in habitable zones",
+      "summary": "A study announced in the December 31 arXiv listing uses Gaia DR4 stellar wobbles to identify possible giant planets where liquid water could exist on suitable rocky surfaces under favorable atmospheric conditions.",
+      "evidence": "The December 29 manuscript selects roughly 440 possible giant companions using the optimistic habitable-zone boundary and estimated masses below 13 Jupiter masses; the count varies from 400 to 468 under the tested luminosity shifts. Of these, 190 have the most reliable DR4 solutions and 90 are within 100 parsecs. The authors also refitted long-period orbits and modeled possible satellite stability.",
+      "inference": "The catalog prioritizes systems for follow-up searches for planets, moons and co-orbital bodies. Astrometry can constrain mass from stellar motion if the companion is dark, complementing radial-velocity measurements.",
+      "unknown": "These are statistical candidates, not 440 confirmed planets or habitable worlds. Gaia probabilities, orbital uncertainties, stellar luminosity and companion light all affect the selection. The simulations establish neither the presence of moons nor their habitability.",
+      "question": "Why does a giant planet orbiting within a habitable zone not establish that there is a rocky moon with liquid water?",
+      "source": "https://arxiv.org/abs/2612.47295",
+      "agency": "Sehaj Hitesh Chawla and Dwaipayan Dubey; research preprint submitted to AJ"
+    },
+    {
+      "id": "lbt-mwc758-protoplanet-nondetections-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Exoplanets",
+      "status": "Authors report acceptance in Astronomy & Astrophysics; manuscript",
+      "title": "New analysis of MWC 758 images challenges one proposed forming planet",
+      "summary": "Researchers revisited two possible young planets in the spiral disk around MWC 758. The study submitted December 30 and announced December 31 finds the earlier evidence for the inner candidate difficult to reconcile with new imaging.",
+      "evidence": "The Large Binocular Telescope observed this system on October 20 and 25, 2023 at 0.6563, 1.65 and 3.8 micrometers. Images resolved spiral disk features but did not reproduce either earlier candidate point source. In the authors’ evolutionary models, a planet cannot account for the previously reported inner source brightness at 3.8 micrometers.",
+      "inference": "The analysis weakens the case for MWC 758 b, inside the spirals, while the nondetections remain compatible with a planetary-mass MWC 758 c outside them. Constraints on a possible accreting planet depend on mass, extinction and variability assumptions.",
+      "unknown": "Neither candidate is confirmed by these observations, and the spiral structures alone do not identify the number or mass of planets. Circumplanetary dust, changing emission, imaging noise and uncertain system age complicate comparisons.",
+      "question": "Why can a nondetection weaken one hypothesis without disproving every possible hidden-planet model?",
+      "source": "https://arxiv.org/abs/2612.47604",
+      "agency": "Vega-Pallauta et al.; Large Binocular Telescope research team"
+    },
+    {
+      "id": "sdo-active-region-magnetic-intermittency-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Heliophysics",
+      "status": "Research preprint; peer review not established",
+      "title": "Solar magnetic maps reveal why averages miss extreme local changes",
+      "summary": "A December 31 arXiv report analyzes old Solar Dynamics Observatory measurements to determine whether ordinary statistical averages fully capture the fine structure of sunspots and surrounding regions.",
+      "evidence": "The team used HMI images of 26 active regions observed from July 2010 through December 2020. Across the sample, magnetic-field increment kurtosis ranged from 7.2 to 20.6, compared with about 3 in the quiet Sun. The most extreme 1% of transformed increments accounted for a median 72% of the magnetic fourth moment and 77% of the brightness fourth moment.",
+      "inference": "Sharp changes in the solar magnetic field are disproportionately important to statistics sensitive to extremes. Magnetic kurtosis increased with mixing of magnetic polarities; the authors find evidence consistent with intermittency across their limited 1.5–6 arcsecond scale range.",
+      "unknown": "The small historical sample is not a real-time forecast. The findings depend on measurement resolution and transformation; whether these statistics add useful predictive skill for flares needs independent prospective testing.",
+      "question": "If an average hides rare but large changes, what additional statistical measure can help compare two magnetic regions?",
+      "source": "https://arxiv.org/abs/2612.47411",
+      "agency": "Korolkova, Makarenko, Volobuev and Makarenko; SDO/HMI research preprint"
+    },
+    {
+      "id": "gaia-dr4-eclipsing-binary-models-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Stellar astronomy",
+      "status": "Research preprint; submitted to ApJS",
+      "title": "Gaia research releases model solutions for more than a million eclipsing star systems",
+      "summary": "A preprint announced December 31 uses Gaia DR4 brightness and velocity records to derive consistent orbital and physical models for a large collection of eclipsing binary candidates.",
+      "evidence": "The authors draw on 3.1 million candidate light curves, focusing on more than one million detached or semi-detached systems. Among 1,730 double-lined binaries the typical inferred mass and radius uncertainties are about 3–6%; 388 systems show changes in the orientation of their elongated orbit during 5.5 years of Gaia photometry.",
+      "inference": "The catalog supports new statistical tests of how tides and binary interactions alter stellar orbits. The team finds greater eccentricity at longer periods, consistent with tidal circularization acting most strongly in close systems.",
+      "unknown": "The reported precision is model-dependent; validation against synthetic measurements is not independent confirmation of every individual mass. Catalog selection, light-curve morphology and limited velocity measurements affect which systems can be characterized.",
+      "question": "How does measuring the motion of both stars in a binary improve the mass estimate compared with observing eclipses alone?",
+      "source": "https://arxiv.org/abs/2612.47379",
+      "agency": "Prša et al., Gaia DR4 eclipsing-binary analysis; research preprint",
+      "paper": "https://gaiaebs.villanova.edu/",
+      "paperNote": "Author-provided model catalog linked from manuscript; submitted December 29."
     }
   ]
 }
