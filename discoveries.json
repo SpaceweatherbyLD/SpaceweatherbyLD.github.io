@@ -1189,6 +1189,66 @@
       "agency": "S. Taibi et al., Pristine dwarf galaxy survey",
       "paper": "https://arxiv.org/abs/2606.06610",
       "paperNote": "Journal accepted manuscript abstract, December 29, checked against earlier preprint."
+    },
+    {
+      "id": "jwst-agn-line-models-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Galaxies",
+      "status": "Peer-reviewed accepted manuscript; model predictions",
+      "title": "New spectral models test how Webb could identify small early black holes",
+      "summary": "Researchers modeled the light emitted by ionized gas near and farther from accreting black holes to explore how to distinguish early active galaxies from star-powered galaxies.",
+      "evidence": "In favorable model conditions at redshift 6, the broad hydrogen H-alpha line could be detected for a black hole of about 500,000 solar masses accreting at its Eddington limit. The modeled narrow H-alpha and ionized oxygen lines could probe masses around 316,000 solar masses. The team compared alternative ultraviolet and optical line-ratio diagnostics.",
+      "inference": "Hydrogen and helium recombination lines may be more reliable indicators of accretion power than metal lines in the modeled conditions. Gas structure and chemical composition can change the spectrum substantially.",
+      "unknown": "These are detectability estimates, not measurements of newly discovered individual black holes. Gas metallicity, ionization conditions, obscuration and instrument sensitivity affect interpretations. The paper does not establish a unique black-hole mass from a line ratio.",
+      "question": "Why might two galaxies with very different black-hole masses produce similar ratios of narrow emission lines?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2472/9303125",
+      "agency": "Adèle Plat et al., MNRAS",
+      "paperNote": "Published accepted-manuscript abstract verified December 30."
+    },
+    {
+      "id": "mess-lamost-spectroscopic-binaries-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Stellar astronomy",
+      "status": "Peer-reviewed accepted manuscript; catalog release",
+      "title": "Repeated spectra identify 1,237 double-lined binary star systems",
+      "summary": "A new catalog uses the opposing motions of two stars to estimate their relative masses without requiring a full orbital solution.",
+      "evidence": "The MESS analysis fitted paired stellar spectra and radial velocities in LAMOST DR11 medium-resolution data. After quality filtering and requiring at least ten spectra per target with variable velocities, 14,869 systems remained; 1,237 were identified as double-lined spectroscopic binaries. The catalog releases component velocities and inferred mass and flux ratios.",
+      "inference": "In a gravitationally bound pair, the velocity changes around the shared center of mass are inversely related to the stellar masses. Repeated measurements therefore constrain the mass ratio even when orbital phase is incompletely sampled.",
+      "unknown": "The catalog is a selected sample, not a census of all binaries. Faint companions or blended spectral signatures can be missed, and relative masses alone do not establish the stars’ individual masses or orbital inclinations.",
+      "question": "If one star changes its radial velocity twice as much as its companion, which star would be more massive in a two-body orbit?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2471/9295889",
+      "agency": "MESS–LAMOST research collaboration, MNRAS",
+      "paperNote": "December 29 accepted-manuscript abstract verified."
+    },
+    {
+      "id": "reionization-pressure-smoothing-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Early universe",
+      "status": "Peer-reviewed accepted manuscript; proof-of-concept measurement",
+      "title": "Ancient hydrogen absorption reveals how heating smoothed cosmic gas",
+      "summary": "A study combines simulations with measurements of the Lyman-alpha forest to estimate the scale on which gas pressure erased small density variations during cosmic reionization.",
+      "evidence": "The method links a feature in modeled gas-velocity fluctuations to small-scale hydrogen absorption statistics. Applied to measured spectra, it gives a smoothing length of 32.36 ± 8.35 comoving kiloparsecs at redshift 4.6 and 31.27 ± 18.28 at redshift 5.0; at redshift 4.2 the study reports a one-sigma lower limit of 33.78 comoving kiloparsecs.",
+      "inference": "Heating by ionizing radiation can leave a measurable imprint on gas motions and density. Such measurements can help reconstruct the thermal history of the early intergalactic medium.",
+      "unknown": "The interpretation is supported by simulations and a proof-of-concept extraction from observed spectra. The uncertainties are substantial, and the measurements do not uniquely reconstruct the timing or sources of reionization.",
+      "question": "Why does gas pressure erase small fluctuations more readily than structures extending across much greater distances?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2464/9285868",
+      "agency": "Vid Iršič et al., MNRAS",
+      "paperNote": "December 24 accepted-manuscript abstract verified."
+    },
+    {
+      "id": "askap-j1839-0756-followup-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Stellar remnants",
+      "status": "Peer-reviewed accepted manuscript; follow-up observations",
+      "title": "A six-hour radio pulse source fades, strengthening a magnetar hypothesis",
+      "summary": "New radio observations of ASKAP J1839−0756 refine its unusually long repeating period and document a large drop in brightness followed by intermittent detections.",
+      "evidence": "Multiple telescopes observed the object from October 2024 through March 2026 at 744–3124 MHz. The flux density declined from around 100 to 10 millijanskys per beam; the signals showed polarization above 90% and a period of 23,221.38 ± 0.10 seconds, or about 6.45 hours.",
+      "inference": "The fading, polarization and numerical comparisons favor an explanation involving a strongly magnetized neutron star. A white-dwarf binary in particular geometries can also reproduce the two pulse components.",
+      "unknown": "The source’s physical identity has not been confirmed. A long period and two pulses do not by themselves rule out a binary system; independent observations are needed to distinguish the proposed objects.",
+      "question": "What additional timing, optical or X-ray observations could distinguish a magnetar from a binary producing similar radio pulses?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2486/9285869",
+      "agency": "Yu Wing Joshua Lee et al., MNRAS",
+      "paperNote": "December 24 accepted-manuscript abstract verified."
     }
   ]
 }
