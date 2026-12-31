@@ -1307,6 +1307,62 @@
       "question": "How could observations of asteroids of different sizes help test theories about how their structures form?",
       "source": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
       "agency": "ESA Hera mission team"
+    },
+    {
+      "id": "jwst-gatos-ngc3227-excitation-2026-12-26",
+      "date": "2026-12-26",
+      "category": "Galaxies",
+      "status": "Accepted peer-reviewed manuscript · spectroscopy and models",
+      "title": "Webb spectra give new clues to molecular heating near a galactic nucleus",
+      "summary": "Researchers used JWST to examine warm molecular hydrogen in the active galaxy NGC 3227, testing whether radiation or shocks heat gas near its central black hole.",
+      "evidence": "NIRSpec and MIRI observations detected a wide range of H₂ spectral transitions. Two gas concentrations tens of parsecs from the nucleus show enhanced rotational-line emission; a highly ionized magnesium line also supports exposure to X-rays. New O-branch line ratios constrain gas temperatures with lower sensitivity to dust extinction.",
+      "inference": "Comparison with excitation and photoionization models supports X-ray heating in the clumps, possibly alongside shocks. The investigated single shock models did not reproduce the full line set.",
+      "unknown": "The relative contributions of X-rays and shocks and the precise three-dimensional location of the clumps are uncertain. These are observed emission lines interpreted with models, not a direct map of the heating mechanism.",
+      "question": "Why would observing several different molecular transitions help discriminate between heating mechanisms?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2496/9286570",
+      "agency": "Galaxy Activity, Torus and Outflow Survey (GATOS) researchers · MNRAS"
+    },
+    {
+      "id": "chara-tess-stellar-limb-2026-12-23",
+      "date": "2026-12-23",
+      "category": "Stellar astronomy",
+      "status": "Accepted peer-reviewed manuscript · interferometric measurements",
+      "title": "Interferometry tests how rapidly starlight fades toward stellar edges",
+      "summary": "A study combining CHARA interferometry and TESS stellar oscillation data tests stellar-atmosphere models used to infer diameters and interpret exoplanet transits.",
+      "evidence": "PAVO observations independently constrained the apparent sizes and edge-to-center brightness profiles of 18 stars. Using the evaluated atmosphere model rather than the measured profiles would yield angular diameters larger by an average 1.10 ± 0.15%. Eight stars with measured oscillation spacings had radii from the two techniques consistent within about 3%.",
+      "inference": "The researchers propose an empirical adjustment to the modeled brightness profiles. The corrected radius of benchmark star HD 219134 agrees with previously published oscillation-based estimates.",
+      "unknown": "The offset need not apply uniformly to other stars, colors or instruments; the sample is limited and includes stars with different temperatures and evolutionary stages.",
+      "question": "How could an error in a star’s radius propagate into an estimate of the radius of a transiting planet?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2487/9280491",
+      "agency": "CHARA Array and TESS stellar-oscillation researchers · MNRAS"
+    },
+    {
+      "id": "pulsar-magnetospheric-polarisation-2026-12-22",
+      "date": "2026-12-22",
+      "category": "Stellar remnants",
+      "status": "Accepted peer-reviewed manuscript · theoretical model",
+      "title": "Magnetosphere propagation may blur the polarization signal of accreting pulsars",
+      "summary": "A new theoretical study explores why X-ray radiation from accreting neutron stars can be less linearly polarized than expected from simple magnetic-field geometry.",
+      "evidence": "The team used relativistic ray tracing and tracked the polarization of light through magnetized material. In the calculations, passage through regions where a ray nearly follows the magnetic field, or through plasma falling toward the star, introduces different polarization shifts along different paths.",
+      "inference": "Combining light from many paths lowers the predicted net polarization and can alter the way its direction changes as the star spins. The propagation model could account for some puzzling X-ray polarimeter observations.",
+      "unknown": "The model does not uniquely establish the cause of low polarization in individual sources. Further comparisons with source-specific measurements and models of emission and accretion geometry are needed.",
+      "question": "If two beams are individually polarized at different angles, why might their combined light show less net polarization?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2465/9274137",
+      "agency": "Neutron-star polarimetry researchers · MNRAS"
+    },
+    {
+      "id": "tess-mini-neptune-radius-temperature-2026-12-21",
+      "date": "2026-12-21",
+      "category": "Exoplanets",
+      "status": "Accepted peer-reviewed manuscript · survey analysis",
+      "title": "TESS suggests mini-Neptune radii track host-star properties at the temperature extremes",
+      "summary": "An analysis of TESS planet candidates investigated how the sizes of worlds between 1.8 and 4 Earth radii vary with the temperature of the stars they orbit.",
+      "evidence": "The authors tested simulated planet recovery across 664 TESS stars spanning 3,000–7,000 K to correct for detection biases. Median planet radius showed a clearer dependence in the 3,000–4,000 K M-dwarf range, a tentative increase in the 6,500–7,000 K F-star range, and no clear slope between 4,000 and 6,500 K.",
+      "inference": "The results are consistent with a relationship between stellar mass and planet size at the extremes of the main sequence; stellar radiation stripping atmospheres is one possible explanation for the flatter middle range.",
+      "unknown": "The high-temperature trend is tentative and the sample consists of TESS objects of interest. Selection effects, stellar characterization and the physical role of atmospheric loss require further checks.",
+      "question": "Why must researchers simulate the detection of planets that might have been missed before comparing sizes across different stars?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2457/9267087",
+      "agency": "Yaptangco, Mulders and Parashivamurthy · MNRAS"
     }
   ]
 }
