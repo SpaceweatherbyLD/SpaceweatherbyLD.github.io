@@ -1630,6 +1630,48 @@
       "question": "What pattern in a binary star’s brightness and measured orbital phase might distinguish this model from an unrelated burst?",
       "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2481/9285873",
       "agency": "Rajika L. Kuruwita, MNRAS accepted manuscript"
+    },
+    {
+      "id": "fermi-blazar-accretion-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Galaxies",
+      "status": "Peer-reviewed accepted manuscript; statistical analysis",
+      "title": "Accretion rate, not increasing black-hole mass, explains the gamma-ray dominance of sampled blazars",
+      "summary": "A study of Fermi blazars examined whether stronger inverse-Compton emission relative to synchrotron emission is independently associated with a larger central black hole.",
+      "evidence": "The analysis used 621 Fermi-LAT blazars with estimated black-hole masses and 2,000 simulations of measurement errors and selection. At fixed Eddington ratio, the inferred mass slope was -0.36 for 0.3-dex systematic uncertainty and -0.03 for 0.2 dex; neither supported a positive mass slope.",
+      "inference": "The results favor relative accretion rate as the main predictor in this sample. Accounting for correlated measurement errors changes the apparent relationship.",
+      "unknown": "Evidence for a weak negative mass trend depends on error assumptions. Selection omitted high-synchrotron-peaked objects, so some jet mechanisms cannot be assessed; the seed-factor test is not independent of the emission ratio. Based on accepted manuscript abstract.",
+      "question": "How can two quantities that share the same mass estimate acquire an apparent correlation through measurement error?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2488/9285871",
+      "agency": "Joseph Omojola, Monthly Notices of the Royal Astronomical Society"
+    },
+    {
+      "id": "hector-elliptical-galaxy-gradients-2026-12-23",
+      "date": "2026-12-23",
+      "category": "Galaxies",
+      "status": "Peer-reviewed accepted manuscript; observational survey",
+      "title": "Stellar age and chemistry vary with elliptical galaxies’ mass and environment",
+      "summary": "Early Hector survey observations combined with SAMI spectroscopy explore how stellar ages and metal abundance differ between the inner and outer regions of elliptical galaxies.",
+      "evidence": "Researchers classified the surroundings of 348 elliptical galaxies. Spectral fitting compared stars within one effective radius with those from one to two effective radii. More massive galaxies tended toward more negative metallicity gradients; the lowest mass range, around 3 billion to 10 billion solar masses, showed a tendency toward positive gradients.",
+      "inference": "The authors suggest that environment and galaxy mass may affect how galaxies acquire gas and form stars. Low-mass systems with young, metal-poor centers could have gained fresh gas or merged with gas-rich neighbors.",
+      "unknown": "There was only one massive elliptical at a cluster center in this analysis, so environmental differences among the most massive systems cannot yet be established statistically. The observations do not uniquely identify the history of any individual galaxy. Based on accepted manuscript abstract.",
+      "question": "Why does a trend across many galaxies provide stronger evidence than comparing a single cluster-center galaxy with a field sample?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2483/9280488",
+      "agency": "Joon Hyeop Lee et al., Hector and SAMI surveys; MNRAS"
+    },
+    {
+      "id": "ceridwen-gpu-stellar-models-2026-12-23",
+      "date": "2026-12-23",
+      "category": "Astronomical methods",
+      "status": "Peer-reviewed accepted manuscript; computational method",
+      "title": "GPU-based galaxy modeling dramatically accelerates stellar-population inference",
+      "summary": "Ceridwen is a new computational framework for estimating galaxy properties from observations while tracking uncertainty, intended to handle the growing quantity of data from large astronomy surveys.",
+      "evidence": "The authors tested their model on simulated observations and actual JWST measurements. Their example fits recovered comparable parameter distributions to Prospector and achieved a median sampling-time speedup of about 820 times on one GPU compared with equivalent CPU runs. They also demonstrated star-formation histories with over 100 age intervals.",
+      "inference": "Parallel numerical computations can make more flexible models of stellar evolution, dust and gas practical across large galaxy samples, while preserving uncertainty estimates.",
+      "unknown": "The benchmark is for the authors’ particular equivalent runs, not a universal speedup. Model assumptions, data quality and instrument calibration still affect inferred galaxy histories. This is a method advance, not a new celestial-object discovery. Based on accepted manuscript abstract.",
+      "question": "Why should astronomers test whether a faster fitting method recovers the same uncertainty ranges as an established method?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2492/9280486",
+      "agency": "Amanda Stoffers, Sandro Tacchella and Benjamin D Johnson; MNRAS"
     }
   ]
 }
