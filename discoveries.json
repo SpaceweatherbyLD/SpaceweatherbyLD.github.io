@@ -1532,6 +1532,62 @@
       "question": "Why does measuring the direction of light polarization at several wavelengths help researchers distinguish dust from fast charged particles?",
       "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2454/9267088",
       "agency": "Alejandro García-Pérez et al., Monthly Notices of the Royal Astronomical Society"
+    },
+    {
+      "id": "quasar-redshift-diffusion-2026-12-26",
+      "date": "2026-12-26",
+      "category": "Technology",
+      "status": "Journal-accepted research; machine-learning benchmark",
+      "title": "AI-assisted quasar distance estimates improve in a large survey test",
+      "summary": "Researchers tested whether a model trained on both images and spectra could improve redshift estimates for quasars using images alone.",
+      "evidence": "The benchmark used 361,232 Sloan Digital Sky Survey quasars. The fraction with absolute redshift error below 0.1 rose from 80.73% for images alone to 82.85% with generated spectral features, and to 84.51% with additional photometric measurements.",
+      "inference": "Learning patterns from existing spectroscopy can help estimate redshift in imaging surveys. These model-generated features are not new spectral observations.",
+      "unknown": "The benchmark does not establish identical performance on fainter quasars or different surveys. Independent spectra remain necessary for checking individual estimates and model reliability.",
+      "question": "What new observations would you collect to test whether the trained model works equally well on a different telescope’s images?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2354/9286575",
+      "agency": "Shuya Dong, Feng Zhang and colleagues, MNRAS"
+    },
+    {
+      "id": "cosmos-star-formation-control-2026-12-22",
+      "date": "2026-12-22",
+      "category": "Galaxies",
+      "status": "Journal-accepted comparative study",
+      "title": "A galaxy survey finds a regional star-formation difference without establishing its cause",
+      "summary": "A Subaru imaging study compared a COSMOS field with concentrated projected matter against two separate reference fields to investigate differences in galaxy star formation.",
+      "evidence": "The parent sample contains 176,717 galaxies. Researchers matched galaxy mass, estimated redshift and local projected density. The fraction with unusually low star formation was about 6.7% lower relative to the average of the two reference fields.",
+      "inference": "The statistical comparison suggests a modest regional difference even after controlling for the selected galaxy properties.",
+      "unknown": "Only one target field was used, comparable matter maps for reference fields were unavailable, and selection excluded many low-activity galaxies. These results do not establish that dark matter caused the difference.",
+      "question": "Why would adding independent matter maps and more comparison fields strengthen a possible causal explanation?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2449/9271298",
+      "agency": "A. Ediz and H. A. Dal, MNRAS"
+    },
+    {
+      "id": "stellar-cloud-nitric-oxide-2026-12-21",
+      "date": "2026-12-21",
+      "category": "Star formation",
+      "status": "Journal-accepted observational study",
+      "title": "Nitric oxide maps reveal quieter gas in stellar nurseries",
+      "summary": "Millimeter-wave spectroscopy mapped nitric oxide in nine regions where massive stars form, then compared its emission with molecules used to trace dense and shocked gas.",
+      "evidence": "Eight regions showed nitric oxide emission with different spatial patterns from the comparison lines. At 15 sampled locations with all three lines detected, median line widths were 3.57 km/s for NO, 7.71 for silicon monoxide and 7.00 for H13CN.",
+      "inference": "The narrower lines and differing maps suggest that relatively undisturbed gas contributes substantially to the observed nitric oxide emission, rather than strong shocks alone.",
+      "unknown": "Local shocks may still contribute. The conclusions refer to the sampled regions and scales; the telescope cannot resolve every individual chemical process.",
+      "question": "How could a narrower spectral line tell you something about how rapidly gas is moving?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2460/9267075",
+      "agency": "IRAM 30-meter telescope research team, MNRAS"
+    },
+    {
+      "id": "giant-ring-structure-candidate-2026-12-21",
+      "date": "2026-12-21",
+      "category": "Early universe",
+      "status": "Journal-accepted statistical evidence; proposed large-scale structure",
+      "title": "A proposed Giant Ring adds to evidence for unusual cosmic structures",
+      "summary": "A study reports evidence for overlapping ring-like patterns near previously studied large-scale features at redshift approximately 0.8.",
+      "evidence": "A proposed ring showed significance exceeding three standard deviations before visual refinement. A subsequent ellipse-fitting analysis identified two partially overlapping features above four standard deviations; an independent two-dimensional power-spectrum analysis within the study found clustering near a scale of 320 megaparsecs at 3.5 sigma.",
+      "inference": "The statistical patterns motivate further investigation into large-scale matter distributions and whether the features are physically connected.",
+      "unknown": "Statistical significance under the methods used is not proof that these are single coherent three-dimensional structures or that standard cosmology is wrong. Independent surveys, simulations and tests of selection effects are important.",
+      "question": "How might survey geometry and chance alignments produce ring-like patterns, and how would you test that possibility?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2450/9267086?searchresult=1",
+      "agency": "Alexia M. Lopez and Roger G. Clowes, MNRAS"
     }
   ]
 }
