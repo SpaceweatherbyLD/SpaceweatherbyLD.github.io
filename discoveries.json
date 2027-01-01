@@ -1476,6 +1476,62 @@
       "question": "How can a non-detection be useful, and why is insufficient evidence different from evidence that a phenomenon does not exist?",
       "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2478/9280481",
       "agency": "Melissa Ewing et al., Monthly Notices of the Royal Astronomical Society"
+    },
+    {
+      "id": "xte-j1550-disc-corona-2026-12-26",
+      "date": "2026-12-26",
+      "category": "Stellar remnants",
+      "status": "Journal-accepted model analysis of archival measurements",
+      "title": "Revised black-hole accretion model changes inferred size of the hot corona",
+      "summary": "A revised spectral model for the black-hole binary XTE J1550–564 allows its cool, optically thick accretion disc to end before the innermost hot region.",
+      "evidence": "Researchers fitted archival Rossi X-ray Timing Explorer spectra from the bright hard and hard-intermediate states. The revised fits improved modestly and no longer suggested that the corona stopped growing near 30 gravitational radii.",
+      "inference": "The larger inferred corona sizes are consistent with a previously proposed inverse relationship between coronal extent and the frequency of slow X-ray brightness oscillations.",
+      "unknown": "Available spectra cover a limited energy range. Coronal sizes in the bright hard state remain weakly constrained; this is a model-dependent interpretation, not a direct image of the corona.",
+      "question": "Why might a model that omits an inner hot flow underestimate the size of that region?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2352/9286574",
+      "agency": "Aya Kubota and Chris Done, Monthly Notices of the Royal Astronomical Society"
+    },
+    {
+      "id": "outer-galaxy-star-forming-sites-2026-12-23",
+      "date": "2026-12-23",
+      "category": "Star formation",
+      "status": "Journal-accepted observational analysis; candidate classifications",
+      "title": "The gas surrounding young stars offers clues to how massive they may become",
+      "summary": "Astronomers used the wider cloud environments in the outer Milky Way to distinguish candidate sites of intermediate-mass star formation from potential sites of massive-star birth.",
+      "evidence": "Maps derived from Herschel and Planck observations characterized gas column density on scales around 10 parsecs. Statistical measures of these maps correlated with cloud mass, dense gas content and star formation rate.",
+      "inference": "Some candidate regions resemble those forming high-mass stars, but others have environments more like low-mass star-forming clouds. Large-scale conditions may help clarify otherwise ambiguous infrared and radio classifications.",
+      "unknown": "Environmental resemblance does not establish the final masses of individual protostars. High-resolution radio or submillimeter observations and spectroscopy can provide more direct tests.",
+      "question": "If two regions look similar in infrared light, how could examining the surrounding gas help distinguish them?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2476/9280484",
+      "agency": "Nicholas Larose et al., Monthly Notices of the Royal Astronomical Society"
+    },
+    {
+      "id": "dwarf-galaxy-interactions-2026-12-22",
+      "date": "2026-12-22",
+      "category": "Galaxies",
+      "status": "Journal-accepted observational study",
+      "title": "Galaxy encounters appear less important to the growth of the smallest dwarf galaxies",
+      "summary": "A study used Hubble images to compare encounters and star formation in roughly 10,000 dwarf galaxies in the field and in groups.",
+      "evidence": "Investigators identified 606 interacting systems at redshifts 0.2–0.4. They estimate encounters account for about 35% of star formation at stellar masses near 3.2 billion Suns, but only a few percent near 100 million solar masses.",
+      "inference": "While individual encounters can stimulate star formation, such encounters become much rarer in lower-mass dwarfs, so their overall contribution to stellar growth falls.",
+      "unknown": "The study concentrates on relatively low-density environments and a limited mass and redshift range. Other environmental mechanisms may still matter; the results should not be generalized to all dwarfs or epochs.",
+      "question": "How can interactions trigger stronger bursts in individual dwarfs yet account for less total star formation in low-mass dwarf populations?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2474/9274135",
+      "agency": "S. Kaviraj et al., Monthly Notices of the Royal Astronomical Society"
+    },
+    {
+      "id": "crab-dust-millimeter-polarization-2026-12-21",
+      "date": "2026-12-21",
+      "category": "Stellar remnants",
+      "status": "Journal-accepted multiwavelength study",
+      "title": "Polarized light reveals how dust and energetic particles shape the Crab Nebula",
+      "summary": "Researchers compared polarization maps from near-infrared to millimeter wavelengths to separate dust-related emission from the energetic glow of the Crab Nebula’s pulsar wind.",
+      "evidence": "Data included SOFIA at 89 and 154 micrometers, the IRAM 30-meter telescope at 2 millimeters, near-infrared observations and Webb and Chandra maps. The dust analysis inferred a total of about 0.013 solar masses and temperatures of roughly 37–120 kelvin.",
+      "inference": "The millimeter pattern and its polarization are consistent with more than one synchrotron-emission component. The dust distribution also agrees with the idea that the pulsar wind presses on nearby material.",
+      "unknown": "The estimates depend on assumptions used to separate emission sources and model dust. Consistency with two components is not proof of a unique explanation.",
+      "question": "Why does measuring the direction of light polarization at several wavelengths help researchers distinguish dust from fast charged particles?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2454/9267088",
+      "agency": "Alejandro García-Pérez et al., Monthly Notices of the Royal Astronomical Society"
     }
   ]
 }
