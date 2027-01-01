@@ -1420,6 +1420,62 @@
       "question": "Why might wide sky coverage and finer angular resolution be useful at different stages of studying a short-lived radio signal?",
       "source": "https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/",
       "agency": "SETI Institute, Cornell University and Brigham Young University"
+    },
+    {
+      "id": "v375-cep-2026-12-28",
+      "date": "2026-12-28",
+      "category": "Stellar evolution",
+      "status": "Research manuscript; authors report acceptance by The Astronomical Journal",
+      "title": "Eclipsing stars in an open cluster provide a benchmark for stellar evolution",
+      "summary": "A team combined observations of a double star, V375 Cep, with Gaia measurements of the surrounding NGC 7142 cluster to refine the system’s physical properties.",
+      "evidence": "Separate analysis of the two stars’ spectra yielded masses near 1.294 and 0.873 solar masses and radii near 1.628 and 0.895 solar radii. The binary and cluster independently favor an age near 3.3 billion years.",
+      "inference": "The consistency of ages, chemical composition and measurements of motion strengthens the case that the binary belongs to the cluster, allowing tests of models of how stars evolve together.",
+      "unknown": "The predicted start of mass transfer roughly 1.2 billion years from now is a model result rather than an observation. Individual age and abundance estimates have uncertainties; the final journal version was not independently retrieved.",
+      "question": "Why do eclipses and independent cluster-age estimates help astronomers test models of stellar structure?",
+      "source": "https://arxiv.org/abs/2612.45433",
+      "agency": "Gökhan Yücel et al.; accepted manuscript posted Dec 28"
+    },
+    {
+      "id": "alfalfa-gas-rich-2026-12-26",
+      "date": "2026-12-26",
+      "category": "Galaxies",
+      "status": "Journal-accepted research manuscript",
+      "title": "Hydrogen-rich galaxies show a striking difference between number and stellar mass",
+      "summary": "Researchers matched a radio survey of neutral hydrogen with optical and multiwavelength galaxy catalogs to estimate the distribution of stellar masses in gas-rich galaxies nearby.",
+      "evidence": "After correcting selection effects, red galaxies made up about 18% of the gas-rich population but accounted for approximately 54% of its stellar mass. The authors estimate the gas-rich population represents about 39% of local galaxy counts and 33% of stellar mass density.",
+      "inference": "Counting galaxies and measuring the stellar mass they contain tell different stories; less numerous red objects can contribute a disproportionate share of stellar mass.",
+      "unknown": "Estimates depend on catalog coverage, stellar-mass calibration and corrections for which galaxies the survey can detect. This study concerns the local universe rather than the whole history of galaxies.",
+      "question": "How can only 18% of galaxies in a sample contain 54% of the stellar mass?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2493/9286572",
+      "agency": "Tanya Tripty et al., Monthly Notices of the Royal Astronomical Society"
+    },
+    {
+      "id": "schwarmax-2026-12-26",
+      "date": "2026-12-26",
+      "category": "Astronomical methods",
+      "status": "Journal-accepted methods paper; simulated-data validation",
+      "title": "A GPU modelling tool accelerates studies of galaxy motion and mass",
+      "summary": "SchwarMAX constructs models of stellar orbits to compare possible distributions of visible matter and dark matter with measurements of a galaxy.",
+      "evidence": "The authors report constructing a model in approximately one to two seconds on an A100 GPU. Using synthetic spectroscopic data from a barred galaxy simulation, they explored 12 model parameters and recovered its density profiles and the rotation rate of the bar with good accuracy.",
+      "inference": "Faster model construction can make it practical to explore more possible explanations and quantify uncertainties rather than settling on one fit.",
+      "unknown": "The benchmark used simulated observations and specific hardware. Performance and recovery of galaxy properties must still be assessed on real, noisy observations; the tool does not directly detect dark matter.",
+      "question": "Why should astronomers test a method on simulated data with a known answer before using it on real galaxies?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2442/9286571",
+      "agency": "Han-Yuan Zhāng et al., Monthly Notices of the Royal Astronomical Society"
+    },
+    {
+      "id": "cygnus-x1-polarimetry-2026-12-23",
+      "date": "2026-12-23",
+      "category": "Stellar remnants",
+      "status": "Journal-accepted analysis; no significant detection",
+      "title": "Black-hole X-ray polarization measurements leave competing explanations open",
+      "summary": "Scientists used observations of Cygnus X-1 from the Imaging X-ray Polarimetry Explorer to test whether the direction or degree of polarized light changes on timescales shorter than a second.",
+      "evidence": "Some observations showed features resembling weak quasi-periodic oscillations. The team applied Fourier analysis to polarization data, including the Stokes Q and U parameters. Neither of two constant-polarization hypotheses could be rejected with the available signal quality.",
+      "inference": "The result does not confirm that oscillations come from a twisting or precessing hot region close to the black hole. It establishes a method that future more sensitive observations could use to distinguish physical models.",
+      "unknown": "The measurements lacked enough signal to discriminate between the hypotheses; the researchers identify higher-throughput polarimetry as a path toward stronger tests.",
+      "question": "How can a non-detection be useful, and why is insufficient evidence different from evidence that a phenomenon does not exist?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2478/9280481",
+      "agency": "Melissa Ewing et al., Monthly Notices of the Royal Astronomical Society"
     }
   ]
 }
