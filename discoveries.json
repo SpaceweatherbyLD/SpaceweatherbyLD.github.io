@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "entries": [
     {
       "id": "hubble-ds-tuc-2026-12-24",
@@ -1363,6 +1363,63 @@
       "question": "Why must researchers simulate the detection of planets that might have been missed before comparing sizes across different stars?",
       "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2457/9267087",
       "agency": "Yaptangco, Mulders and Parashivamurthy · MNRAS"
+    },
+    {
+      "id": "ras-taina-gse-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Galaxies",
+      "status": "Peer-reviewed study; Royal Astronomical Society research highlight",
+      "title": "Globular clusters preserve evidence of an ancient Milky Way starburst",
+      "summary": "Researchers associate a population of ancient star clusters with a brief period of intense star formation following the encounter between the young Milky Way and Gaia-Sausage-Enceladus.",
+      "evidence": "The team compared stellar ages, chemical abundances and Gaia orbital measurements. A set of central clusters formed about 11 billion years ago, within a span of a few hundred million years. Omega Centauri shares age and chemical characteristics with remnants linked to the merger.",
+      "inference": "The researchers propose that the collision compressed gas and produced the cluster population they call Tainá. Omega Centauri could be the surviving nucleus of the merging galaxy; later interactions with the Galactic bar could explain its retrograde orbit.",
+      "unknown": "The ancient encounter was reconstructed indirectly. The proposed link to Omega Centauri and the detailed orbital evolution need further observations and modeling.",
+      "question": "How could cluster ages and chemical fingerprints distinguish stars formed during a merger from stars brought in by it?",
+      "source": "https://ras.ac.uk/news-and-press/research-highlights/clearest-evidence-yet-milky-ways-last-galactic-firework",
+      "agency": "Royal Astronomical Society; Laporte and Orkney, MNRAS",
+      "paper": "https://doi.org/10.1093/mnras/stag2079"
+    },
+    {
+      "id": "albireo-ad-rv-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Stars",
+      "status": "Research preprint; peer review not independently confirmed",
+      "title": "Independent measurements challenge a proposed companion in Albireo",
+      "summary": "A new analysis of the bright multiple-star system Albireo does not reproduce a previously reported 371-day radial-velocity signal attributed to an additional companion.",
+      "evidence": "The authors analyzed independent spectra spanning 2003–2026, removed the contribution of the known Aa–Ac orbit and found no significant periodicity near 371 days. The residual velocity scatter is 33.7 m/s. With historical measurements going back to 1898, the fitted Aa–Ac orbit has a period of roughly 121 years.",
+      "inference": "The missing periodic signal weakens the case for the proposed additional companion Ad. Under assumed mass and orbital inclination, the revised velocity orbit gives Ac a conditional mass near 3.55 solar masses.",
+      "unknown": "The result does not exclude every possible additional companion. The mass estimate depends on fixed assumptions; a joint reanalysis of astrometry and radial velocities remains necessary.",
+      "question": "Why is it important to reproduce a periodic velocity signal with a different instrument before claiming a companion?",
+      "source": "https://arxiv.org/abs/2612.45960",
+      "agency": "Lee et al., research preprint"
+    },
+    {
+      "id": "galaxy-halo-color-2026-12-29",
+      "date": "2026-12-29",
+      "category": "Galaxies",
+      "status": "Research preprint; peer review not independently confirmed",
+      "title": "Galaxy halo colors suggest different growth histories in different environments",
+      "summary": "A large study of galaxies with little ongoing star formation compares the colors of their extended stellar halos in clusters and in the field.",
+      "evidence": "The preprint uses a sample of 90,572 quiescent galaxies at redshifts 0.1–1 from CLAUDS and HSC-SSP, measuring rest-frame U−g colors out to ten effective radii. The outer regions show different color evolution according to galaxy mass and environment; lower-mass cluster galaxies develop more positive halo color gradients.",
+      "inference": "The authors interpret the patterns in massive galaxies as consistent with accretion of younger or metal-poor stars through minor mergers, and the lower-mass cluster trend as compatible with environmental stripping or suppression of star formation from the outside inward.",
+      "unknown": "Broadband colors cannot uniquely separate stellar age, chemical abundance and other effects. The suggested processes are interpretations, not individually observed merger or stripping events.",
+      "question": "What additional spectral measurements could help distinguish a younger stellar halo from one containing older but metal-poor stars?",
+      "source": "https://arxiv.org/abs/2612.47127",
+      "agency": "Williams et al., research preprint"
+    },
+    {
+      "id": "seti-alpaca-2026-12-22",
+      "date": "2026-12-22",
+      "category": "Technology",
+      "status": "Observatory instrument commissioning milestone",
+      "title": "A sensitive wide-field radio camera begins observing at Hat Creek",
+      "summary": "The SETI Institute reports that the ALPACA instrument, originally developed for Arecibo, is now operating as a wide-field monitor at Hat Creek Radio Observatory in California.",
+      "evidence": "The instrument operates from 1.30 to 1.72 GHz and cools its receiver components to about 20 K. During commissioning, it mapped neutral-hydrogen radio emission across part of the Milky Way. It uses 138 antenna elements to form radio images.",
+      "inference": "The broad field of view could improve the chances of catching unpredictable short radio transients, including fast radio bursts. Coordinated follow-up with the Allen Telescope Array could subsequently help determine a source’s location.",
+      "unknown": "The joint follow-up capability is still being developed. Initial images establish instrument performance but do not constitute a detection of extraterrestrial technology or a new fast radio burst.",
+      "question": "Why might wide sky coverage and finer angular resolution be useful at different stages of studying a short-lived radio signal?",
+      "source": "https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/",
+      "agency": "SETI Institute, Cornell University and Brigham Young University"
     }
   ]
 }
