@@ -1588,6 +1588,48 @@
       "question": "How might survey geometry and chance alignments produce ring-like patterns, and how would you test that possibility?",
       "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2450/9267086?searchresult=1",
       "agency": "Alexia M. Lopez and Roger G. Clowes, MNRAS"
+    },
+    {
+      "id": "cerium-kilonova-atomic-data-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Stellar remnants",
+      "status": "Accepted journal manuscript; atomic and emission modeling",
+      "title": "New atomic calculations challenge a possible cerium signature in a kilonova",
+      "summary": "Researchers calculated how different ionization states of cerium could radiate in the debris of a neutron-star merger. The results make an individual infrared line identification more demanding than previously assumed.",
+      "evidence": "The calculations combine electron excitation, recombination and a modeled ionization balance. In the modeled conditions, matching infrared features of AT2023vfi generally required at least about 0.001 solar masses of cerium; the proposed 4.5 micrometer Ce IV feature additionally required high ionization and low recombination.",
+      "inference": "Several cerium ion stages could have comparable populations, depending on the ejecta. The study suggests that identifying single lanthanide species from late-time lines may be difficult even if lanthanides influence earlier spectra and cooling.",
+      "unknown": "The result is a model comparison, not a new measurement of cerium mass. The actual composition, ionization and alternative emitters remain uncertain; the accepted manuscript may change during production.",
+      "question": "How could independent infrared spectral lines and more precise atomic rates help separate a true cerium signature from overlapping emission?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2500/9321607",
+      "agency": "Mulholland et al., MNRAS accepted manuscript"
+    },
+    {
+      "id": "cosmic-noon-merger-sfr-2026-12-23",
+      "date": "2026-12-23",
+      "category": "Galaxies",
+      "status": "Accepted journal manuscript; observational comparison",
+      "title": "Close galaxy companions are linked to more star formation but not measurably more turbulence",
+      "summary": "A team examined galaxies at cosmic noon, the era when star formation across the universe was particularly intense, to test whether mergers are associated with changes in star birth and gas motion.",
+      "evidence": "The team compared 133 galaxies at redshift about 1–2 using KMOS3D hydrogen-alpha spectra, with control galaxies matched in mass and lookback time. Systems with companions nearer than 25 kiloparsecs showed star-formation rates higher by 0.18 dex, roughly 51 percent, but no statistically significant increase in gas velocity dispersion.",
+      "inference": "Interactions may encourage star formation without producing a clearly resolvable rise in turbulence in these observations.",
+      "unknown": "A close companion need not prove a merger. Already turbulent gas and limited spectral resolution could obscure an increase; the study cannot establish that the relationship is causal or universal.",
+      "question": "Why might an identical added gas velocity be easier to detect in a calm galaxy than in one whose gas is already turbulent?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2469/9280487",
+      "agency": "Kanowski et al., MNRAS accepted manuscript"
+    },
+    {
+      "id": "protostar-binary-accretion-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Stars",
+      "status": "Accepted journal manuscript; numerical simulation",
+      "title": "Simulated young binary stars alternate between gas starvation and outburst",
+      "summary": "A study of star birth proposes that an elongated binary orbit can temporarily remove gas around a young companion and then allow it to accumulate rapidly again.",
+      "evidence": "The researcher searched a simulated forming star cluster at 25 astronomical-unit resolution, then refined candidate systems to 0.79 astronomical units. Many simulated outburst candidates were lower-mass companions on eccentric orbits; their gas intake fell around closest approach and increased afterward.",
+      "inference": "The proposed mechanism connects stripping at higher orbital speed with renewed gas capture as the companion slows. Trails of captured material could appear as streams of gas in young binary systems.",
+      "unknown": "These are simulations, not confirmed observations of an individual star undergoing this process. The mechanism may explain certain brightness changes, but its prevalence and observational signatures need testing.",
+      "question": "What pattern in a binary star’s brightness and measured orbital phase might distinguish this model from an unrelated burst?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2481/9285873",
+      "agency": "Rajika L. Kuruwita, MNRAS accepted manuscript"
     }
   ]
 }
