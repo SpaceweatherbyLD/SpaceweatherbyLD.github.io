@@ -3,6 +3,60 @@
   "note": "Twice-daily dispatches. Add a new object at the top of the dispatches array. Times are Central Time unless marked. Use only verified NOAA or USGS readings. No hashtags.",
   "dispatches": [
     {
+      "id": "2027-01-01-morning",
+      "date": "2027-01-01",
+      "slot": "Morning",
+      "title": "The Sun rang in 2027 with small flares and a fast solar wind",
+      "timeLabel": "Jan 1, 2027 \u00b7 6:33 AM CT",
+      "timeDetail": "NOAA solar wind at 6:32 AM CT and estimated Kp at 6:32 AM CT Jan 1; GOES flares and USGS earthquakes from 9 PM CT Dec 31 to about 6:35 AM CT Jan 1; NOAA forecast issued 6:30 AM CT Jan 1",
+      "video": "media/2027-01-01-morning.mp4",
+      "poster": "media/2027-01-01-morning-poster.jpg",
+      "summary": "Six C-class solar flares went off between 9 PM CT New Year's Eve and 6:35 AM CT, the largest a C3.3 peaking at 6:05 AM CT. The solar wind peaked at 662 km/s at 3:04 AM CT and was 567 km/s at 6:32 AM CT, with Bz reaching \u22125.3 nT at 2:53 AM CT. Earth's magnetic field stayed below storm levels: the highest completed three-hour Kp overnight was 2.67, and estimated Kp was 1.33 at 6:32 AM CT. NOAA's forecast issued at 6:30 AM CT says an isolated period of G1 (minor) storming is likely on Jan 1, most likely in the 3 to 6 PM CT window, from a coronal hole stream and a possible glancing blow from the Dec 29 CME. On Earth, the largest earthquake reported by USGS in the window was a magnitude 5.1 in the Macquarie Island region at 12:44 AM CT, followed by a magnitude 5.0 southeast of the Loyalty Islands at 12:54 AM CT.",
+      "readings": [
+        {
+          "label": "Strongest flare overnight",
+          "value": "C3.3",
+          "source": "GOES, peak 6:05 AM CT Jan 1"
+        },
+        {
+          "label": "Peak solar wind overnight",
+          "value": "662 km/s",
+          "source": "NOAA SWPC, 3:04 AM CT Jan 1"
+        },
+        {
+          "label": "Solar wind",
+          "value": "567 km/s",
+          "source": "NOAA SWPC, 6:32 AM CT Jan 1"
+        },
+        {
+          "label": "Estimated Kp",
+          "value": "1.33",
+          "source": "NOAA SWPC, 6:32 AM CT Jan 1"
+        },
+        {
+          "label": "Highest Kp overnight",
+          "value": "2.67",
+          "source": "NOAA SWPC, 9 PM CT Dec 31 to 3 AM CT Jan 1"
+        },
+        {
+          "label": "Storm forecast",
+          "value": "G1",
+          "source": "NOAA SWPC, forecast issued 6:30 AM CT Jan 1"
+        },
+        {
+          "label": "Largest earthquake",
+          "value": "M5.1",
+          "source": "USGS, Macquarie Island region, 12:44 AM CT Jan 1"
+        },
+        {
+          "label": "Loyalty Islands earthquake",
+          "value": "M5.0",
+          "source": "USGS, southeast of the Loyalty Islands, 12:54 AM CT Jan 1"
+        }
+      ],
+      "tieIn": "At 662 km/s, the solar wind could cross the U.S. in about seven seconds. Crews heading to the Moon need that kind of forecast, because beyond Earth's magnetic field there is no natural shield."
+    },
+    {
       "id": "2026-12-31-morning",
       "date": "2026-12-31",
       "slot": "Morning",
