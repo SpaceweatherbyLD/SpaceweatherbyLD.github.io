@@ -2,6 +2,37 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+(function(){
+  var root=document.documentElement;
+  function check(){
+    var app=false;
+    try{ app=window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches; }catch(e){}
+    try{ if(window.navigator.standalone===true) app=true; }catch(e){}
+    try{ if(new URLSearchParams(window.location.search).get('source')==='app') app=true; }catch(e){}
+    try{
+      var ref=document.referrer||'';
+      if(ref==='android-app://com.spaceweatherbyld.app' || ref.indexOf('android-app://com.spaceweatherbyld.app/')===0) app=true;
+    }catch(e){}
+    try{
+      if(app) sessionStorage.setItem('swld-installed-app','1');
+      else if(sessionStorage.getItem('swld-installed-app')==='1') app=true;
+    }catch(e){}
+    root.classList.toggle('is-installed-app',app);
+    return app;
+  }
+  window.swldIsInstalledApp=check;
+  check();
+  ['standalone','fullscreen'].forEach(function(mode){
+    try{
+      var m=window.matchMedia('(display-mode: '+mode+')');
+      if(m.addEventListener) m.addEventListener('change',check);
+      else if(m.addListener) m.addListener(check);
+    }catch(e){}
+  });
+  window.addEventListener('pageshow',check);
+})();
+</script>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#04060d">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -268,6 +299,13 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
  #alerts .cash-actions{flex-direction:column}
  #alerts .cash-pay ol{padding-left:25px}
 }
+#alerts .alerts-wrap{display:none!important}
+html.is-installed-app #alerts .alerts-wrap{display:grid!important}
+#alertsBrowserNotice{display:block;margin:0 0 8px}
+html.is-installed-app #alertsBrowserNotice{display:none!important}
+#alerts #alertsBrowserNotice p{font-size:22px;line-height:1.45;color:var(--text);margin:0 0 18px}
+#alertsBrowserNotice{padding:24px}
+#alerts #alertsBrowserNotice .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;text-decoration:none;font-size:20px;box-sizing:border-box}
 </style>
 </head>
 <body>
@@ -438,6 +476,10 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
 
 <section id="alerts" aria-labelledby="alerts-title">
   <div class="sec-h"><h2 id="alerts-title">Storm &amp; Aurora Alerts</h2><span class="tag calc">Early members</span></div>
+  <div class="card mix" id="alertsBrowserNotice">
+    <p>Alerts signup is available in the Space Weather by LD app.</p>
+    <a class="btn primary" href="#app">Get the App</a>
+  </div>
   <div class="alerts-wrap">
     <div class="card mix">
       <h3>Know before the sky changes</h3>
@@ -1014,6 +1056,7 @@ refreshAll();
     var em=document.getElementById('waitEmail'), btn=document.getElementById('waitBtn'), out=document.getElementById('waitOut'), hp=document.getElementById('waitWebsite');
     f.addEventListener('submit', function(e){
       e.preventDefault();
+      if(!window.swldIsInstalledApp || !window.swldIsInstalledApp()) return;
       var v=(em.value||'').trim();
       out.hidden=false; out.className='wait-out';
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){ out.className='wait-out err'; out.textContent='Please enter a valid email address.'; em.focus(); return; }
