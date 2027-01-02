@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "entries": [
     {
       "id": "hubble-ds-tuc-2026-12-24",
@@ -1672,6 +1672,48 @@
       "question": "Why should astronomers test whether a faster fitting method recovers the same uncertainty ranges as an established method?",
       "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2492/9280486",
       "agency": "Amanda Stoffers, Sandro Tacchella and Benjamin D Johnson; MNRAS"
+    },
+    {
+      "id": "desi-dwarf-galaxy-outflow-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Galaxies",
+      "status": "Peer-reviewed accepted manuscript; spectroscopic survey",
+      "title": "DESI spectra identify more than a thousand candidate black-hole-driven outflows in dwarf galaxies",
+      "summary": "A systematic study examined gas moving through small galaxies to assess how actively accreting central black holes might regulate star formation.",
+      "evidence": "From approximately seven million DESI DR1 galaxies below redshift 0.45, the team used an additional component of the oxygen emission line at 5007 angstroms to identify 1,502 dwarf galaxies with active nuclei and outflow signatures. Of these, 1,240 have an emission-line velocity width W80 above 250 km/s, the authors’ proposed selection threshold for likely nuclear outflows.",
+      "inference": "The researchers find that such outflows in smaller galaxies may more readily escape their dark-matter halos, potentially changing the supply and distribution of star-forming gas.",
+      "unknown": "Star formation itself could contribute appreciably to the outflow energy. A velocity threshold selects candidates rather than proving what drives every flow; escape from a halo is inferred, not watched in real time. Based on accepted manuscript abstract.",
+      "question": "Why might gas moving at the same speed be more likely to escape a low-mass galaxy than a massive galaxy?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2491/9285874",
+      "agency": "V. Rodríguez Morales et al., DESI DR1; Monthly Notices of the Royal Astronomical Society"
+    },
+    {
+      "id": "alma-big-three-dragons-dust-2026-12-24",
+      "date": "2026-12-24",
+      "category": "Early universe",
+      "status": "Peer-reviewed accepted manuscript; ALMA observations and model fitting",
+      "title": "Warm dust hides an estimated 94 percent of star formation in a distant galaxy pair",
+      "summary": "Additional ALMA measurements of the merging galaxy pair nicknamed Big Three Dragons, at redshift 7.15, reveal an exceptionally infrared-luminous system whose young stars are largely hidden by dust.",
+      "evidence": "New observations at 0.45 and 2.2 millimetres supplement earlier wavelengths between 0.73 and 1.32 millimetres. Model fits estimate a combined dust temperature of 78 K, with a range of 55 to 113 K, and a star-formation rate around 267 solar masses per year (uncertainty -153/+418). The estimated dust-obscured fraction is 94 percent (-9/+4 percentage points).",
+      "inference": "The study suggests that visible or ultraviolet surveys alone may undercount star formation in some bright galaxies even during the early universe.",
+      "unknown": "New continuum detections have modest signal significance (about 3.5 to 3.7 sigma). Temperature and star-formation estimates depend on the assumed dust model; two merging galaxies cannot establish how common this obscuration is across the entire early galaxy population. Based on accepted manuscript abstract.",
+      "question": "How could a galaxy be faint in ultraviolet light while bright at infrared wavelengths?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2482/9285875",
+      "agency": "Gitanjali Rajulal et al., ALMA; MNRAS"
+    },
+    {
+      "id": "magnetar-crust-avalanches-2026-12-21",
+      "date": "2026-12-21",
+      "category": "Stellar remnants",
+      "status": "Peer-reviewed accepted manuscript; theoretical numerical model",
+      "title": "A new magnetar model tests whether crust failure can spread in avalanches",
+      "summary": "A numerical study models waves traveling through a neutron star crust that can deform permanently or fail, rather than treating the crust as unbroken throughout an outburst.",
+      "evidence": "The model follows shear stress through time in a magnetized elastic cavity containing regions that can deform inelastically. When sufficiently large disturbances produce reinforcing reflected waves, multiple parts of the modeled crust can fail together. The simulated oscillation spectrum changes as elastic support is lost.",
+      "inference": "The author proposes that changing crust conditions may contribute to temporary oscillations detected in the X-ray tails of some magnetar flares.",
+      "unknown": "The work describes a simplified numerical framework, not a direct view of a neutron star crust or a confirmed mechanism for any specific flare. The public abstract does not specify a numerical failure threshold that can be applied to real stars. It has no implications for predicting terrestrial earthquakes. Based on accepted manuscript abstract.",
+      "question": "What evidence in an X-ray light curve could help distinguish a changing stellar crust from a model with stable oscillation frequencies?",
+      "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2459/9267085",
+      "agency": "Arthur G. Suvorov, University of Tübingen; MNRAS"
     }
   ]
 }
