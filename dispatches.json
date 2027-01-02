@@ -3,6 +3,65 @@
   "note": "Twice-daily dispatches. Add a new object at the top of the dispatches array. Times are Central Time unless marked. Use only verified NOAA or USGS readings. No hashtags.",
   "dispatches": [
     {
+      "id": "2027-01-01-night",
+      "date": "2027-01-01",
+      "slot": "Night",
+      "title": "Ten solar flares lit up New Year's Day, with no geomagnetic storm",
+      "timeLabel": "Jan 1, 2027 \u00b7 8:36 PM CT",
+      "timeDetail": "GOES flares and USGS earthquakes from 7 AM CT to about 8:36 PM CT Jan 1; NOAA solar wind at 8:16 PM CT and estimated Kp at 8:32 PM CT Jan 1; NOAA forecast issued 6:30 PM CT Jan 1",
+      "video": "media/2027-01-01-night.mp4",
+      "poster": "media/2027-01-01-night-poster.jpg",
+      "summary": "Ten C-class solar flares peaked between 7 AM CT and about 8:36 PM CT, the largest a C8.5 at 5:30 PM CT, whose peak X-ray intensity was nearly five times that of the smallest flare in that period, a C1.8 at 3:13 PM CT. NOAA also reported two Type II radio emissions, beginning at 5:32 PM CT (estimated 839 km/s) and 7:20 PM CT (estimated 869 km/s). The solar wind peaked at 625 km/s at 7:30 AM CT and eased to 540 km/s at 8:16 PM CT. Bz reached \u22124.5 nT at 12:10 PM CT and was +1.1 nT at 8:17 PM CT. Earth's magnetic field was active but stayed below storm levels: the highest completed three-hour Kp was 4 from noon to 3 PM CT, and estimated Kp was 3 at 8:32 PM CT. NOAA scales showed no geomagnetic storm, solar radiation storm, or radio blackout at 8:35 PM CT. NOAA's forecast issued at 6:30 PM CT expects no geomagnetic storms overall, but there is a chance of isolated G1 (minor) storm periods on Jan 2 UTC, which runs until 6 PM CT Jan 2; its K-index 4 warning extends until 6 AM CT Jan 2. On Earth, USGS reported eight earthquakes of magnitude 4.5 or greater in the window; the largest was a magnitude 5.4 at 80 km WNW of Kirakira, Solomon Islands, at 4:43 PM CT, followed by a magnitude 5.2 at 117 km SSE of Pangai, Tonga, at 2:35 PM CT.",
+      "readings": [
+        {
+          "label": "Strongest flare today",
+          "value": "C8.5",
+          "source": "GOES, peak 5:30 PM CT Jan 1"
+        },
+        {
+          "label": "Solar flares since 7 AM CT",
+          "value": "10",
+          "source": "GOES, 7 AM CT to about 8:36 PM CT Jan 1"
+        },
+        {
+          "label": "Peak solar wind today",
+          "value": "625 km/s",
+          "source": "NOAA SWPC, 7:30 AM CT Jan 1"
+        },
+        {
+          "label": "Solar wind",
+          "value": "540 km/s",
+          "source": "NOAA SWPC, 8:16 PM CT Jan 1"
+        },
+        {
+          "label": "Estimated Kp",
+          "value": "3",
+          "source": "NOAA SWPC, 8:32 PM CT Jan 1"
+        },
+        {
+          "label": "Highest Kp today",
+          "value": "4",
+          "source": "NOAA SWPC, 12 PM CT to 3 PM CT Jan 1"
+        },
+        {
+          "label": "Forecast",
+          "value": "Possible isolated G1",
+          "source": "NOAA SWPC, forecast issued 6:30 PM CT Jan 1"
+        },
+        {
+          "label": "Largest earthquake",
+          "value": "M5.4",
+          "source": "USGS, 80 km WNW of Kirakira, Solomon Islands, 4:43 PM CT Jan 1"
+        },
+        {
+          "label": "Tonga earthquake",
+          "value": "M5.2",
+          "source": "USGS, 117 km SSE of Pangai, Tonga, 2:35 PM CT Jan 1"
+        }
+      ],
+      "tieIn": "At 540 km/s, the solar wind could cover the average distance between Earth and the Moon in about twelve minutes. Tracking the solar wind and solar flares helps protect spacecraft traveling to the Moon, Mars, and beyond Earth's magnetic field."
+    },
+    {
       "id": "2027-01-01-morning",
       "date": "2027-01-01",
       "slot": "Morning",
