@@ -1786,6 +1786,64 @@
       "question": "Why can improved energy resolution help distinguish two chemical elements whose X-ray emission lines lie close together?",
       "source": "https://arxiv.org/abs/2612.49112",
       "agency": "Micro-X Collaboration; sounding rocket X-ray spectroscopy"
+    },
+    {
+      "id": "einstein-probe-ep270102a-2027-01-02",
+      "date": "2027-01-02",
+      "category": "Astronomical methods",
+      "status": "Preliminary observatory alert; source unidentified",
+      "title": "Einstein Probe locates a new X-ray transient; Texas telescope finds no optical counterpart yet",
+      "summary": "A January 2 alert from the Einstein Probe team reports an uncatalogued X-ray source. Astronomers at McDonald Observatory searched the same region shortly afterward.",
+      "evidence": "The original detection occurred at 02:30:21 UTC. Follow-up observations narrowed the location uncertainty from 3 arcminutes to 20 arcseconds at 90% confidence. Three optical exposures beginning at 02:54 UTC showed no convincing brightening; the reported limiting magnitude was 22.58 in the r band at 02:59 UTC.",
+      "inference": "Rapid observations using different wavelengths can help identify the energy source and distance of a transient. The team considers a flare from a nearby catalogued star unlikely if its estimated X-ray luminosity is correct.",
+      "unknown": "The origin remains unidentified; no optical counterpart was established and more X-ray telemetry is pending. A nondetection at one wavelength and time does not imply the source cannot emit visible light. This is a preliminary circular, not a peer-reviewed discovery.",
+      "question": "Why would new observations at other wavelengths and later times help identify an unknown X-ray transient?",
+      "source": "https://gcn.nasa.gov/circulars/46650",
+      "agency": "Einstein Probe team; GCN circular",
+      "paper": "https://gcn.nasa.gov/circulars/46651",
+      "paperNote": "Independent Las Cumbres Observatory follow-up at McDonald Observatory; optical nondetection."
+    },
+    {
+      "id": "webb-ennomos-carbonates-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Solar system",
+      "status": "Research preprint; mineral interpretation from spectroscopy",
+      "title": "Webb finds mineral signatures suggesting ancient water-driven chemistry on a Trojan asteroid",
+      "summary": "Infrared spectra of Ennomos, a large fragment in a family of asteroids sharing Jupiter’s orbit, provide new clues to the composition of its parent body.",
+      "evidence": "Webb NIRSpec measurements span 1.7–4.9 micrometers. Strong carbon dioxide absorption accompanies features consistent with carbonate minerals. Comparisons with laboratory materials support several compositions, including calcite with an estimated 15–25% magnesium content.",
+      "inference": "Carbonates can form when liquid water reacts with rock. Impacts may have uncovered altered material from deeper inside the original asteroid; exposure to energetic radiation may subsequently release carbon dioxide from carbonates.",
+      "unknown": "The spectrum is not direct evidence of liquid water present today. The internal water abundance, source of heating, and exact mineral mixture are uncertain. The manuscript was submitted December 31; peer review is not independently established.",
+      "question": "What other measurements could distinguish minerals produced by past liquid-water reactions from substances formed by other processes?",
+      "source": "https://arxiv.org/abs/2612.50675",
+      "agency": "Ian Wong et al.; JWST NIRSpec research preprint"
+    },
+    {
+      "id": "ngc3109-xray-pulsar-2026-12-31",
+      "date": "2026-12-31",
+      "category": "Stellar remnants",
+      "status": "Research preprint; candidate binary interpretation",
+      "title": "Astronomers report the first known X-ray pulsar in NGC 3109",
+      "summary": "A newly reported neutron-star candidate in a nearby dwarf galaxy periodically flashes in X-rays, providing a way to study strong accretion in an environment relatively poor in heavy elements.",
+      "evidence": "The team reports pulses every 46.7 seconds. During a 2025 XMM-Newton outburst, the 0.3–10 keV luminosity was about 2.1 × 10^38 erg/s, over 200 times an earlier Chandra upper limit. Hubble imagery identifies a likely hot stellar companion; the galaxy is approximately 1.3 megaparsecs away.",
+      "inference": "The timing and companion properties favor a neutron star accreting from a Be star in a large outburst. The inferred brightness approaches the conventional limit at which radiation pressure can compete with gravity.",
+      "unknown": "The magnetic field estimate is conditional because orbital motion may contribute to changes in the pulse frequency. The soft X-ray emission and binary classification are interpretations. The December 31 preprint awaits independent review.",
+      "question": "How could repeated timing measurements help separate a neutron star’s true spin changes from changes caused by its orbital motion?",
+      "source": "https://arxiv.org/abs/2612.50515",
+      "agency": "Jiamao Lin et al.; XMM-Newton, Chandra and Hubble research preprint"
+    },
+    {
+      "id": "gaia-hd4113-retrograde-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Exoplanets",
+      "status": "Research preprint; inferred orbits and dynamical models",
+      "title": "Gaia measurements suggest a giant planet orbits against the direction of its distant companion",
+      "summary": "Researchers combine several kinds of astrometric and radial-velocity measurements to reconstruct the three-dimensional orbits of the known planet HD 4113 Ab and its brown-dwarf companion.",
+      "evidence": "Their joint fit uses Gaia DR4 and Hipparcos positions plus 22 years of radial-velocity measurements. The planet mass is estimated at 2.5 Jupiter masses (+0.5, −0.6). The angle between the orbital planes is about 113 degrees (+10, −7), indicating opposite orbital directions relative to one another.",
+      "inference": "The modeled gravitational interaction allows the inner planet’s orbital shape to vary in a recurring pattern, consistent with the Kozai resonance. The calculations suggest such eccentricity changes need not always lead to formation of a close-orbiting hot Jupiter.",
+      "unknown": "The long-term oscillations are numerical predictions based on inferred orbits rather than directly observed cycles. The mass and inclination have uncertainties. The manuscript was submitted December 30; peer review is not established.",
+      "question": "Why is measuring motion across the sky in addition to motion along our line of sight essential for finding the true angle between two orbits?",
+      "source": "https://arxiv.org/abs/2612.49222",
+      "agency": "Marvin Morgan, Jerry W. Xuan and Darryl Z. Seligman; Gaia research preprint"
     }
   ]
 }
