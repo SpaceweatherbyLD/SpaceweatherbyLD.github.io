@@ -1758,6 +1758,34 @@
       "question": "What pattern of gas motions would help distinguish an expanding collisional ring from spiral arms in a rotating disk?",
       "source": "https://arxiv.org/abs/2612.30053",
       "agency": "Olivia R. Cooper et al., JWST research preprint"
+    },
+    {
+      "id": "desi-low-mass-black-hole-persistence-2027-01-01",
+      "date": "2027-01-01",
+      "category": "Black holes",
+      "status": "Research preprint; observational cross-check, not peer-reviewed",
+      "title": "Older spectra challenge some of DESI’s smallest black-hole mass estimates",
+      "summary": "A comparison with earlier Sloan Digital Sky Survey observations tests whether weak broad hydrogen emission in low-mass black-hole candidates persists over many years.",
+      "evidence": "The team examined 424 galaxies using spectra separated by a typical interval of 16 years. Among 118 galaxies with reported black-hole masses below one million Suns, just 14 retained the broad hydrogen-alpha signature under both analysis methods at both epochs. In contrast, 205 of 210 readily detectable lines above 10^6.5 solar masses were recovered in one test.",
+      "inference": "Gas flowing outward can broaden emission lines and mimic the signal used to estimate the mass of an active black hole. Repeated spectra and alternative models help identify unreliable mass estimates.",
+      "unknown": "The results do not prove which individual candidates host black holes. Intrinsic variability, detection sensitivity and outflow modeling complicate the comparison. Manuscript submitted December 30, 2026, and reported in January 1 research listings; peer review remains unverified.",
+      "question": "Why does a spectral feature that survives different analysis methods and observations provide stronger evidence than a feature measured only once?",
+      "source": "https://arxiv.org/abs/2612.49250",
+      "agency": "Subhadeep Dutta and Sabyasachi Pal; DESI and SDSS archival research"
+    },
+    {
+      "id": "micro-x-cassiopeia-a-spectrum-2027-01-01",
+      "date": "2027-01-01",
+      "category": "Astronomical methods",
+      "status": "Research preprint; instrument flight observations from 2022",
+      "title": "Micro-X measures fine X-ray fingerprints from the remains of a massive star",
+      "summary": "A December 30 manuscript highlighted in January 1 research listings describes the first astronomical measurements made in space using transition-edge sensor microcalorimeters, from the Micro-X flight on August 21, 2022.",
+      "evidence": "The instrument gathered an integrated spectrum of Cassiopeia A across 0.7–2.5 keV. Its combined spectral energy resolution was 8.4 eV at calibration lines and no worse than 11.9 eV across the measurement band. The spectrum contains emission features from neon, magnesium, silicon and iron.",
+      "inference": "Resolving nearby X-ray energies helps scientists separate elements and constrain physical models of shocked supernova debris. The measured performance also supports future high-resolution X-ray observatory technology.",
+      "unknown": "The abundance estimates depend on the chosen models of the underlying X-ray continuum and plasma. The measurement averages the remnant rather than mapping every individual region. The manuscript has not yet been independently verified through peer review in this archive.",
+      "question": "Why can improved energy resolution help distinguish two chemical elements whose X-ray emission lines lie close together?",
+      "source": "https://arxiv.org/abs/2612.49112",
+      "agency": "Micro-X Collaboration; sounding rocket X-ray spectroscopy"
     }
   ]
 }
