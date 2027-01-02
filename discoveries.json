@@ -1714,6 +1714,50 @@
       "question": "What evidence in an X-ray light curve could help distinguish a changing stellar crust from a model with stable oscillation frequencies?",
       "source": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2459/9267085",
       "agency": "Arthur G. Suvorov, University of Tübingen; MNRAS"
+    },
+    {
+      "id": "roman-gaia-exoplanet-imaging-2026-12-30",
+      "date": "2026-12-30",
+      "category": "Exoplanets",
+      "status": "Research preprint; imaging forecasts, not detections",
+      "title": "Gaia measurements sharpen predictions for Roman’s direct images of three known planets",
+      "summary": "A Roman coronagraph planning study combines orbital data from stellar radial velocities and Gaia DR4 astrometry to estimate where known exoplanets will appear in the sky.",
+      "evidence": "The team modeled 18 months of imaging opportunities for 14 planets at a wavelength near 575 nanometers. Adding Gaia measurements to radial velocities reduced estimated 95% position regions on January 1, 2027 by factors of about 31, 8.5 and 960 for Epsilon Eridani b, Upsilon Andromedae d and 14 Herculis b, respectively.",
+      "inference": "Measuring both a star’s line-of-sight motion and its apparent motion across the sky improves estimates of a planet’s orbital orientation. These estimates help schedule observations when a planet is far enough from the star’s glare.",
+      "unknown": "The manuscript has been submitted to AAS journals, not independently peer-reviewed. Predicted positions and brightness are model estimates; no new coronagraph planet detections are reported. The instruments’ working angles and actual performance constrain observing opportunities.",
+      "question": "Why can a smaller uncertainty region help a telescope search for a planet even if the planet’s brightness is unchanged?",
+      "source": "https://arxiv.org/abs/2612.49139",
+      "agency": "Clarissa R. Do Ó et al., Roman Coronagraph Community Participation Program"
+    },
+    {
+      "id": "osiris-apex-earth-ocean-reflectance-2026-12-16",
+      "date": "2026-12-16",
+      "category": "Exoplanets",
+      "status": "Peer-reviewed study; Earth analogue observations",
+      "title": "A spacecraft observes Earth as a model for finding oceans on distant planets",
+      "summary": "NASA’s OSIRIS-APEX spacecraft observed the partially illuminated Earth from a distance, testing how the reflection of sunlight from ocean water might affect the observed light of an Earth-like exoplanet.",
+      "evidence": "During its August–September 2025 approach to Earth, the spacecraft measured visible and near-infrared spectra from viewing angles beyond 90 degrees. Longer infrared wavelengths showed increased reflectance; imagery obtained near the same time corroborated ocean glint. NASA reports that the observing campaign started about 10 million miles away.",
+      "inference": "Comparing the spectral changes and resolved Earth images helps calibrate models of reflected light for worlds that future telescopes cannot spatially resolve. A glint may serve as one piece of evidence for surface liquid.",
+      "unknown": "Clouds, surface properties, atmospheric scattering and viewing angle affect the spectrum. This does not establish that a glint by itself proves habitability or life, and these observations concern Earth rather than a distant planet. The study was published December 16, not a new January 1 detection.",
+      "question": "Why might viewing a planet as a crescent make a reflection from its surface easier to identify?",
+      "source": "https://science.nasa.gov/solar-system/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "agency": "NASA OSIRIS-APEX mission and Amy Simon et al.",
+      "paper": "https://www.nature.com/articles/s41586-026-11395-6",
+      "paperNote": "Nature article published December 16; NASA mission report and publisher-indexed abstract checked."
+    },
+    {
+      "id": "rubies-galactic-ring-candidate-2026-12-18",
+      "date": "2026-12-18",
+      "category": "Early universe",
+      "status": "Research preprint; candidate ring structure",
+      "title": "Almost half of a distant dusty galaxy’s star formation may occur in a broad outer ring",
+      "summary": "Researchers studied the known galaxy RUBIES-166691 using multiwavelength images and Webb NIRSpec measurements, finding evidence for an unusually extensive, knotty structure surrounding its center.",
+      "evidence": "The observed redshift is 4.0497. Models suggest a stellar mass of at least about 100 billion solar masses, with a substantial uncertainty. Spatially resolved modeling attributes nearly half of ongoing star formation to the outer ring, although most of the estimated stellar mass is central.",
+      "inference": "The proposed structure could reflect internal orbital resonances or a collision with another galaxy. The authors report preliminary evidence from gas or stellar motions favoring the collision explanation.",
+      "unknown": "The paper is a preprint; the mass depends on uncertain star formation histories. A ring origin and the proposed collision are not established. Spiral structure or a bar-driven feature could produce a similar morphology. The manuscript was submitted December 18 and received renewed coverage December 31.",
+      "question": "What pattern of gas motions would help distinguish an expanding collisional ring from spiral arms in a rotating disk?",
+      "source": "https://arxiv.org/abs/2612.30053",
+      "agency": "Olivia R. Cooper et al., JWST research preprint"
     }
   ]
 }
