@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.spaceweatherbyld.app",
+      "sha256_cert_fingerprints": [
+        "B7:4C:A6:BD:4A:9C:9E:1B:FC:80:59:EC:3B:D4:B7:E6:B0:63:FC:C6:59:E7:B3:93:56:BA:8D:95:BF:A7:2A:6D"
+      ]
+    }
+  }
+]

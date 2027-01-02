@@ -5,6 +5,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#04060d">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Space Weather LD">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -202,6 +203,7 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
 .ld-when{font-size:12px;color:var(--muted)}
 /* Ask Lisadenise: larger, easier-to-read text */
 #ask .src,#ask .ask-disclaimer{font-size:16px;line-height:1.55}
+#ask .ask-saved{font-size:14px;line-height:1.5;margin:8px 0 0;color:var(--muted)}
 #ask .ask-name{font-size:22px}
 #ask .ask-label{font-size:14px}
 #askInput{font-size:18px}
@@ -229,6 +231,11 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
 .app-body{flex:1 1 260px;min-width:0}
 .app-actions{margin:10px 0 4px}
 .app-steps{margin:8px 0 0;padding-left:18px;line-height:1.6}
+#app .app-body p,#app .app-steps,#app .app-steps li,#app #installOut{font-size:19px;line-height:1.55}
+#app .app-steps li{margin:6px 0}
+#app .app-steps li.hl{background:rgba(242,193,78,.14);border-radius:8px;padding:2px 6px}
+#installBtn{font-size:20px;min-height:54px;padding:0 24px}
+#installOut:not(:empty){margin:12px 0 0;padding:12px 14px;border-radius:12px;background:rgba(46,230,214,.10);border:1px solid rgba(46,230,214,.4);color:#eef3ff}
 
 /* Alerts Plus payments */
 #alerts,#alerts p,#alerts li,#alerts label,#alerts input,#alerts .wait-out{font-size:19px;line-height:1.5}
@@ -417,8 +424,9 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
           </div>
         </div>
       </form>
+      <p class="ask-saved src">Questions are saved without names or contact details.</p>
       <div id="askOut" class="ask-out" role="status" aria-live="polite" hidden></div>
-      <p class="ask-disclaimer src">AI Lisadenise is an AI assistant, not Lisadenise herself, and answers can sometimes be wrong. Questions are saved without names or contact details so Lisadenise can read them and add her own answers. For official alerts, check NOAA and USGS.</p>
+      <p class="ask-disclaimer src">AI Lisadenise is an AI helper, so answers can sometimes be wrong. For official alerts, check NOAA and USGS.</p>
     </div>
     <div class="card calc ask-card" id="ldAnswers">
       <h3>Lisadenise answers <span class="tag rep" style="background:rgba(242,193,78,.14);color:var(--gold);border-color:rgba(242,193,78,.5)">From Lisadenise</span></h3>
@@ -485,12 +493,13 @@ footer{max-width:1400px;margin:auto;padding:20px 16px 40px;color:var(--muted);fo
       <h3>Put Space Weather by LD on your home screen</h3>
       <p class="src">Install it like an app and open the live globe, space weather, earthquakes, Daily Dispatches, and Ask Lisadenise with one tap.</p>
       <div class="app-actions">
-        <button type="button" class="btn primary" id="installBtn" hidden>Install the App</button>
+        <button type="button" class="btn primary" id="installBtn">Install the App</button>
       </div>
       <ul class="app-steps src">
-        <li><b>iPhone or iPad:</b> open this site in Safari, tap the Share button, then tap <b>Add to Home Screen</b>.</li>
-        <li><b>Android:</b> open this site in Chrome, tap the menu (&#8942;), then tap <b>Install app</b> or <b>Add to Home screen</b>.</li>
-        <li><b>Computer:</b> in Chrome or Edge, click the install icon in the address bar.</li>
+        <li id="step-ios"><b>iPhone or iPad:</b> open this site in Safari, tap the Share button (the square with an arrow pointing up), then tap <b>Add to Home Screen</b>, then tap <b>Add</b>.</li>
+        <li id="step-android"><b>Android:</b> open this site in Chrome, tap the menu (&#8942;) in the top right corner, then tap <b>Install app</b> or <b>Add to Home screen</b>, then tap <b>Install</b>.</li>
+        <li id="step-inapp"><b>Opened from X or another app?</b> Tap the menu (&#8942; or &#8230;) and choose <b>Open in Chrome</b> (Android) or <b>Open in Safari</b> (iPhone) first.</li>
+        <li id="step-computer"><b>Computer:</b> in Chrome or Edge, click the install icon in the address bar.</li>
       </ul>
       <p id="installOut" class="src" role="status" aria-live="polite"></p>
     </div>
@@ -1020,13 +1029,43 @@ refreshAll();
     });
   }
   var deferred=null, ib=document.getElementById('installBtn'), io=document.getElementById('installOut');
-  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred=e; if(ib) ib.hidden=false; });
+  var ua=navigator.userAgent||'';
+  var isIOS=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  var isAndroid=/Android/i.test(ua);
+  var inApp=/FBAN|FBAV|Instagram|Twitter|TikTok|BytedanceWebview|Line\/|Snapchat|GSA\//i.test(ua)||(isAndroid&&/; wv\)/i.test(ua))||(isIOS&&!/Safari/i.test(ua)&&/AppleWebKit/i.test(ua));
+  function isStandalone(){ try{ return window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches || window.navigator.standalone===true; }catch(e){ return false; } }
+  function highlight(id){ var el=document.getElementById(id); if(el) el.classList.add('hl'); }
+  function say(msg){ if(io) io.textContent=msg; }
+  function showSteps(){
+    if(isStandalone()){ say('You are already using the Space Weather by LD app. You can open it any time from the icon on your home screen.'); return; }
+    if(inApp){
+      highlight('step-inapp');
+      say('It looks like this page is open inside another app, which cannot install apps. Tap the menu (the three dots) and choose '+(isIOS?'Open in Safari':'Open in Chrome')+'. Then tap Install the App again, or follow the highlighted steps below.');
+      return;
+    }
+    if(isIOS){ highlight('step-ios'); say('On iPhone and iPad, apps are added from Safari. Tap the Share button (the square with an arrow pointing up), then tap Add to Home Screen, then tap Add. The Space Weather LD icon will appear on your home screen.'); return; }
+    if(isAndroid){ highlight('step-android'); say('To install on Android, open this page in Chrome, tap the menu (the three dots in the top right corner), then tap Install app or Add to Home screen, then tap Install. The Space Weather LD icon will appear on your home screen.'); return; }
+    highlight('step-computer');
+    say('To install on a computer, open this page in Chrome or Edge and click the install icon at the right end of the address bar. If you do not see it, open the browser menu and look for Install Space Weather by LD.');
+  }
+  if(ib) ib.hidden=false;
+  if(isStandalone() && ib){ ib.textContent='App Installed'; }
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred=e; if(ib){ ib.hidden=false; ib.textContent='Install the App'; } });
   if(ib) ib.addEventListener('click', function(){
-    if(!deferred) return;
-    deferred.prompt();
-    deferred.userChoice.then(function(c){ if(io) io.textContent = c && c.outcome==='accepted' ? 'Installing Space Weather by LD…' : ''; deferred=null; ib.hidden=true; });
+    if(isStandalone() || !deferred){ showSteps(); if(io && io.scrollIntoView) io.scrollIntoView({behavior:'smooth', block:'nearest'}); return; }
+    var ev=deferred; deferred=null;
+    say('Opening the install window\u2026');
+    var answered=false;
+    setTimeout(function(){ if(!answered){ say('If no install window appeared, follow the steps below.'); if(isAndroid) highlight('step-android'); else if(isIOS) highlight('step-ios'); else highlight('step-computer'); } }, 6000);
+    try{
+      Promise.resolve(ev.prompt()).then(function(){ return ev.userChoice; }).then(function(c){
+        answered=true;
+        if(c && c.outcome==='accepted'){ say('Installing Space Weather by LD\u2026 Look for the Space Weather LD icon on your home screen.'); }
+        else { say('No problem. You can tap Install the App again, or follow the steps below.'); }
+      }).catch(function(){ answered=true; showSteps(); });
+    }catch(e){ showSteps(); }
   });
-  window.addEventListener('appinstalled', function(){ if(io) io.textContent='Installed! Look for Space Weather LD on your home screen.'; });
+  window.addEventListener('appinstalled', function(){ deferred=null; say('Installed! Look for Space Weather LD on your home screen.'); if(ib) ib.textContent='App Installed'; });
   if('serviceWorker' in navigator){ window.addEventListener('load', function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); }); }
 })();
 </script>
